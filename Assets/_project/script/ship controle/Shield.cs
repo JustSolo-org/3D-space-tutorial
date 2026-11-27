@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class Shield : MonoBehaviour, IDamageable
 {
+    [SerializeField] private DamageHandler _damageHandler;
     [SerializeField] private Color _flashColor = Color.white;
     [SerializeField] [Range(0.25f, 1f)] private float _fadeOutTime = 0.5f;
     [SerializeField] private float _minIntensity = -10f, _maxIntensity = 0f;
@@ -17,12 +18,50 @@ public class Shield : MonoBehaviour, IDamageable
     private void Awake()
     {
         _renderer = GetComponent<Renderer>();
-        _health = _maxHealth;
         _baseColor = _renderer.material.color;
+        if (_damageHandler == null)
+        {
+            _damageHandler = GetComponent<DamageHandler>();
+        }
+        _health = _maxHealth;
+    }
+
+    public void Init(int shieldStrength)
+    {
+        _maxHealth = shieldStrength;
+        _health = shieldStrength;
+        if (_damageHandler != null)
+        {
+            _damageHandler.Init(shieldStrength);
+        }
+    }
+
+    private void OnEnable()
+    {
+        if (_damageHandler != null)
+        {
+            _damageHandler.HealthChanged.AddListener(OnHealthChanged);
+            _damageHandler.ObjectDestroyed.AddListener(DestroyShields);
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (_damageHandler != null)
+        {
+            _damageHandler.HealthChanged.RemoveListener(OnHealthChanged);
+            _damageHandler.ObjectDestroyed.RemoveListener(DestroyShields);
+        }
     }
 
     public void TakeDamage(int damage, Vector3 hitPosition)
     {
+        if (_damageHandler != null)
+        {
+            _damageHandler.TakeDamage(damage, hitPosition);
+            return;
+        }
+
         _health -= damage;
         Debug.Log($"Shield took {damage} damage! Remaining health: {Mathf.Max(0, _health)}/{_maxHealth}");
         if (_health <= 0)
@@ -31,6 +70,12 @@ public class Shield : MonoBehaviour, IDamageable
             return;
         }
 
+        OnHealthChanged();
+    }
+
+    private void OnHealthChanged()
+    {
+        if (_damageHandler != null && _damageHandler.Health >= _damageHandler.MaxHealth) return;
         StopAllCoroutines();
         StartCoroutine(FlashAndFadeShields());
     }
@@ -38,7 +83,7 @@ public class Shield : MonoBehaviour, IDamageable
     private void DestroyShields()
     {
         StopAllCoroutines();
-        if (_explosionPrefab != null)
+        if (_damageHandler == null && _explosionPrefab != null)
         {
             Instantiate(_explosionPrefab, transform.position, Quaternion.identity);
         }

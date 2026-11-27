@@ -1,6 +1,9 @@
 {
 	"name": "3DSpaceShooter",
 	"references": [
-		"Detonator"
+		"Detonator",
+		"Unity.Cinemachine",
+		"Unity.TextMeshPro",
+		"Unity.InputSystem"
 	]
 }
