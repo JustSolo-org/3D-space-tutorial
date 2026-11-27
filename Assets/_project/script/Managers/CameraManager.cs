@@ -1,50 +1,97 @@
-using UnityEngine;
 using System.Collections.Generic;
+using Sirenix.OdinInspector;
+using Unity.Cinemachine;
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.InputSystem;
 
 public class CameraManager : MonoBehaviour
-{   
-    enum VirtualCameras
-    {   
-        NoCamera = -1,
+{
+    private enum VirtualCameras
+    {
+        NoSelection = -1,
         CockpitCamera = 0,
-        FollowCamera
+        FollowCamera = 1,
+        EnemyFollowCamera = 2,
     }
 
-    [SerializeField] List<GameObject> _virtualCameras;
+    [BoxGroup("Virtual cameras")] [SerializeField] [Required]
+    private List<GameObject> _virtualCameras;
 
-    VirtualCameras CameraKeyPressed
+    public Transform ActiveCamera { get; private set; }
+    public UnityEvent ActiveCameraChanged { get; private set; }
+
+    private VirtualCameras _activeCameraIndex = VirtualCameras.CockpitCamera;
+
+    private VirtualCameras CameraKeyPressed
     {
         get
         {
-            for (int i = 0; i < _virtualCameras.Count; ++i)
+            Keyboard keyboard = Keyboard.current;
+            if (keyboard != null)
             {
-               if (Input.GetKeyDown(KeyCode.Alpha1 + i)) return (VirtualCameras)i;
-               
+                for (int i = 0; i < _virtualCameras.Count; ++i)
+                {
+                    if (keyboard[Key.Digit1 + i].wasPressedThisFrame) return (VirtualCameras)i;
+                }
             }
 
-            return VirtualCameras.NoCamera;
+            Gamepad gamepad = Gamepad.current;
+            if (gamepad != null && _virtualCameras.Count > 0 &&
+                (gamepad.buttonNorth.wasPressedThisFrame || gamepad.dpad.right.wasPressedThisFrame))
+            {
+                int nextIndex = ((int)_activeCameraIndex + 1) % _virtualCameras.Count;
+                return (VirtualCameras)nextIndex;
+            }
+
+            return VirtualCameras.NoSelection;
         }
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Awake()
+    {
+        ActiveCameraChanged = new UnityEvent();
+    }
+
+    private void Start()
     {
         SetActiveCamera(VirtualCameras.CockpitCamera);
     }
-    // Update is called once per frame
-    void Update()
+
+    private void Update()
     {
         SetActiveCamera(CameraKeyPressed);
     }
-    void SetActiveCamera(VirtualCameras activeCamera)
+
+    private void SetActiveCamera(VirtualCameras selectedCamera)
     {
-        if (activeCamera == VirtualCameras.NoCamera)
+        if (selectedCamera == VirtualCameras.NoSelection)
         {
             return;
         }
+
+        _activeCameraIndex = selectedCamera;
+
+        VirtualCameras camIndex = VirtualCameras.CockpitCamera;
         foreach (GameObject cam in _virtualCameras)
         {
-           cam.SetActive(cam.tag.Equals(activeCamera.ToString()));
+            if (cam == null)
+            {
+                camIndex++;
+                continue;
+            }
+
+            if (camIndex++ == selectedCamera)
+            {
+                cam.SetActive(true);
+                var cinemachineCam = cam.GetComponentInChildren<CinemachineCamera>(true);
+                ActiveCamera = cinemachineCam != null ? cinemachineCam.transform : cam.transform;
+                ActiveCameraChanged?.Invoke();
+            }
+            else
+            {
+                cam.SetActive(false);
+            }
         }
     }
 }

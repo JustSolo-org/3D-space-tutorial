@@ -3,9 +3,12 @@ using UnityEngine;
 public class MatchRotation : MonoBehaviour
 {
     [SerializeField] Transform _target;
-    
+
     void LateUpdate()
     {
-        transform.rotation = _target.rotation;
+        if (_target != null)
+        {
+            transform.rotation = _target.rotation;
+        }
     }
 }

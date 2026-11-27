@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 3953834367250128154}
   - component: {fileID: 4296445348238107956}
   - component: {fileID: 1925654532943714008}
+  - component: {fileID: 9100000000000000081}
   m_Layer: 11
   m_Name: Rock1
   m_TagString: Untagged
@@ -170,3 +171,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 3DSpaceShooter::asteroid
   _fracturedAsteroidPrefab: {fileID: -5350369431412734222, guid: 3b1d76162dc64e64a86a8809b0ec01d1, type: 3}
   _explosionPrefab: {fileID: 5794246706194965679, guid: a41f658828419324fa5b6ce70fe1e612, type: 3}
+--- !u!114 &9100000000000000081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5219863300401843092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 747103fd6872f994fbed3ab3423e1f39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _points: 20
