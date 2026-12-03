@@ -24,7 +24,13 @@ public class AIShipWeaponControls : WeaponControlsBase
     private bool CanFirePrimary()
     {
         if (_target == null) return false;
-        return Physics.Raycast(_transform.position, _transform.forward, out _, _attackRange * 0.5f, _layerMask);
+        Vector3 toTarget = _target.position - _transform.position;
+        float maxGunRange = Mathf.Max(300f, _attackRange * 0.65f);
+        if (toTarget.sqrMagnitude > maxGunRange * maxGunRange) return false;
+
+        float angle = Vector3.Angle(_transform.forward, toTarget);
+        if (angle <= 7f) return true;
+        return Physics.Raycast(_transform.position, _transform.forward, out _, maxGunRange, _layerMask);
     }
 
     private bool CanFireSecondary()

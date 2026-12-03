@@ -44,8 +44,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcb3b26e89b3fe54e8d09f0e7c279fda, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 3DSpaceShooter::Asteroid_Field
-  _asteroidCount: 500
-  _fieldRadius: 300
+  _asteroidCount: 240
+  _fieldRadius: 1800
   _MaxAsteroidScale: 5
   _asteroidPrefabs:
   - {fileID: 5219863300401843092, guid: 9077bd970844da24fbf992c090a56917, type: 3}

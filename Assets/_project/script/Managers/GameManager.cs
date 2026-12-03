@@ -7,10 +7,25 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance;
 
     public event Action<GameState> GameStateChanged = delegate { };
+    public event Action<bool> PauseChanged = delegate { };
+
+    [SerializeField] private bool _simulateMobileInEditor;
+    [SerializeField] private bool _showStartMenuOnLaunch = true;
 
     public GameState GameState { get; private set; }
+    public bool IsPaused { get; private set; }
+    public bool IsInStartMenu { get; private set; }
+    public bool IsMissionEnded { get; private set; }
+    public bool ShowStartMenuOnLaunch => _showStartMenuOnLaunch;
+    public bool IsMobileActive =>
+        Application.isMobilePlatform ||
+#if UNITY_ANDROID || UNITY_IOS
+        true;
+#else
+        (Application.isEditor && _simulateMobileInEditor);
+#endif
 
-    private bool ShouldQuitGame => Keyboard.current != null && Keyboard.current.escapeKey.wasReleasedThisFrame;
+    private bool ShouldQuitGame => false;
 
     private void Awake()
     {
@@ -21,12 +36,61 @@ public class GameManager : MonoBehaviour
         }
 
         Instance = this;
+        MobileControlSettings.SimulateMobileInEditor = _simulateMobileInEditor;
+        Screen.sleepTimeout = IsMobileActive ? SleepTimeout.NeverSleep : SleepTimeout.SystemSetting;
     }
 
     private void Start()
     {
-        Cursor.lockState = CursorLockMode.Confined;
-        Cursor.visible = false;
+        RefreshCursorState();
+    }
+
+    public void RefreshCursorState()
+    {
+        if (IsInStartMenu || IsMobileActive || IsPaused || IsMissionEnded)
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+        else
+        {
+            Cursor.lockState = CursorLockMode.Confined;
+            Cursor.visible = false;
+        }
+    }
+
+    public void SetStartMenuOpen(bool open)
+    {
+        IsInStartMenu = open;
+        if (open)
+        {
+            IsPaused = false;
+            IsMissionEnded = false;
+        }
+        Time.timeScale = (IsInStartMenu || IsPaused || IsMissionEnded) ? 0f : 1f;
+        RefreshCursorState();
+    }
+
+    public void SetMissionEnded(bool ended)
+    {
+        IsMissionEnded = ended;
+        if (ended) IsPaused = false;
+        Time.timeScale = (IsInStartMenu || IsPaused || IsMissionEnded) ? 0f : 1f;
+        RefreshCursorState();
+    }
+
+    public void TogglePause()
+    {
+        SetPaused(!IsPaused);
+    }
+
+    public void SetPaused(bool paused)
+    {
+        if (IsInStartMenu || IsMissionEnded || IsPaused == paused) return;
+        IsPaused = paused;
+        Time.timeScale = paused ? 0f : 1f;
+        RefreshCursorState();
+        PauseChanged?.Invoke(IsPaused);
     }
 
     private void SetGameState(GameState gameState)
@@ -54,14 +118,14 @@ public class GameManager : MonoBehaviour
 
         var keyboard = Keyboard.current;
         var gamepad = Gamepad.current;
-        bool pausePressed = (keyboard != null && keyboard.f1Key.wasPressedThisFrame) ||
+        bool pausePressed = (keyboard != null && (keyboard.escapeKey.wasPressedThisFrame || keyboard.f1Key.wasPressedThisFrame)) ||
                             (gamepad != null && gamepad.startButton.wasPressedThisFrame);
-        if (pausePressed)
+        if (pausePressed && !IsInStartMenu && !IsMissionEnded)
         {
-            Time.timeScale = Mathf.Approximately(Time.timeScale, 0f) ? 1f : 0f;
+            TogglePause();
         }
 
-        if (keyboard != null && keyboard.cKey.wasPressedThisFrame)
+        if (!IsMobileActive && keyboard != null && keyboard.cKey.wasPressedThisFrame)
         {
             Cursor.visible = !Cursor.visible;
             Cursor.lockState = Cursor.visible ? CursorLockMode.None : CursorLockMode.Confined;

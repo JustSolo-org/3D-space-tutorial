@@ -17,7 +17,7 @@ public class ShipInputManager : MonoBehaviour
         {
             InputType.HumanDesktop => GetOrCreateControl<DesktopMovementControls>("DesktopMovementControls"),
             InputType.HumanGamePad => GetOrCreateControl<GamePadMovementControls>("GamePadMovementControls"),
-            InputType.HumanMobile => null,
+            InputType.HumanMobile => GetOrCreateControl<MobileMovementControls>("MobileMovementControls"),
             InputType.Bot => null,
             _ => throw new ArgumentOutOfRangeException(nameof(inputType), inputType, null)
         };
@@ -29,7 +29,7 @@ public class ShipInputManager : MonoBehaviour
         {
             InputType.HumanDesktop => GetOrCreateControl<DesktopWeaponControls>("DesktopWeaponControls"),
             InputType.HumanGamePad => GetOrCreateControl<GamePadWeaponControls>("GamePadWeaponControls"),
-            InputType.HumanMobile => null,
+            InputType.HumanMobile => GetOrCreateControl<MobileWeaponControls>("MobileWeaponControls"),
             InputType.Bot => null,
             _ => throw new ArgumentOutOfRangeException(nameof(inputType), inputType, null)
         };

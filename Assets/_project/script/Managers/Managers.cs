@@ -2,18 +2,24 @@ using UnityEngine;
 
 public class Managers : MonoBehaviour
 {
-   static Managers _instance;
+    private static Managers _instance;
 
-     void Awake()
+    private void Awake()
     {
         if (_instance != null && _instance != this)
         {
-            Destroy(this.gameObject);
+            Destroy(gameObject);
+            return;
         }
-        else 
-        { 
-            _instance = this;
-            DontDestroyOnLoad(this.gameObject);
+
+        _instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if (_instance == this)
+        {
+            _instance = null;
         }
     }
 }

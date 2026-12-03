@@ -9639,7 +9639,7 @@ MonoBehaviour:
   _attackRange: 1000
   _targetMask:
     serializedVersion: 2
-    m_Bits: 4544
+    m_Bits: 320
   _playerMask:
     serializedVersion: 2
     m_Bits: 320

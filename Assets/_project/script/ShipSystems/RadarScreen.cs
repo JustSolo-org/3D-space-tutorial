@@ -9,6 +9,10 @@ public class RadarScreen : MonoBehaviour
     [SerializeField] [Range(100, 5000)] private float _radarRange = 500f;
     [SerializeField] [Range(0, 1000)] private float _lockOnRange = 1000f;
     [SerializeField] [Range(0, 45)] private float _lockOnRadius = 15f;
+    [SerializeField] private float _lockOnDuration = 0.8f;
+    [SerializeField] private float _lockDecayRate = 2f;
+    [SerializeField] private AudioClip _seekerTickSound;
+    [SerializeField] private AudioClip _seekerLockedSound;
     [SerializeField] private int _maxTargets = 200;
     [SerializeField] private float _refreshDelay = 0.25f;
     [SerializeField] private GameObject _radarScreen;
@@ -32,15 +36,50 @@ public class RadarScreen : MonoBehaviour
     private float _pitch;
     private Collider[] _targetColliders;
     private Transform _lockedOnTarget;
+    private Transform _lockCandidate;
+    private Transform _previousLockCandidate;
+    private float _lockProgress;
+    private float _seekerToneTimer;
+    private bool _wasLocked;
+    private AudioSource _seekerAudio;
 
     public Transform LockedOnTarget => _lockedOnTarget;
+    public Transform LockCandidate => _lockCandidate;
+    public float LockProgress => _lockProgress;
+    public bool IsLocking => _lockCandidate != null && _lockProgress > 0f && _lockProgress < 1f;
+    public bool IsLocked => _lockedOnTarget != null;
+    public bool IsConfigured => _layerMask.value != 0;
+    public IReadOnlyList<Transform> TargetsInRangeList => _targetsInRange;
+    public float RadarRange => _radarRange;
+    public float LockOnRadius => _lockOnRadius;
+    public Transform PlayerTransform => _player != null ? _player : _transform;
     private int TargetsInRange => _targetsInRange != null ? _targetsInRange.Count : 0;
     private bool InCombat { get; set; }
 
     private void Awake()
     {
+        if (DisableIfUnconfiguredDuplicate()) return;
         InitComponents();
+        EnsureSeekerAudio();
         _lockedOnTarget = null;
+        _lockCandidate = null;
+        _lockProgress = 0f;
+    }
+
+    private bool DisableIfUnconfiguredDuplicate()
+    {
+        if (_layerMask.value != 0) return false;
+
+        RadarScreen[] peers = GetComponents<RadarScreen>();
+        for (int i = 0; i < peers.Length; i++)
+        {
+            if (peers[i] != null && peers[i] != this && peers[i]._layerMask.value != 0)
+            {
+                enabled = false;
+                return true;
+            }
+        }
+        return false;
     }
 
     private void Start()
@@ -74,8 +113,13 @@ public class RadarScreen : MonoBehaviour
 
     private void OnEnable()
     {
+        if (DisableIfUnconfiguredDuplicate()) return;
         InitComponents();
         _lockedOnTarget = null;
+        _lockCandidate = null;
+        _previousLockCandidate = null;
+        _lockProgress = 0f;
+        _wasLocked = false;
         StartCoroutine(nameof(RefreshTargetList));
     }
 
@@ -84,12 +128,21 @@ public class RadarScreen : MonoBehaviour
         StopCoroutine(nameof(RefreshTargetList));
     }
 
+    private void Update()
+    {
+        if (_layerMask.value == 0) return;
+        UpdateSeekerLock();
+    }
+
     private void LateUpdate()
     {
+        if (_layerMask.value == 0) return;
         DrawTargetBlips();
         if (UIManager.Instance != null)
         {
-            UIManager.Instance.UpdateTargetIndicators(_targetsInRange, _lockedOnTarget ? _lockedOnTarget.GetEntityId() : EntityId.None);
+            EntityId lockedId = _lockedOnTarget != null ? _lockedOnTarget.GetEntityId() : EntityId.None;
+            EntityId candidateId = _lockCandidate != null ? _lockCandidate.GetEntityId() : EntityId.None;
+            UIManager.Instance.UpdateTargetIndicators(_targetsInRange, lockedId, candidateId, _lockProgress);
         }
 
         if (GameManager.Instance == null) return;
@@ -113,8 +166,8 @@ public class RadarScreen : MonoBehaviour
         {
             InitComponents();
             _targetsInRange.Clear();
-            _lockedOnTarget = null;
             float closest = _lockOnRange;
+            Transform bestCandidate = null;
             Vector3 myPosition = _transform.position;
 
             if (_transform != null && _targetColliders != null)
@@ -125,7 +178,7 @@ public class RadarScreen : MonoBehaviour
                     var target = GetRootTransform(i);
                     if (target == null || !target.gameObject.activeSelf) continue;
 
-                    closest = TryLockOnTarget(target, myPosition, closest);
+                    closest = TrySelectLockCandidate(target, myPosition, closest, ref bestCandidate);
 
                     if (!_targetsInRange.Contains(target))
                     {
@@ -133,11 +186,13 @@ public class RadarScreen : MonoBehaviour
                     }
                 }
             }
+
+            _lockCandidate = bestCandidate;
             yield return _waitForSeconds;
         }
     }
 
-    private float TryLockOnTarget(Transform target, Vector3 myPosition, float closest)
+    private float TrySelectLockCandidate(Transform target, Vector3 myPosition, float closest, ref Transform bestCandidate)
     {
         Vector3 targetPosition = target.position;
         float distance = Vector3.Distance(targetPosition, myPosition);
@@ -146,10 +201,121 @@ public class RadarScreen : MonoBehaviour
         if (distance < closest && angle < _lockOnRadius)
         {
             closest = distance;
-            _lockedOnTarget = target;
+            bestCandidate = target;
         }
 
         return closest;
+    }
+
+    private void UpdateSeekerLock()
+    {
+        if (_transform == null) return;
+
+        // Validate candidate every frame so lock breaks immediately when target leaves the seeker cone.
+        if (_lockCandidate != null && !IsValidLockTarget(_lockCandidate))
+        {
+            _lockCandidate = null;
+        }
+
+        if (_lockCandidate == null && _targetsInRange != null && _targetsInRange.Count > 0)
+        {
+            float closest = _lockOnRange;
+            for (int i = 0; i < _targetsInRange.Count; i++)
+            {
+                Transform candidate = _targetsInRange[i];
+                if (candidate == null || !candidate.gameObject.activeInHierarchy) continue;
+                closest = TrySelectLockCandidate(candidate, _transform.position, closest, ref _lockCandidate);
+            }
+        }
+
+        if (_lockCandidate != _previousLockCandidate)
+        {
+            _lockProgress = 0f;
+            _wasLocked = false;
+            _previousLockCandidate = _lockCandidate;
+        }
+
+        if (_lockCandidate != null)
+        {
+            float rate = _lockOnDuration > 0.01f ? 1f / _lockOnDuration : 100f;
+            _lockProgress = Mathf.Min(1f, _lockProgress + (rate * Time.deltaTime));
+        }
+        else
+        {
+            _lockProgress = Mathf.Max(0f, _lockProgress - (_lockDecayRate * Time.deltaTime));
+            _wasLocked = false;
+        }
+
+        _lockedOnTarget = (_lockCandidate != null && _lockProgress >= 1f) ? _lockCandidate : null;
+
+        UpdateSeekerAudio();
+    }
+
+    private bool IsValidLockTarget(Transform target)
+    {
+        if (target == null || !target.gameObject.activeInHierarchy) return false;
+        Vector3 direction = target.position - _transform.position;
+        float distance = direction.magnitude;
+        if (distance > _lockOnRange) return false;
+        return Vector3.Angle(direction, _transform.forward) < _lockOnRadius;
+    }
+
+    private void EnsureSeekerAudio()
+    {
+        if (_seekerAudio != null) return;
+        _seekerAudio = gameObject.AddComponent<AudioSource>();
+        _seekerAudio.playOnAwake = false;
+        _seekerAudio.spatialBlend = 0f;
+
+        if (_seekerTickSound == null) _seekerTickSound = CreateSeekerClip("SeekerSeek", 660f, 0.055f);
+        if (_seekerLockedSound == null) _seekerLockedSound = CreateSeekerClip("SeekerLocked", 1180f, 0.18f);
+    }
+
+    private void UpdateSeekerAudio()
+    {
+        if (_seekerAudio == null) return;
+
+        if (_lockedOnTarget != null)
+        {
+            if (!_wasLocked)
+            {
+                _wasLocked = true;
+                if (_seekerLockedSound != null) _seekerAudio.PlayOneShot(_seekerLockedSound, 0.35f);
+            }
+            return;
+        }
+
+        _wasLocked = false;
+        if (IsLocking && _seekerTickSound != null)
+        {
+            _seekerToneTimer -= Time.deltaTime;
+            if (_seekerToneTimer <= 0f)
+            {
+                _seekerAudio.pitch = Mathf.Lerp(0.9f, 1.25f, _lockProgress);
+                _seekerAudio.PlayOneShot(_seekerTickSound, 0.22f);
+                _seekerToneTimer = Mathf.Lerp(0.24f, 0.1f, _lockProgress);
+            }
+        }
+        else
+        {
+            _seekerToneTimer = 0f;
+        }
+    }
+
+    private static AudioClip CreateSeekerClip(string clipName, float frequency, float duration)
+    {
+        const int sampleRate = 22050;
+        int samplesLen = Mathf.Max(1, Mathf.RoundToInt(sampleRate * duration));
+        float[] samples = new float[samplesLen];
+        for (int i = 0; i < samplesLen; i++)
+        {
+            float t = i / (float)samplesLen;
+            float env = Mathf.Sin(t * Mathf.PI);
+            samples[i] = Mathf.Sin(2f * Mathf.PI * frequency * (i / (float)sampleRate)) * env * 0.4f;
+        }
+        AudioClip clip = AudioClip.Create(clipName, samplesLen, 1, sampleRate, false);
+        clip.SetData(samples, 0);
+        return clip;
     }
 
     private void DrawTargetBlips()
