@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -15,6 +16,30 @@ public class MissileUI : MonoBehaviour
 
     void OnEnable()
     {
+        PlayerShipRegistry.OnShipSwapped += RebindToActiveShip;
+        RebindToActiveShip();
+    }
+
+    void OnDisable()
+    {
+        PlayerShipRegistry.OnShipSwapped -= RebindToActiveShip;
+        UnsubscribeLaunchers();
+    }
+
+    private void RebindToActiveShip()
+    {
+        UnsubscribeLaunchers();
+        if (PlayerShipRegistry.ActiveTelemetry is ShipControl sc && sc.MissileLaunchers != null && sc.MissileLaunchers.Count > 0)
+        {
+            _missileLaunchers = sc.MissileLaunchers.Where(m => m != null).ToArray();
+        }
+        SubscribeLaunchers();
+        UpdateMissileDisplay();
+        OnReloadCompleted();
+    }
+
+    private void SubscribeLaunchers()
+    {
         if (_missileLaunchers == null || _missileLaunchers.Length == 0) return;
         foreach (var launcher in _missileLaunchers)
         {
@@ -22,11 +47,9 @@ public class MissileUI : MonoBehaviour
             launcher.MissileFired.AddListener(UpdateMissileDisplay);
             launcher.MissilesReloaded.AddListener(OnReloadCompleted);
         }
-        UpdateMissileDisplay();
-        OnReloadCompleted();
     }
 
-    void OnDisable()
+    private void UnsubscribeLaunchers()
     {
         if (_missileLaunchers == null) return;
         foreach (var launcher in _missileLaunchers)
@@ -39,6 +62,7 @@ public class MissileUI : MonoBehaviour
 
     void LateUpdate()
     {
+        if (GameManager.IsGameplayBlocked) return;
         if (_missileLaunchers == null || _missileLaunchers.Length == 0 || _missileLaunchers[0] == null) return;
         if (!_missileLaunchers[0].Reloading)
         {

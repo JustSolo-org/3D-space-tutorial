@@ -1,0 +1,13419 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct InterfaceFuncInvoker1
+{
+	typedef R (*Func)(void*,T1,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+
+struct Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583;
+struct Action_3_t0E98E0A449BB0D20BDD51F78F86E7402FF047DDB;
+struct Action_3_t0F013A6C0CD6A36F02502CE613BA10844E090AF5;
+struct Dictionary_2_tB28DDF7F7D091331094F465AA65F9483770FDB6D;
+struct Func_2_tD86A9956EA04907C34155DEEFFBD126A3C063B4C;
+struct IEnumerable_1_t9A53909B46BCF444B9D0AE40C1B90E4E9EDCB28E;
+struct IEnumerable_1_t2FFE5EFDCF81A3920837B36E778413904CAD19F1;
+struct IEnumerable_1_t886E4934EB2332A59B1997F770130866B7054489;
+struct IEnumerable_1_tAB7E6AAC5334AFEE42DB96DB8C245338F041A2DB;
+struct IEnumerable_1_t13695946B89A1D63E75E7CA86EC63AF143522B0C;
+struct IEnumerable_1_t6D5FFB1B4A97F30426C5D394135AD0D2FAEAE680;
+struct IEnumerable_1_t978278F7B7CC1DC77F2F0E9F9368D5F432B8520D;
+struct IEnumerable_1_t1C042E7F918794B3D4892103C9D0DE55D0D49B89;
+struct IEnumerator_1_t44A5BD29425024C69D2E7244DFEEF3410CB1F4CC;
+struct IEnumerator_1_tD6A90A7446DA8E6CF865EDFBBF18C1200BB6D452;
+struct IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82;
+struct IReadOnlyList_1_tD635267541D395F7A97C4F2313F22154371D99E5;
+struct IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D;
+struct List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF;
+struct List_1_t524AA52218730C1F34ECD6B5431C1EF28C50E95B;
+struct List_1_tBA346C76E3EC6E6A77BD38886FBBFD6245243529;
+struct List_1_t495F03F47D827883530F951D563C0BB7340E5995;
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B;
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73;
+struct List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918;
+struct List_1_tDAE0FE35425CA41F38BC087208D35924CB854040;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A;
+struct List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6;
+struct List_1_tED4091EDAC76E5A8B1A2B69E7A3458BF4505F372;
+struct List_1_t639E0482554EC911D0C90D2522DF07DDB79AD467;
+struct List_1_t315AD1D1F1A1FB2B3D3C2A447C32FB2B20FD0461;
+struct ReadOnlyCollection_1_t4DD879EC1E9EE7F61714208E314A2120A78F15F4;
+struct SplineDataDictionary_1_t63E81D65AEDBA30FE245B04BBBBE83697C65F30F;
+struct SplineDataDictionary_1_tFDE0A6054FC694F8B25F1BE62E8397C4D9FB88CC;
+struct SplineDataDictionary_1_t6198DA9EDDEBC198D3781372B0314FF27D7335AF;
+struct SplineDataDictionary_1_tFE43609CA78818B102246E8609BA4D67A80BA2F9;
+struct SplinePath_1_t8A72E7C5FEDC22F1813ACFFBAFBF4B456DFCDC29;
+struct SplinePath_1_tD21220656212F5279F5B4CBEF00D18D97E8E48EA;
+struct List_1U5BU5D_t41647B70666023FC6296E9FEF70A60B81C1E93F2;
+struct SplineSlice_1U5BU5D_tFB041DBE5ACC07F6183C228CEE053727E009B02B;
+struct BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct SplineU5BU5D_t269793D0AB6970E162127FA63505E9B821B85830;
+struct SplineKnotIndexU5BU5D_t17E465AAE8774D1093C9C413F4CB9D59D50A081E;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98;
+struct VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
+struct float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350;
+struct float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251;
+struct KnotLinkU5BU5D_tEF473CF39A21D285DFF1E6390173BB58C82E9C0A;
+struct SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43;
+struct SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct IExtrudeShape_t4053307C629956B770FC1B1210410ADBFA44B775;
+struct ISpline_t4155AE07719AA93F67BA1BA506E8C8AD207E4879;
+struct ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D;
+struct IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82;
+struct KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3;
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76;
+struct SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A;
+struct SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C;
+struct SplinePath_tE1084A861F73C64678055DFCD9B84B3ABC9B4DB6;
+struct SplinePathRef_tA27565276930154D3D14E22CF26B3C01978CBDB8;
+struct SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14;
+struct Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B;
+struct String_t;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2;
+struct SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52;
+
+IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CurveUtility_t0BA1C50D3315A5FEDCE480D56CE3B882A9E0640C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerable_1_t886E4934EB2332A59B1997F770130866B7054489_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_1_t44A5BD29425024C69D2E7244DFEEF3410CB1F4CC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t22382BF2632297D2EB152ED31E4EFA5E7A4350AE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t7DCCC7DD009C02CCD0551FA1BE730FB0086805B9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_tD635267541D395F7A97C4F2313F22154371D99E5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t495F03F47D827883530F951D563C0BB7340E5995_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* float3_t7600B73F092B37F484B12910A5269F30C778D31E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral03CB8733C81A1628BE74F5233B4E1E434AA0BE85;
+IL2CPP_EXTERN_C String_t* _stringLiteral2B0D69F201A63FF37D9FFCF1C064EC8DA831ED89;
+IL2CPP_EXTERN_C String_t* _stringLiteral489397DAD948FDB4B0A4E4F468E7E2C6845A621A;
+IL2CPP_EXTERN_C String_t* _stringLiteral5EF41BD2CC21FC9C5BC0F6D807C9544866772047;
+IL2CPP_EXTERN_C String_t* _stringLiteral62603C3FA236E185A6784AC751690255D59B718B;
+IL2CPP_EXTERN_C String_t* _stringLiteral690BF02630AC0BD6AA6BD08D2C36A28E1FC54F3E;
+IL2CPP_EXTERN_C String_t* _stringLiteral754EE5E30B26C96FDE86BAAFF7C58E0A974C96E6;
+IL2CPP_EXTERN_C String_t* _stringLiteral90863A27891D32438ECC6F17E03FAEC058225808;
+IL2CPP_EXTERN_C String_t* _stringLiteralAB7506B6355893254378DC793D4C47C757F0336B;
+IL2CPP_EXTERN_C String_t* _stringLiteralC495867B14F1B5A70656C0C1B4869302CB4F528C;
+IL2CPP_EXTERN_C String_t* _stringLiteralF24ACA43D665B13729AD4D82E2B6ECB10500BA5E;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7;
+IL2CPP_EXTERN_C String_t* _stringLiteralFCDC5B7EF318C0BE16EAA8ED288842248BC69F2C;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_ToArray_TisSliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52_mCAEFE91AA343B00CFC4A36110E5247799C384613_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* IJobParallelForExtensions_Schedule_TisGetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_m06BDB7853E7E801AB71370FE7B41DE40CD5105A4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* IJobParallelForExtensions_Schedule_TisGetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_m08B4667B39E5725DAD4902F9BDB4D15EF8C0A6FD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Insert_mDD9B88B581FB24BC9AF2FACB395FE66CE045509F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m28E85CD48E20210B71DB671CAD4560F63DAE3B09_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m8FD81C227762E6BAA880D08A0A154333D0BE8E87_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ShapeTypeUtility_CreateShape_mAD9E4488CB4C12677763A23646AD4BFD0E038299_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ShapeTypeUtility_GetShapeType_m03A8CD174922FF775E14CBB1C59808201643FC21_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplinePath_1__ctor_m17999AB4399C4E126E8325F2EABADA96D0CC04D5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineShape_GetPosition_m8336660BFCB013AC9E8A526DACCE0FAFF95A9004_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_AddSpline_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m638B45BFAF9BA7B6EC1EB5A99F01DADAC5C21AF0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_DuplicateSpline_m7CCE8113080EB6862B7313E74F68765EDF18D290_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_EvaluateTangent_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_mCA2D3396F4F78C9CA57A5E2E56B40D88AAF88D38_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_GetNormalizedInterpolation_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m1C3294B17297853213EFE3D66890F52C08DA999E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_RemoveSplineAt_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m8C4A651824831B9930EB2CBAE36A54A98D247529_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_SplitSplineOnKnot_m4355B04CDA84DDFD352158B98E9D7570FA6FEDD6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_0_0_0_var;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9;;
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com;
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com;;
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke;
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke;;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com;
+
+struct BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98;
+struct VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350;
+struct float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251;
+struct SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43;
+struct SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF  : public RuntimeObject
+{
+	List_1U5BU5D_t41647B70666023FC6296E9FEF70A60B81C1E93F2* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tBA346C76E3EC6E6A77BD38886FBBFD6245243529  : public RuntimeObject
+{
+	BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t495F03F47D827883530F951D563C0BB7340E5995  : public RuntimeObject
+{
+	DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tDAE0FE35425CA41F38BC087208D35924CB854040  : public RuntimeObject
+{
+	SplineKnotIndexU5BU5D_t17E465AAE8774D1093C9C413F4CB9D59D50A081E* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E  : public RuntimeObject
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A  : public RuntimeObject
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6  : public RuntimeObject
+{
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct SplinePath_1_t8A72E7C5FEDC22F1813ACFFBAFBF4B456DFCDC29  : public RuntimeObject
+{
+	SplineSlice_1U5BU5D_tFB041DBE5ACC07F6183C228CEE053727E009B02B* ___m_Splines;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_Splits;
+};
+struct Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F  : public RuntimeObject
+{
+	int32_t ___m_Sides;
+	float ___m_Rads;
+};
+struct KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3  : public RuntimeObject
+{
+	KnotLinkU5BU5D_tEF473CF39A21D285DFF1E6390173BB58C82E9C0A* ___m_KnotsLink;
+};
+struct Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023  : public RuntimeObject
+{
+};
+struct ShapeTypeUtility_t730836FD973699B6E253C56E96E14AFDFCAC9E96  : public RuntimeObject
+{
+};
+struct SplineJobs_t643777C2F5393028B47832A02620E9FEFAC82164  : public RuntimeObject
+{
+};
+struct SplineMath_t01DD162F6ED0167A70A6BC21BFE27EDB363FC46F  : public RuntimeObject
+{
+};
+struct SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E  : public RuntimeObject
+{
+};
+struct SplinePathRef_tA27565276930154D3D14E22CF26B3C01978CBDB8  : public RuntimeObject
+{
+	SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43* ___Splines;
+};
+struct SplineTypeUtility_tBCDCD21AD9F7598AD66A7F90B79F55C27AA7663F  : public RuntimeObject
+{
+};
+struct SplineUtility_t20C71600311ED2EC61FA6BE28EEDB65905A65688  : public RuntimeObject
+{
+};
+struct Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2  : public RuntimeObject
+{
+};
+struct Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 
+{
+	List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* ____current;
+};
+struct Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9 
+{
+	List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	Il2CppSharedGenericObject* ____current;
+};
+typedef Il2CppFullySharedGenericStruct Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF;
+struct ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 
+{
+	float ___Item1;
+	int32_t ___Item2;
+};
+struct ValueTuple_2_t9700044DDBCB472B3F3F6E8691934C35DCD8E798 
+{
+	float ___Item1;
+	float ___Item2;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_rawData;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[8];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 
+{
+	uint64_t ___jobGroup;
+	int32_t ___version;
+};
+struct LerpColor_t0DEF8745A41AF4B9E732EBD61C647B45DAF5C9C5 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t LerpColor_t0DEF8745A41AF4B9E732EBD61C647B45DAF5C9C5__padding[1];
+	};
+};
+struct LerpFloat_t36E66F5EFB56E6BB70C522D3B8A32683E830EB97 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t LerpFloat_t36E66F5EFB56E6BB70C522D3B8A32683E830EB97__padding[1];
+	};
+};
+struct LerpFloat2_t221FBE12E370358AFC1B0FC55B1918CC153A2411 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t LerpFloat2_t221FBE12E370358AFC1B0FC55B1918CC153A2411__padding[1];
+	};
+};
+struct LerpFloat3_tCCA43E34B7F39C2AB192C65F097082025E37BEDC 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t LerpFloat3_tCCA43E34B7F39C2AB192C65F097082025E37BEDC__padding[1];
+	};
+};
+struct LerpFloat4_t61DBD58E4B00CD8F74E8A4A98E520D2B98D570D1 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t LerpFloat4_t61DBD58E4B00CD8F74E8A4A98E520D2B98D570D1__padding[1];
+	};
+};
+struct LerpQuaternion_t7834B2B3E83499952DC596CABDCCD205CC3F8332 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t LerpQuaternion_t7834B2B3E83499952DC596CABDCCD205CC3F8332__padding[1];
+	};
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682__padding[1];
+	};
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct SlerpFloat2_tD850DFF059890E64012F2EA55C6BB2F4DAD82A59 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SlerpFloat2_tD850DFF059890E64012F2EA55C6BB2F4DAD82A59__padding[1];
+	};
+};
+struct SlerpFloat3_t0A16796B1CE2E9262461FFA7A583C946A6889768 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SlerpFloat3_t0A16796B1CE2E9262461FFA7A583C946A6889768__padding[1];
+	};
+};
+struct SlerpQuaternion_tB7CE0D1A2196A0FB4628B7F031041CF711268E71 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SlerpQuaternion_tB7CE0D1A2196A0FB4628B7F031041CF711268E71__padding[1];
+	};
+};
+struct SmoothStepFloat_t7E2FE9AA34EEB25A266F6577DC3C975C7D9F46BE 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SmoothStepFloat_t7E2FE9AA34EEB25A266F6577DC3C975C7D9F46BE__padding[1];
+	};
+};
+struct SmoothStepFloat2_tF75BFC95A725BABAF6896BFE9B2B37D235DAB50F 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SmoothStepFloat2_tF75BFC95A725BABAF6896BFE9B2B37D235DAB50F__padding[1];
+	};
+};
+struct SmoothStepFloat3_t31D8E995A00507A076FB6E44D6A2FD8FF39FCED8 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SmoothStepFloat3_t31D8E995A00507A076FB6E44D6A2FD8FF39FCED8__padding[1];
+	};
+};
+struct SmoothStepFloat4_t2EBE4A996AEAA9283C348DC659DF14DE6AF239A1 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t SmoothStepFloat4_t2EBE4A996AEAA9283C348DC659DF14DE6AF239A1__padding[1];
+	};
+};
+struct SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F 
+{
+	int32_t ___Spline;
+	int32_t ___Knot;
+};
+struct SplinePath_tE1084A861F73C64678055DFCD9B84B3ABC9B4DB6  : public SplinePath_1_t8A72E7C5FEDC22F1813ACFFBAFBF4B456DFCDC29
+{
+};
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 
+{
+	float ___x;
+	float ___y;
+};
+struct float3_t7600B73F092B37F484B12910A5269F30C778D31E 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct float4_t545A994996126766890C1F28B43EA823F2410190 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E 
+{
+	uint32_t ___x;
+	uint32_t ___y;
+	uint32_t ___z;
+	uint32_t ___w;
+};
+struct InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332 
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___prefab;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___Prefab;
+	float ___probability;
+	float ___Probability;
+};
+struct InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_pinvoke
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___prefab;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___Prefab;
+	float ___probability;
+	float ___Probability;
+};
+struct InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_com
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___prefab;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___Prefab;
+	float ___probability;
+	float ___Probability;
+};
+struct SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782 
+{
+	int32_t ___m_Index;
+	int32_t ___m_Start;
+	int32_t ___m_End;
+	int32_t ___m_Count;
+	bool ___m_Reverse;
+};
+struct SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_pinvoke
+{
+	int32_t ___m_Index;
+	int32_t ___m_Start;
+	int32_t ___m_End;
+	int32_t ___m_Count;
+	int32_t ___m_Reverse;
+};
+struct SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_com
+{
+	int32_t ___m_Index;
+	int32_t ___m_Start;
+	int32_t ___m_End;
+	int32_t ___m_Count;
+	int32_t ___m_Reverse;
+};
+struct Segment_tF81BBE33BC27980C74F0C932FDEF867AAAB0A9BA 
+{
+	float ___start;
+	float ___length;
+};
+struct ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE 
+{
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___Item1;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___Item2;
+};
+struct Allocator_t996642592271AAD9EE688F142741D512C07B5824 
+{
+	int32_t ___value__;
+};
+struct BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 
+{
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___P0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___P1;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___P2;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___P3;
+};
+struct BezierTangent_t96E6D878F4241BEA588876EBD8CC128A9A0A25D1 
+{
+	int32_t ___value__;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct PathIndexUnit_tC19B7C072F33768FFBAF1E5697A874279A3FB1BD 
+{
+	int32_t ___value__;
+};
+struct ShapeType_t204EA5C2819BD69D80332343534AE581A303F03A 
+{
+	int32_t ___value__;
+};
+struct SliceDirection_tC6D012A0809816078970859D28C0FC921C9C8135 
+{
+	int32_t ___value__;
+};
+struct SplineModification_t1744D7A76CFDE89647F3F191866FAD6C26D8ED46 
+{
+	int32_t ___value__;
+};
+struct SplineType_tB031DC022FBC116795FC12F54F27F101C8205F7D 
+{
+	uint8_t ___value__;
+};
+struct TangentMode_t1339465589FBC1A0B4C94BD94DA285D6CA44E119 
+{
+	int32_t ___value__;
+};
+struct VertexAttribute_tF34C1B76F20CA4AEC9D606BCD37A8A0C4A24C9A6 
+{
+	int32_t ___value__;
+};
+struct VertexAttributeFormat_tD714C51E671502B116ACE5E23F042BA80649D32F 
+{
+	int32_t ___value__;
+};
+struct float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA 
+{
+	float4_t545A994996126766890C1F28B43EA823F2410190 ___c0;
+	float4_t545A994996126766890C1F28B43EA823F2410190 ___c1;
+	float4_t545A994996126766890C1F28B43EA823F2410190 ___c2;
+	float4_t545A994996126766890C1F28B43EA823F2410190 ___c3;
+};
+struct quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA 
+{
+	float4_t545A994996126766890C1F28B43EA823F2410190 ___value;
+};
+struct AlignAxis_t66C7820BEF097133CA4AF9A8773EAE7841795D59 
+{
+	int32_t ___value__;
+};
+struct Method_tF076256F5F185AFCE672903D21784609464B48F8 
+{
+	int32_t ___value__;
+};
+struct OffsetSpace_t814227912E513C789870B15F6DACC740C79498C4 
+{
+	int32_t ___value__;
+};
+struct Space_t2358CC88F454A113EF627243CB22D011AD3156D4 
+{
+	int32_t ___value__;
+};
+struct VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CpositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CnormalU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CtextureU3Ek__BackingField;
+};
+struct Axis_t147F10FB86EFAA438338CAAFF10424C1154CF821 
+{
+	int32_t ___value__;
+};
+struct Setup_tBB2DC8124E070BCADD9524424AD7534A7558BA1F 
+{
+	int32_t ___value__;
+};
+struct NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t92D6D8E4CD8D7A714336724F6315DC2863B9BA86 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 
+{
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___Position;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___TangentIn;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___TangentOut;
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___Rotation;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76  : public RuntimeObject
+{
+	uint8_t ___m_EditModeType;
+	List_1_tBA346C76E3EC6E6A77BD38886FBBFD6245243529* ___m_Knots;
+	float ___m_Length;
+	List_1_tED4091EDAC76E5A8B1A2B69E7A3458BF4505F372* ___m_MetaData;
+	bool ___m_Closed;
+	SplineDataDictionary_1_t63E81D65AEDBA30FE245B04BBBBE83697C65F30F* ___m_IntData;
+	SplineDataDictionary_1_t6198DA9EDDEBC198D3781372B0314FF27D7335AF* ___m_FloatData;
+	SplineDataDictionary_1_tFE43609CA78818B102246E8609BA4D67A80BA2F9* ___m_Float4Data;
+	SplineDataDictionary_1_tFDE0A6054FC694F8B25F1BE62E8397C4D9FB88CC* ___m_ObjectData;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___changed;
+	ValueTuple_2_t9700044DDBCB472B3F3F6E8691934C35DCD8E798 ___m_LastKnotChangeCurveLengths;
+};
+struct SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D 
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___m_Object;
+	RuntimeObject* ___m_Container;
+	int32_t ___m_SplineIndex;
+};
+struct SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D_marshaled_pinvoke
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke ___m_Object;
+	RuntimeObject* ___m_Container;
+	int32_t ___m_SplineIndex;
+};
+struct SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D_marshaled_com
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com* ___m_Object;
+	RuntimeObject* ___m_Container;
+	int32_t ___m_SplineIndex;
+};
+struct SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF 
+{
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___Spline;
+	int32_t ___Modification;
+	int32_t ___KnotIndex;
+	float ___PrevCurveLength;
+	float ___NextCurveLength;
+};
+struct SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_pinvoke
+{
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___Spline;
+	int32_t ___Modification;
+	int32_t ___KnotIndex;
+	float ___PrevCurveLength;
+	float ___NextCurveLength;
+};
+struct SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_com
+{
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___Spline;
+	int32_t ___Modification;
+	int32_t ___KnotIndex;
+	float ___PrevCurveLength;
+	float ___NextCurveLength;
+};
+struct SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 
+{
+	int32_t ___m_Start;
+	int32_t ___m_Count;
+	int32_t ___m_Direction;
+};
+struct SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14  : public RuntimeObject
+{
+	SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___m_Template;
+	int32_t ___m_SplineIndex;
+	int32_t ___m_SideCount;
+	int32_t ___m_Axis;
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 
+{
+	int32_t ___U3CattributeU3Ek__BackingField;
+	int32_t ___U3CformatU3Ek__BackingField;
+	int32_t ___U3CdimensionU3Ek__BackingField;
+	int32_t ___U3CstreamU3Ek__BackingField;
+};
+struct Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51 
+{
+	int32_t ___setup;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___min;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___max;
+	bool ___randomX;
+	bool ___randomY;
+	bool ___randomZ;
+	int32_t ___space;
+};
+struct Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_pinvoke
+{
+	int32_t ___setup;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___min;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___max;
+	int32_t ___randomX;
+	int32_t ___randomY;
+	int32_t ___randomZ;
+	int32_t ___space;
+};
+struct Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_com
+{
+	int32_t ___setup;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___min;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___max;
+	int32_t ___randomX;
+	int32_t ___randomY;
+	int32_t ___randomZ;
+	int32_t ___space;
+};
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	String_t* ____paramName;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 
+{
+	NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 ___m_Knots;
+	NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 ___m_Curves;
+	NativeArray_1_t92D6D8E4CD8D7A714336724F6315DC2863B9BA86 ___m_SegmentLengthsLookupTable;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___m_UpVectorsLookupTable;
+	bool ___m_Closed;
+	float ___m_Length;
+};
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke
+{
+	NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 ___m_Knots;
+	NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 ___m_Curves;
+	NativeArray_1_t92D6D8E4CD8D7A714336724F6315DC2863B9BA86 ___m_SegmentLengthsLookupTable;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___m_UpVectorsLookupTable;
+	int32_t ___m_Closed;
+	float ___m_Length;
+};
+struct NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com
+{
+	NativeArray_1_t6D04049B466F6CBF136507BF642A2157F1526E92 ___m_Knots;
+	NativeArray_1_t876D97A683FF20D578BCC2249207682765E4A6B1 ___m_Curves;
+	NativeArray_1_t92D6D8E4CD8D7A714336724F6315DC2863B9BA86 ___m_SegmentLengthsLookupTable;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___m_UpVectorsLookupTable;
+	int32_t ___m_Closed;
+	float ___m_Length;
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52  : public RuntimeObject
+{
+	int32_t ___Index;
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___Range;
+};
+struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
+{
+	RuntimeObject* ____actualValue;
+};
+struct GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169 
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___Spline;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Positions;
+};
+struct GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_pinvoke
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke ___Spline;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Positions;
+};
+struct GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_com
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com ___Spline;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Positions;
+};
+struct GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA 
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___Spline;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Positions;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Tangents;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Normals;
+};
+struct GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_pinvoke
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke ___Spline;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Positions;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Tangents;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Normals;
+};
+struct GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_com
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com ___Spline;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Positions;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Tangents;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___Normals;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct SplineComponent_t9EC6F06E1C7AAA02A0300253479CE0195B3889C5  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ___m_AlignAxisToVector;
+};
+struct SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___m_Spline;
+	SplineU5BU5D_t269793D0AB6970E162127FA63505E9B821B85830* ___m_Splines;
+	KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* ___m_Knots;
+	List_1_t524AA52218730C1F34ECD6B5431C1EF28C50E95B* ___m_ReorderedSplinesIndices;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___m_RemovedSplinesIndices;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___m_AddedSplinesIndices;
+	ReadOnlyCollection_1_t4DD879EC1E9EE7F61714208E314A2120A78F15F4* ___m_ReadOnlySplines;
+	Dictionary_2_tB28DDF7F7D091331094F465AA65F9483770FDB6D* ___m_NativeSplinesCache;
+	float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___m_NativeSplinesCacheTransform;
+};
+struct SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C  : public SplineComponent_t9EC6F06E1C7AAA02A0300253479CE0195B3889C5
+{
+	SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___m_Container;
+	List_1_t315AD1D1F1A1FB2B3D3C2A447C32FB2B20FD0461* ___m_ItemsToInstantiate;
+	int32_t ___m_Method;
+	int32_t ___m_Space;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Spacing;
+	int32_t ___m_Up;
+	int32_t ___m_Forward;
+	Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51 ___m_PositionOffset;
+	Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51 ___m_RotationOffset;
+	Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51 ___m_ScaleOffset;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___m_DeprecatedInstances;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_InstancesRoot;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___m_Instances;
+	bool ___m_InstancesCacheDirty;
+	bool ___m_AutoRefresh;
+	InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332 ___m_CurrentItem;
+	bool ___m_SplineDirty;
+	float ___m_MaxProbability;
+	int32_t ___m_Seed;
+	List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918* ___m_TimesCache;
+	List_1_t0D1C46FD8DDDE974D93CA4F3474EEC05AF950918* ___m_LengthsCache;
+};
+struct List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF_StaticFields
+{
+	List_1U5BU5D_t41647B70666023FC6296E9FEF70A60B81C1E93F2* ___s_emptyArray;
+};
+struct List_1_tBA346C76E3EC6E6A77BD38886FBBFD6245243529_StaticFields
+{
+	BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* ___s_emptyArray;
+};
+struct List_1_t495F03F47D827883530F951D563C0BB7340E5995_StaticFields
+{
+	DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* ___s_emptyArray;
+};
+struct List_1_tDAE0FE35425CA41F38BC087208D35924CB854040_StaticFields
+{
+	SplineKnotIndexU5BU5D_t17E465AAE8774D1093C9C413F4CB9D59D50A081E* ___s_emptyArray;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E_StaticFields
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___s_emptyArray;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A_StaticFields
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___s_emptyArray;
+};
+struct List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6_StaticFields
+{
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ___s_emptyArray;
+};
+struct Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_StaticFields
+{
+	float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* ___k_Sides;
+};
+struct SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticFields
+{
+	VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* ___k_PipeVertexAttribs;
+	Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* ___s_DefaultShape;
+	bool ___s_IsConvex;
+	bool ___s_IsConvexComputed;
+};
+struct Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_StaticFields
+{
+	float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* ___k_Sides;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_StaticFields
+{
+	U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2* ___U3CU3E9;
+	Func_2_tD86A9956EA04907C34155DEEFFBD126A3C063B4C* ___U3CU3E9__124_0;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
+{
+	float ___Epsilon;
+	float ___ApproxEpsilon;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticFields
+{
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___Invalid;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_StaticFields
+{
+	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___zero;
+};
+struct float3_t7600B73F092B37F484B12910A5269F30C778D31E_StaticFields
+{
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E ___zero;
+};
+struct float4_t545A994996126766890C1F28B43EA823F2410190_StaticFields
+{
+	float4_t545A994996126766890C1F28B43EA823F2410190 ___zero;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA_StaticFields
+{
+	float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___identity;
+};
+struct quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_StaticFields
+{
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___identity;
+};
+struct Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_StaticFields
+{
+	Action_3_t0E98E0A449BB0D20BDD51F78F86E7402FF047DDB* ___Changed;
+};
+struct SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_StaticFields
+{
+	Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583* ___SplineAdded;
+	Action_2_tAA89C72765AA04916FA681DF3CDA005CB52C9583* ___SplineRemoved;
+	Action_3_t0F013A6C0CD6A36F02502CE613BA10844E090AF5* ___SplineReordered;
+	List_1_t639E0482554EC911D0C90D2522DF07DDB79AD467* ___s_AllocPreventionHelperBuffer;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2  : public RuntimeArray
+{
+	ALIGN_FIELD (8) VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 m_Items[1];
+
+	inline VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52* m_Items[1];
+
+	inline SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float3_t7600B73F092B37F484B12910A5269F30C778D31E m_Items[1];
+
+	inline float3_t7600B73F092B37F484B12910A5269F30C778D31E GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float3_t7600B73F092B37F484B12910A5269F30C778D31E* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float3_t7600B73F092B37F484B12910A5269F30C778D31E value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float3_t7600B73F092B37F484B12910A5269F30C778D31E GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float3_t7600B73F092B37F484B12910A5269F30C778D31E* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float3_t7600B73F092B37F484B12910A5269F30C778D31E value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213  : public RuntimeArray
+{
+	ALIGN_FIELD (8) BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 m_Items[1];
+
+	inline BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+	inline float GetAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1) const
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1)
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t i0, il2cpp_array_size_t i1, float value)
+	{
+		il2cpp_array_size_t i0Bound = bounds[0].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i0, i0Bound);
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+		IL2CPP_ARRAY_BOUNDS_CHECK(i1, i1Bound);
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1) const
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1)
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t i0, il2cpp_array_size_t i1, float value)
+	{
+		il2cpp_array_size_t i1Bound = bounds[1].length;
+
+		il2cpp_array_size_t index = i0 * i1Bound + i1;
+		m_Items[index] = value;
+	}
+};
+struct TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 m_Items[1];
+
+	inline float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppSharedGenericObject* m_Items[1];
+
+	inline Il2CppSharedGenericObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Il2CppSharedGenericObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke(const NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9& unmarshaled, NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke_back(const NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke& marshaled, NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9& unmarshaled);
+IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke_cleanup(NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com(const NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9& unmarshaled, NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_back(const NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com& marshaled, NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9& unmarshaled);
+IL2CPP_EXTERN_C void NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_cleanup(NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshaled_com& marshaled);
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_EvaluatePosition_TisNativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_mCBD21E8D2377B957C4C1331821F9161EF62B7962 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___0_spline, float ___1_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_Evaluate_TisNativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_m90BEE432B7497E507E16CFE73233F7DBB4738552 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___0_spline, float ___1_t, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___2_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___3_tangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___4_upVector, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 IJobParallelForExtensions_Schedule_TisGetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_m08B4667B39E5725DAD4902F9BDB4D15EF8C0A6FD (GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169 ___0_jobData, int32_t ___1_arrayLength, int32_t ___2_innerloopBatchCount, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___3_dependsOn, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 IJobParallelForExtensions_Schedule_TisGetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_m06BDB7853E7E801AB71370FE7B41DE40CD5105A4 (GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA ___0_jobData, int32_t ___1_arrayLength, int32_t ___2_innerloopBatchCount, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___3_dependsOn, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueTuple_2__ctor_mAE225F0F8FE980BE29873A72A49BA3C3E6A5EB88 (ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item1, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_item2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* Enumerable_ToArray_TisIl2CppSharedGenericObject_mCEC6A846A11C893E2B3BE3B6D36035AD28BE6CF5_gshared (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplinePath_1__ctor_m22A27CADD7F0062E76E4E10D90A2C4214B38578A_gshared (SplinePath_1_tD21220656212F5279F5B4CBEF00D18D97E8E48EA* __this, RuntimeObject* ___0_slices, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m28E85CD48E20210B71DB671CAD4560F63DAE3B09 (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m7F79918A071C0B2A29FEBFB3D2E3EEF303D29A29 (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, int32_t ___0_index, double ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66 (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m8FD81C227762E6BAA880D08A0A154333D0BE8E87 (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_inline (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_mDD9B88B581FB24BC9AF2FACB395FE66CE045509F (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, int32_t ___0_index, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineUtility_GetNormalizedInterpolation_TisIl2CppSharedGenericObject_mF8EB8F035415BF1AB222D89BAFA80DD70F507E67_gshared (Il2CppSharedGenericObject* ___0_spline, float ___1_t, int32_t ___2_originalPathUnit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_EvaluateTangent_TisIl2CppSharedGenericObject_mDA7FE775663B7423968786FF955DA2AA400738A3_gshared (Il2CppSharedGenericObject* ___0_spline, float ___1_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_EvaluatePosition_TisIl2CppSharedGenericObject_mA8BC2E0C95F0D0993B5D066F73CE880E7B35BBB9_gshared (Il2CppSharedGenericObject* ___0_spline, float ___1_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueTuple_2__ctor_m97781CA41AC31FBC101049FC8A679C53E01EA32E (ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6* __this, float ___0_item1, int32_t ___1_item2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1 (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9 List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mFE1EBE6F6425283FEAEAE7C79D02CDE4F9D367E8_fshared (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_UnlinkKnots_TisIl2CppSharedGenericObject_mE637AB004123F4BDDC7966EE096308BBE5B866A4_gshared (Il2CppSharedGenericObject* ___0_container, RuntimeObject* ___1_knots, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m2B096A69E95EF2C7A223BA853D66AEC59C4A5C25_gshared (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E (List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mA63CF9E8B5E2EF01FDD916F20047025D34064ABA (List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* __this, int32_t ___0_index, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_LinkKnots_TisIl2CppSharedGenericObject_m4CC957CE224D406231D1CE760E3A7494FB80B750_gshared (Il2CppSharedGenericObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_knotA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___2_knotB, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_RemoveSplineAt_TisIl2CppSharedGenericObject_m2F58360DA6EA9A9925B5061FEBCC782E59EBCE0D_gshared (Il2CppSharedGenericObject* ___0_container, int32_t ___1_splineIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineUtility_AddSpline_TisIl2CppSharedGenericObject_m11476E6C536DA9FF3FE0756A7B16E7CE5DCE5020_gshared (Il2CppSharedGenericObject* ___0_container, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m5228B46F845892F0F239CC9D7314DF4BA90F6DDE (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494 (float ___0_minInclusive, float ___1_maxInclusive, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Offset_CheckMinMaxValidity_mA583F150937384544F1178DA23B85A7687132E1A (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m4427767824F8E639FE24CC9DD496A95DF2C6CCA6 (U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 Object_GetEntityId_mA47FDD98E6DEC141206BD6B02F31B6436C6EF1D7 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_EvaluatePosition_TisNativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_mCBD21E8D2377B957C4C1331821F9161EF62B7962 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___0_spline, float ___1_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void GetPosition_Execute_mA71BAE9674CAECC53ACF77523CD73753501781CE (GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_Evaluate_TisNativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_m90BEE432B7497E507E16CFE73233F7DBB4738552 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___0_spline, float ___1_t, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___2_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___3_tangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___4_upVector, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void GetPositionTangentNormal_Execute_mC6C765C3876B89491599EBC187B2AA519C09DD1B (GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 IJobParallelForExtensions_Schedule_TisGetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_m08B4667B39E5725DAD4902F9BDB4D15EF8C0A6FD (GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169 ___0_jobData, int32_t ___1_arrayLength, int32_t ___2_innerloopBatchCount, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___3_dependsOn, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JobHandle_Complete_mDCED35A125AAB37EDDAB2E31C805B4904B614A4A (JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 IJobParallelForExtensions_Schedule_TisGetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_m06BDB7853E7E801AB71370FE7B41DE40CD5105A4 (GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA ___0_jobData, int32_t ___1_arrayLength, int32_t ___2_innerloopBatchCount, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___3_dependsOn, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_otherIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_Equals_mE695B045700A70C6E31AF9051FE42AFBD1D5095E (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineKnotIndex_GetHashCode_m300A8FFA4CBA8246F1C17549B6F9662FF33BAF66 (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SplineKnotIndex_ToString_m37121F48A4DE10B2B87A7F6D5BA6435F6B36018D (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, int32_t ___0_spline, int32_t ___1_knot, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE SplineMath_RayLineNearestPoint_m4C3EA55AC707B6096E8E1D046A10C27EF1F2B99C (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE SplineMath_RayLineNearestPoint_m8547F74AD118BB5BB2FC9AEC97EB94B82784E859 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_b, float* ___4_rayParam, float* ___5_lineParam, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineMath_RayLineParameter_mE7496A4CE51F43C9740032F0DAD6F0BA881CD4FE (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_lineOrigin, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_lineDir, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_saturate_m1F6367213DC93C866B8B2244B17F23968FF1AED6_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueTuple_2__ctor_mAE225F0F8FE980BE29873A72A49BA3C3E6A5EB88 (ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item1, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_item2, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Implicit_m040FCA97192E8ACF8DC585AE73FAD82D9685F066_inline (float ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_select_mEF61E83E746E30CB99DEE447C8CE6604F3F0A924_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_falseValue, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_trueValue, bool ___2_test, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline (float ___0_valueToClamp, float ___1_lowerBound, float ___2_upperBound, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineMath_PointLineNearestPoint_m3ED1029ACA6ACC44F056F1797E1B8F3D2BA50CF0 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_p, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_b, float* ___3_lineParam, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineMesh_GetVertexAndIndexCount_m1AB722E2955BDB50FF98B0EFC8A068EB97AFC34F (int32_t ___0_sides, int32_t ___1_segments, bool ___2_capped, bool ___3_closed, bool ___4_closeRing, int32_t* ___5_vertexCount, int32_t* ___6_indexCount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VertexAttributeDescriptor__ctor_m713B31395FB13FDEB2665F5C4C31572D5875A43A (VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76* __this, int32_t ___0_attribute, int32_t ___1_format, int32_t ___2_dimension, int32_t ___3_stream, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Circle__ctor_mAFEBAFCF3FD4424A2C457ED7A88D8D8F77D8EAAE (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_position_mC88BF60A3235848A2F5014D8F0D0E87202440DAE_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VertexData_set_position_mF2A410115F8D57AB53DEA3C75685BF88CD96089D_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_normal_m7694BE344AEDDC46B2766CFC02C1F506466A5EB5_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VertexData_set_normal_m71EC0858D9FD213A6619C6F969C03F293EA23187_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 VertexData_get_texture_mE696CCAD7AD2A7F4A94448A4DA0780EEB75BC700_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VertexData_set_texture_m40C9D62DEC80DA23C7092789CA3F8864E11F6D29_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+inline SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43* Enumerable_ToArray_TisSliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52_mCAEFE91AA343B00CFC4A36110E5247799C384613 (RuntimeObject* ___0_source, const RuntimeMethod* method)
+{
+	return ((  SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43* (*) (RuntimeObject*, const RuntimeMethod*))Enumerable_ToArray_TisIl2CppSharedGenericObject_mCEC6A846A11C893E2B3BE3B6D36035AD28BE6CF5_gshared)(___0_source, method);
+}
+inline void SplinePath_1__ctor_m17999AB4399C4E126E8325F2EABADA96D0CC04D5 (SplinePath_1_t8A72E7C5FEDC22F1813ACFFBAFBF4B456DFCDC29* __this, RuntimeObject* ___0_slices, const RuntimeMethod* method)
+{
+	((  void (*) (SplinePath_1_t8A72E7C5FEDC22F1813ACFFBAFBF4B456DFCDC29*, RuntimeObject*, const RuntimeMethod*))SplinePath_1__ctor_m22A27CADD7F0062E76E4E10D90A2C4214B38578A_gshared)(__this, ___0_slices, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_Item_m99AAFB6C1F7595D844E1D8AC912B7AC818F57BEF (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRange__ctor_mBD384AF9E33176CD8412B30D5B650EA2D3597271 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_start, int32_t ___1_count, int32_t ___2_direction, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_abs_m60792D8BFB76DDDECDF8445E2DA227F0A9F5FD51_inline (int32_t ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Direction_mB267FF0827A7AB70131F2C98301A4DBD6E8D0A1C_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRangeEnumerator__ctor_m301A9C9AB2BD0D0476E759E10D16BFAC666402E5 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineRange_GetEnumerator_m18E1A3F37D70D222E02E6403A09923E527FD2718 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineRange_System_Collections_IEnumerable_GetEnumerator_mBC4ECC83BCA21FB318F73DA436D3A5F4EF9A054A (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_End_mFDEA15F9DBE6BAB51D2C3EC483EAB3A7DD21ADAB (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SplineRange_ToString_mD54B16AEBFDC7F3B63897117F64C675011682C32 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineRangeEnumerator_MoveNext_mD7F160934A6C7FC1A43387F1F02A3B082878A36B (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRangeEnumerator_Reset_m239822992C54B013C18EF864BC10CAC75F65D9F6 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRangeEnumerator_get_Current_m878CFC6620D283BD9B083C75F75D0557DC05DF56 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineRangeEnumerator_System_Collections_IEnumerator_get_Current_mCCF53031B3BE064CAFD663BD491CEB6FFC412778 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRangeEnumerator_Dispose_m64415DB83EC462A2CE734557A84BE4EDFBA08A8D (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m918767C5956A2384AA39CBEA32A2A722DE32B2F8_inline (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t495F03F47D827883530F951D563C0BB7340E5995*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline int32_t List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m28E85CD48E20210B71DB671CAD4560F63DAE3B09 (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m7F79918A071C0B2A29FEBFB3D2E3EEF303D29A29 (List_1_t495F03F47D827883530F951D563C0BB7340E5995* __this, int32_t ___0_index, double ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* SplineUtility_GetNurbsBasisFunctions_mA59543B7FDC8058F7624EEF600AFAA0D312D4E88 (int32_t ___0_degree, float ___1_t, List_1_t495F03F47D827883530F951D563C0BB7340E5995* ___2_knotVector, int32_t ___3_span, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66 (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline (float ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineUtility_GetSubdivisionCount_m6AF53FEA69AAE85344725F75CAF2ACB65C7BC1B5 (float ___0_length, int32_t ___1_resolution, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_floor_mA14E7C30508D82A8766C2C6EC71948DA38E20EC4_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_inverse_m8305E4E7E64CA25699FB81534CA2CFFE4E760B81_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_mul_m4540C50F543A18949B785DE65D8F3E18ED6C9F20_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_v, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetAutoSmoothTangent_mE4BE33A6759205EC5F2E47B781696050AC8E1966 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_next, float ___2_tension, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 SplineUtility_GetAutoSmoothKnot_mB67DC8039EE77FC60C60BB0B8540E2FFD7748C97 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_normal, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 SplineUtility_GetAutoSmoothKnot_m627B2A1DAA0EE92E1DA18D0E44490D3E37206C0E (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_normal, float ___4_tension, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetAutoSmoothTangent_mDA45A4EAD4D0BB890E66139BA757D80FDBD17E15 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_current, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, float ___3_tension, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_val, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA SplineUtility_GetKnotRotation_m4FF18AA514A9FE46F4A61FE759F778B4F5E7F67A (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_tangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_normal, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierKnot__ctor_mB37521C440E51D7DCD058392D873B8EF55CFFCBA (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_tangentIn, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_tangentOut, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___3_rotation, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_toDirection, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA Quaternion_op_Implicit_m3B5888709B4687392B98248D087D839919DF62AF_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_q, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_forward_m47650C87CA1ED22F33A1D7791213461F261594A1_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_defaultvalue, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_planeNormal, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_right_mC65DC395C2545A859F63C60699EF47B84A3D0AD1_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_LookRotationSafe_mE8932C641E5AEFCF2B57885C3790998EC7D89670 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_forward, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_up, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineContainer_get_Spline_m7029D34D27F67B91152B2D1FA1ABDDC1FE3CA1AB (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot_op_Subtraction_mFF9648A5D10867530A17CE62DF6AE66E87B101DF (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_knot, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m8FD81C227762E6BAA880D08A0A154333D0BE8E87 (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_inline (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_mDD9B88B581FB24BC9AF2FACB395FE66CE045509F (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, int32_t ___0_index, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_normalize_m4D1B19FBF19DA53FD9183A7AA8B014EA44535D61_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_FitSplineToPointsStepInternal_mE9E22FB99D22AADF00076BB6709086EAC8B541A6 (RuntimeObject* ___0_allPoints, int32_t ___1_rangeStart, int32_t ___2_rangeEnd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_leftTangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___4_rightTangent, float ___5_errorThreshold, bool ___6_closed, bool ___7_splineClosed, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** ___8_spline, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_RemoveAt_m95A3C8A939849C0B772FC18874D1DC5A0EA8E597 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_set_Closed_m0020DC57C5CCA06C08FE3E75B16291B1D970CBB3 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, bool ___0_value, const RuntimeMethod* method) ;
+inline float SplineUtility_GetNormalizedInterpolation_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m1C3294B17297853213EFE3D66890F52C08DA999E (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, float ___1_t, int32_t ___2_originalPathUnit, const RuntimeMethod* method)
+{
+	return ((  float (*) (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, float, int32_t, const RuntimeMethod*))SplineUtility_GetNormalizedInterpolation_TisIl2CppSharedGenericObject_mF8EB8F035415BF1AB222D89BAFA80DD70F507E67_gshared)(___0_spline, ___1_t, ___2_originalPathUnit, method);
+}
+inline float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_EvaluateTangent_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_mCA2D3396F4F78C9CA57A5E2E56B40D88AAF88D38 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, float ___1_t, const RuntimeMethod* method)
+{
+	return ((  float3_t7600B73F092B37F484B12910A5269F30C778D31E (*) (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, float, const RuntimeMethod*))SplineUtility_EvaluateTangent_TisIl2CppSharedGenericObject_mDA7FE775663B7423968786FF955DA2AA400738A3_gshared)(___0_spline, ___1_t, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_CalculatePreferredNormalForDirection_mC5B5916806B4BD20DEFC7C4425CD8E1D97DD0334 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_splineDirection, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 Spline_GetCurve_mDAD6A01E094E60B0F7ACFEA80874FCE08018BEBC (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E CurveUtility_EvaluateUpVector_mAB431298420838BF31125CA6F5BE749938E60D20 (BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 ___0_curve, float ___1_t, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_startUp, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_endUp, bool ___4_fixEndUpMismatch, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentModeNoNotify_m238C211DF84C92F3DA110173F66AD5B4E89155A0 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, int32_t ___1_mode, int32_t ___2_main, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_item, int32_t ___1_mode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineUtility_GenerateSplineFromTValues_mCC45F3B6653E62B3D1A64149A6EF454BB538A20A (RuntimeObject* ___0_allPoints, int32_t ___1_rangeStart, int32_t ___2_rangeEnd, bool ___3_closed, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___4_tValues, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___5_leftTangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___6_rightTangent, const RuntimeMethod* method) ;
+inline float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, float ___1_t, const RuntimeMethod* method)
+{
+	return ((  float3_t7600B73F092B37F484B12910A5269F30C778D31E (*) (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, float, const RuntimeMethod*))SplineUtility_EvaluatePosition_TisIl2CppSharedGenericObject_mA8BC2E0C95F0D0993B5D066F73CE880E7B35BBB9_gshared)(___0_spline, ___1_t, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 SplineUtility_ComputeMaxError_m42F18793DAAED8D527BC13D220522F7BC5B9E7FC (RuntimeObject* ___0_allPoints, int32_t ___1_rangeStart, int32_t ___2_rangeEnd, float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ___3_positions, float ___4_errorThreshold, bool ___5_splineClosed, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_Knots_mE5D749DA585ABE6D3D475E42143119FC414812C5_inline (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_Bernstein_mC30BA73DB354B37A17F8628F5100ED265FDDFC15 (float ___0_t, float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ___1_bezier, int32_t ___2_degree, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_CalculateCenterTangent_m83B98E90B8F3A153986D633791CA2C0CC3BB0ED4 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_prevPoint, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_centerPoint, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_nextPoint, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Add_m49E9A6EB6BB110B6ACA41DE57347E04482055D7F (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_CopyTo_mFD42E3443AB3B850ED6F19359698E242A08E1BAB (RuntimeArray* __this, RuntimeArray* ___0_array, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueTuple_2__ctor_m97781CA41AC31FBC101049FC8A679C53E01EA32E (ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6* __this, float ___0_item1, int32_t ___1_item2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KnotLinkCollection_TryGetKnotLinks_m3BB720E3EF49A6BF83E61B6058AF558D19929353 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knotIndex, RuntimeObject** ___1_linkedKnots, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_op_Equality_mD56520483C36684D2AB5BAAD5C67E24C2EE7612F (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_indexA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_indexB, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineInfo__ctor_mC0BBD2BB4E6C25F28C4C87BF7F578E642AA8C007 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, RuntimeObject* ___0_container, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_ReverseFlow_mF0BDE339529F85DF2C77BF84261FC0045D04A2E0 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D ___0_splineInfo, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineInfo_get_Spline_m9F5B7F9C1AB780C8F67EE8618B245021AF8453D3 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* Spline_ToArray_m1AE3A85A456B9C2D6D7989637815CD54B3E4CE97 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+inline void List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0DFCF624E6508BEDE80 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KnotLinkCollection_GetKnotLinks_m99CC07F0F56E5B06AA43E1D2F277B4295E32AC63 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knotIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1 (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+inline void List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_inline (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* __this, List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF*, List_1_tDAE0FE35425CA41F38BC087208D35924CB854040*, const RuntimeMethod*))List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline)(__this, ___0_item, method);
+}
+inline Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 List_1_GetEnumerator_mFE4EE193F45B84B10C2FD99BCEC5EF809E13D5AA (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 (*) (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF*, const RuntimeMethod*))List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m8B038C68DE92B8DD2F4F0EAFA7F16BEAC635DB93 (Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04*, const RuntimeMethod*))Enumerator_Dispose_mFE1EBE6F6425283FEAEAE7C79D02CDE4F9D367E8_fshared)(__this, method);
+}
+inline List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* Enumerator_get_Current_m7DA6647598BF7826B5C87B907D2D52023D1E8FE1_inline (Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04* __this, const RuntimeMethod* method)
+{
+	return ((  List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* (*) (Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04*, const RuntimeMethod*))Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline)(__this, method);
+}
+inline void SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC (RuntimeObject* ___0_container, RuntimeObject* ___1_knots, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*))SplineUtility_UnlinkKnots_TisIl2CppSharedGenericObject_mE637AB004123F4BDDC7966EE096308BBE5B866A4_gshared)(___0_container, ___1_knots, method);
+}
+inline bool Enumerator_MoveNext_mC746B086DA24CA14F54B4F645C571565CD53DA91 (Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04*, const RuntimeMethod*))Enumerator_MoveNext_m2B096A69E95EF2C7A223BA853D66AEC59C4A5C25_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA SplineInfo_get_LocalToWorld_m869A5B6BA8ED932D7BEB13E3B10DCC8481476880 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 BezierKnot_Transform_m84574D7BA783D2E66950698761338B142F961DD6 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3* __this, float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_matrix, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_AxisAngle_m7128DCF3F8BB27DA565E838EF8B066047D7F34EE_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_axis, float ___1_angle, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_normalizesafe_m2DC5460F1FFF1E5C217C0AD73F0CE6B0BF5D4433_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_mul_m6A4CC556E38C7230745BB7637AF34A8867A4335C_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_SetTangentMode_mA5E280D4663CB87BD2BD26837AC7AFC07DC06B25 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, int32_t ___1_mode, int32_t ___2_main, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mE6A8F12587FEB3AFD9D8299A9A2912C0E5AA73AE_inline (List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tDAE0FE35425CA41F38BC087208D35924CB854040*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E (List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Int32_Equals_mC819D19A661B95BE253FB1769FD4D91961D20722 (int32_t* __this, int32_t ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mA63CF9E8B5E2EF01FDD916F20047025D34064ABA (List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* __this, int32_t ___0_index, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_value, const RuntimeMethod* method) ;
+inline void SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795 (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_knotA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___2_knotB, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F, const RuntimeMethod*))SplineUtility_LinkKnots_TisIl2CppSharedGenericObject_m4CC957CE224D406231D1CE760E3A7494FB80B750_gshared)(___0_container, ___1_knotA, ___2_knotB, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_ReverseFlow_m0CA35F44F489A99E8C1FF7B5CEC197E6F33CB5B6 (RuntimeObject* ___0_container, int32_t ___1_splineIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_m8B3FA5B3E7285F75CA447A9D5D1ED3B655A52BA7 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_knot, int32_t ___2_mode, const RuntimeMethod* method) ;
+inline bool SplineUtility_RemoveSplineAt_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m8C4A651824831B9930EB2CBAE36A54A98D247529 (RuntimeObject* ___0_container, int32_t ___1_splineIndex, const RuntimeMethod* method)
+{
+	return ((  bool (*) (RuntimeObject*, int32_t, const RuntimeMethod*))SplineUtility_RemoveSplineAt_TisIl2CppSharedGenericObject_m2F58360DA6EA9A9925B5061FEBCC782E59EBCE0D_gshared)(___0_container, ___1_splineIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Insert_mCD9F4A9B4C656167F7DC2C2D7C22FD01A671D0F1 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_index, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_knot, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_IsValid_mA84D202E2031DC11F51F9BA2E2935EEFFE6194D1 (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+inline Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineUtility_AddSpline_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m638B45BFAF9BA7B6EC1EB5A99F01DADAC5C21AF0 (RuntimeObject* ___0_container, const RuntimeMethod* method)
+{
+	return ((  Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* (*) (RuntimeObject*, const RuntimeMethod*))SplineUtility_AddSpline_TisIl2CppSharedGenericObject_m11476E6C536DA9FF3FE0756A7B16E7CE5DCE5020_gshared)(___0_container, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52 (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KnotLinkCollection_Link_m0778DC1C651ADF32E6E087A9CE23C5AC416E4230 (KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_knotA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_knotB, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IndexOutOfRangeException__ctor_mFD06819F05B815BE2D6E826D4E04F4C449D0A425 (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Spline_get_Closed_m7017D6D64D461D2AFAA4984D4266184FF8D8CD1A_inline (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F SplineUtility_DuplicateKnot_mB41751DD45F7BA7D33F021984532EB626538072E (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_originalKnot, int32_t ___2_targetIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_DuplicateSpline_m7CCE8113080EB6862B7313E74F68765EDF18D290 (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_fromKnot, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___2_toKnot, int32_t* ___3_newSplineIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Spline_Resize_m7ABFDA7B2A0B377777F10AC34E05FC729B0B2E0A (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, int32_t ___0_newSize, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE_inline (float ___0_start, float ___1_end, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LerpFloat_Interpolate_mC2250AFD96D606365D75EFCB2C7DBD1AD3316D12 (LerpFloat_t36E66F5EFB56E6BB70C522D3B8A32683E830EB97* __this, float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_lerp_mE1C04E52FE6B635A83114ADB5B139E78CE21AB8A_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_start, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_end, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 LerpFloat2_Interpolate_m55250BBC2B984D7F337DFB5064DE1EDF528959B7 (LerpFloat2_t221FBE12E370358AFC1B0FC55B1918CC153A2411* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_lerp_mC44143852AACD99C79CE0F74CCAA482818913B67_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_start, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_end, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E LerpFloat3_Interpolate_m3A01FB6713F3F1BD2DE6270154E2D81BCBB7F842 (LerpFloat3_tCCA43E34B7F39C2AB192C65F097082025E37BEDC* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_lerp_mBC69C2BA9C26F6D403D71F9BEA8525B85E3F488F_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_start, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_end, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 LerpFloat4_Interpolate_mEEFD64E1996294E38096A11A004B2F1F9346FD5A (LerpFloat4_t61DBD58E4B00CD8F74E8A4A98E520D2B98D570D1* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SlerpFloat2_Interpolate_mE95216BBDD026050B471EA28F1A0874DDFCE7C03 (SlerpFloat2_tD850DFF059890E64012F2EA55C6BB2F4DAD82A59* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SlerpFloat3_Interpolate_mB13949FAD0B7548D3484CEABFC842A74B64280C3 (SlerpFloat3_t0A16796B1CE2E9262461FFA7A583C946A6889768* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_nlerp_m3C889F024BF2243BBA5BD5E9F55F74D1E8B25BB9_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q1, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_q2, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA LerpQuaternion_Interpolate_mAFA296C78A74732829C68516AF5EBC232AF6F9FB (LerpQuaternion_t7834B2B3E83499952DC596CABDCCD205CC3F8332* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F LerpColor_Interpolate_mFC4EBE7D430EBD12B25E1B31C3AE20C0C21B45C2 (LerpColor_t0DEF8745A41AF4B9E732EBD61C647B45DAF5C9C5* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_smoothstep_m41BDC7C43EF4C9936E8BFDF663EE13588DD2BC09_inline (float ___0_xMin, float ___1_xMax, float ___2_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SmoothStepFloat_Interpolate_m6FFF88FAB79A8A4C40E23A8F88E92236370558D0 (SmoothStepFloat_t7E2FE9AA34EEB25A266F6577DC3C975C7D9F46BE* __this, float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SmoothStepFloat2_Interpolate_mC38DACD28F22459593A3EC358B705AE3205365A7 (SmoothStepFloat2_tF75BFC95A725BABAF6896BFE9B2B37D235DAB50F* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SmoothStepFloat3_Interpolate_mACBA790B08005BB1104BFB6846293C0E7918C66C (SmoothStepFloat3_t31D8E995A00507A076FB6E44D6A2FD8FF39FCED8* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 SmoothStepFloat4_Interpolate_mFF86E473FA9CA39624330F95FB6D91FE26313B1B (SmoothStepFloat4_t2EBE4A996AEAA9283C348DC659DF14DE6AF239A1* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_slerp_mFD223CD2E759A62F90EDFBDC2DE58884F4FF225D_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q1, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_q2, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA SlerpQuaternion_Interpolate_m698A01EC6CFEB35A9887D6CB3F30332807CC9141 (SlerpQuaternion_tB7CE0D1A2196A0FB4628B7F031041CF711268E71* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, String_t* ___1_paramName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Square__ctor_m6EF9B5E789460A037B5210DD2FECDA837F128252 (Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Road__ctor_mF275AE081F20F6654BF0FA9FA70C0F849015D828 (Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineShape__ctor_mA8464A28AC3451B22C99F65A9FF4F54EAD51F02B (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* __this, String_t* ___0_paramName, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Circle_get_SideCount_m1B188AA8B4C84C094F4790BA715F6A7F533E3267_inline (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117C6F16968FFD9C180BDCE977_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineContainer_get_Splines_m436AE59D526EC597F3EC8F0B0454F9A64EEF7F77 (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineContainer_get_Item_m18C3254B90E943F8ED7FEFA4DB78679AFC51FB9F (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineShape_get_Spline_m0771F2A75FC03C27A0A4BD91774574ED36BEB2B2 (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Implicit_mC812973B019A310C9A90BAC0C4A7992A62C97D8D_inline (float ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_zy_m72FF45B774E95B5AF4B1470F2112DCA75D40DAEB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xz_m9B656C9FCF618A2B09E3F862806217B1FD49322D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xy_m7CA762E4D0DDBD1E1B95DD701DAAFDE04DC4A905_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9 (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m9346B33351E0DE85999821E4873657FAB6A4CC5D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline (float ___0_f, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_rcp_mEDAEAE3019FB351196D7C4E1ABA72FABC16845ED_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m1A0D100F27E496EFFC4CC4E056C031FB319BE000_inline (float ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m44A0A01625A8A85F3AB810F54AE81A3EAB3D00CF_inline (float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double Math_Pow_mEAE651F0858203FBE12B72B6A53951BBD0FB5265 (double ___0_x, double ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromToRotation_m4A801EE9080CD4CBCB9319FF12EB7934E885932F (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_toDirection, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void quaternion__ctor_m3BF689C68443D2AC85FC6DC0F5AA125D34D3F6DC_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline (uint32_t ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void math_sincos_m75AFFDB4173E317BA1E3954BBED8074C23F2CB91_inline (float ___0_x, float* ___1_s, float* ___2_c, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_select_mDD6B38C8B09631F4960A9A714CB85E4525DBC3B6_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_falseValue, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_trueValue, bool ___2_test, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwww_mA40F84D6B6DF45F05298BC3D63ED696D0DA64D5C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_xyzx_m9EB69E286C917FC47F6CF3576FC8FCB882296C95_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwwx_mB742DAA776D6AEB294105BDA03F6F8ADF411A3FF_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxy_m92DD96E3E2E5E7D4552F851A41FCE18FB5060DDE_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyy_m1DE7F31E56B8ED4C1CA289AD7E8842683651DCEF_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyz_m81D9961812BA1F3340117CD09AD9BA833E0B622F_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxz_m5F535060CD0153991DDDB62C37AA915E55A72E4E_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m0D5759DD1EB5A83DEFE04FE7033DFED6ACE24965_inline (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Internal_Slerp_m35A70ECE16468E7E543C14B7396B8183709C8464 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mAE15820E738CFE8734B2DB6EFACE4160F5A70599_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Implicit_m745C7C14D51DB492FBC9AD15446AEB54CF64BB00_inline (float ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_chgsign_mB9CAA055CC9EEC68AE3BCF0B0809EB4000E72134_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_normalize_mECCF3CD31F8073DA9699E884D61C29CB38C4762A_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_op_Implicit_mC01E447D9B515F66056D8BAEB491371B6A416E7B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_UnaryNegation_m1AC439D2658B8215FFDFD14037D285C27FF156A4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_val, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_acos_m1107667E019AFEB38E6FEE2369091274862D1BCC_inline (float ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m57D9937F4E9D6120696E1FFB2EF8B3FF799E900B_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_v, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m5228B46F845892F0F239CC9D7314DF4BA90F6DDE (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E*, Il2CppSharedGenericObject*, const RuntimeMethod*))List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared)(__this, ___0_item, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt32Bits_mC760C7CFC89725E3CF68DC45BE3A9A42A7E7DA73_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void quaternion__ctor_m83A4AD6960040C90D6911B0F3AD54CE54DC5AF90_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mB47AC969301DDDCD2166857FD7D41CFC3EDF4DC6_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseAnd_m13405D90074B9FAB0E20CF1150C15562084B4FFF_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_ExclusiveOr_m3A85F60635A9EE6E9ACC4100A9510BDACE611E32_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_asfloat_m65A8720A69935E39C377CA66853DB03CBCE99BF5_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshal_pinvoke(const Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51& unmarshaled, Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_pinvoke& marshaled)
+{
+	marshaled.___setup = unmarshaled.___setup;
+	marshaled.___min = unmarshaled.___min;
+	marshaled.___max = unmarshaled.___max;
+	marshaled.___randomX = static_cast<int32_t>(unmarshaled.___randomX);
+	marshaled.___randomY = static_cast<int32_t>(unmarshaled.___randomY);
+	marshaled.___randomZ = static_cast<int32_t>(unmarshaled.___randomZ);
+	marshaled.___space = unmarshaled.___space;
+}
+IL2CPP_EXTERN_C void Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshal_pinvoke_back(const Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_pinvoke& marshaled, Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51& unmarshaled)
+{
+	int32_t unmarshaledsetup_temp_0 = 0;
+	unmarshaledsetup_temp_0 = marshaled.___setup;
+	unmarshaled.___setup = unmarshaledsetup_temp_0;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 unmarshaledmin_temp_1;
+	memset((&unmarshaledmin_temp_1), 0, sizeof(unmarshaledmin_temp_1));
+	unmarshaledmin_temp_1 = marshaled.___min;
+	unmarshaled.___min = unmarshaledmin_temp_1;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 unmarshaledmax_temp_2;
+	memset((&unmarshaledmax_temp_2), 0, sizeof(unmarshaledmax_temp_2));
+	unmarshaledmax_temp_2 = marshaled.___max;
+	unmarshaled.___max = unmarshaledmax_temp_2;
+	bool unmarshaledrandomX_temp_3 = false;
+	unmarshaledrandomX_temp_3 = static_cast<bool>(marshaled.___randomX);
+	unmarshaled.___randomX = unmarshaledrandomX_temp_3;
+	bool unmarshaledrandomY_temp_4 = false;
+	unmarshaledrandomY_temp_4 = static_cast<bool>(marshaled.___randomY);
+	unmarshaled.___randomY = unmarshaledrandomY_temp_4;
+	bool unmarshaledrandomZ_temp_5 = false;
+	unmarshaledrandomZ_temp_5 = static_cast<bool>(marshaled.___randomZ);
+	unmarshaled.___randomZ = unmarshaledrandomZ_temp_5;
+	int32_t unmarshaledspace_temp_6 = 0;
+	unmarshaledspace_temp_6 = marshaled.___space;
+	unmarshaled.___space = unmarshaledspace_temp_6;
+}
+IL2CPP_EXTERN_C void Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshal_pinvoke_cleanup(Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshal_com(const Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51& unmarshaled, Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_com& marshaled)
+{
+	marshaled.___setup = unmarshaled.___setup;
+	marshaled.___min = unmarshaled.___min;
+	marshaled.___max = unmarshaled.___max;
+	marshaled.___randomX = static_cast<int32_t>(unmarshaled.___randomX);
+	marshaled.___randomY = static_cast<int32_t>(unmarshaled.___randomY);
+	marshaled.___randomZ = static_cast<int32_t>(unmarshaled.___randomZ);
+	marshaled.___space = unmarshaled.___space;
+}
+IL2CPP_EXTERN_C void Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshal_com_back(const Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_com& marshaled, Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51& unmarshaled)
+{
+	int32_t unmarshaledsetup_temp_0 = 0;
+	unmarshaledsetup_temp_0 = marshaled.___setup;
+	unmarshaled.___setup = unmarshaledsetup_temp_0;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 unmarshaledmin_temp_1;
+	memset((&unmarshaledmin_temp_1), 0, sizeof(unmarshaledmin_temp_1));
+	unmarshaledmin_temp_1 = marshaled.___min;
+	unmarshaled.___min = unmarshaledmin_temp_1;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 unmarshaledmax_temp_2;
+	memset((&unmarshaledmax_temp_2), 0, sizeof(unmarshaledmax_temp_2));
+	unmarshaledmax_temp_2 = marshaled.___max;
+	unmarshaled.___max = unmarshaledmax_temp_2;
+	bool unmarshaledrandomX_temp_3 = false;
+	unmarshaledrandomX_temp_3 = static_cast<bool>(marshaled.___randomX);
+	unmarshaled.___randomX = unmarshaledrandomX_temp_3;
+	bool unmarshaledrandomY_temp_4 = false;
+	unmarshaledrandomY_temp_4 = static_cast<bool>(marshaled.___randomY);
+	unmarshaled.___randomY = unmarshaledrandomY_temp_4;
+	bool unmarshaledrandomZ_temp_5 = false;
+	unmarshaledrandomZ_temp_5 = static_cast<bool>(marshaled.___randomZ);
+	unmarshaled.___randomZ = unmarshaledrandomZ_temp_5;
+	int32_t unmarshaledspace_temp_6 = 0;
+	unmarshaledspace_temp_6 = marshaled.___space;
+	unmarshaled.___space = unmarshaledspace_temp_6;
+}
+IL2CPP_EXTERN_C void Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshal_com_cleanup(Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51_marshaled_com& marshaled)
+{
+}
+// Method Definition Index: 88168
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Vector3Offset_get_hasOffset_m90DED86C7672DEB9201376CF5EDD5E6EB7B9A248 (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___setup;
+		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
+	}
+}
+// Method Definition Index: 88169
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Vector3Offset_get_hasCustomSpace_m67FA72E97960223D54E9E9DEEB8C44676CE04DE9 (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___setup;
+		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
+	}
+}
+// Method Definition Index: 88170
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3Offset_GetNextOffset_m0187615FC4BC59E6347891B43022CCB961B83354 (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float G_B4_0 = 0.0f;
+	float G_B6_0 = 0.0f;
+	float G_B5_0 = 0.0f;
+	float G_B7_0 = 0.0f;
+	float G_B7_1 = 0.0f;
+	float G_B9_0 = 0.0f;
+	float G_B9_1 = 0.0f;
+	float G_B8_0 = 0.0f;
+	float G_B8_1 = 0.0f;
+	float G_B10_0 = 0.0f;
+	float G_B10_1 = 0.0f;
+	float G_B10_2 = 0.0f;
+	{
+		int32_t L_0 = __this->___setup;
+		if (!((int32_t)((int32_t)L_0&1)))
+		{
+			goto IL_00a3;
+		}
+	}
+	{
+		bool L_1 = __this->___randomX;
+		if (L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_3 = L_2->___x;
+		G_B4_0 = L_3;
+		goto IL_003d;
+	}
+
+IL_0022:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_5 = L_4->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_7 = L_6->___x;
+		float L_8;
+		L_8 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_5, L_7, NULL);
+		G_B4_0 = L_8;
+	}
+
+IL_003d:
+	{
+		bool L_9 = __this->___randomY;
+		if (L_9)
+		{
+			G_B6_0 = G_B4_0;
+			goto IL_0052;
+		}
+		G_B5_0 = G_B4_0;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_11 = L_10->___y;
+		G_B7_0 = L_11;
+		G_B7_1 = G_B5_0;
+		goto IL_006d;
+	}
+
+IL_0052:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_13 = L_12->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_14 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_15 = L_14->___y;
+		float L_16;
+		L_16 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_13, L_15, NULL);
+		G_B7_0 = L_16;
+		G_B7_1 = G_B6_0;
+	}
+
+IL_006d:
+	{
+		bool L_17 = __this->___randomZ;
+		if (L_17)
+		{
+			G_B9_0 = G_B7_0;
+			G_B9_1 = G_B7_1;
+			goto IL_0082;
+		}
+		G_B8_0 = G_B7_0;
+		G_B8_1 = G_B7_1;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_18 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_19 = L_18->___z;
+		G_B10_0 = L_19;
+		G_B10_1 = G_B8_0;
+		G_B10_2 = G_B8_1;
+		goto IL_009d;
+	}
+
+IL_0082:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_20 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_21 = L_20->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_22 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_23 = L_22->___z;
+		float L_24;
+		L_24 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_21, L_23, NULL);
+		G_B10_0 = L_24;
+		G_B10_1 = G_B9_0;
+		G_B10_2 = G_B9_1;
+	}
+
+IL_009d:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		memset((&L_25), 0, sizeof(L_25));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_25), G_B10_2, G_B10_1, G_B10_0, NULL);
+		return L_25;
+	}
+
+IL_00a3:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		return L_26;
+	}
+}
+// Method Definition Index: 88171
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Offset_CheckMinMaxValidity_mA583F150937384544F1178DA23B85A7687132E1A (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_1 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_2 = L_1->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_3 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_4 = L_3->___x;
+		float L_5;
+		L_5 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_2, L_4, NULL);
+		L_0->___x = L_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_8 = L_7->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_10 = L_9->___y;
+		float L_11;
+		L_11 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_8, L_10, NULL);
+		L_6->___y = L_11;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_13 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___min);
+		float L_14 = L_13->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_15 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_16 = L_15->___z;
+		float L_17;
+		L_17 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_14, L_16, NULL);
+		L_12->___z = L_17;
+		return;
+	}
+}
+// Method Definition Index: 88172
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Offset_CheckMinMax_m6CF3D7ED47968B065E07A980553F41A176235811 (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3Offset_CheckMinMaxValidity_mA583F150937384544F1178DA23B85A7687132E1A(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___max);
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		if ((!(((float)L_1) > ((float)(0.0f)))))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		int32_t L_2 = __this->___setup;
+		__this->___setup = ((int32_t)((int32_t)L_2|1));
+		return;
+	}
+
+IL_0027:
+	{
+		int32_t L_3 = __this->___setup;
+		__this->___setup = ((int32_t)((int32_t)L_3&((int32_t)-2)));
+		return;
+	}
+}
+// Method Definition Index: 88173
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Offset_CheckCustomSpace_m10058C882E3A036FD5F9564CB33B3831C18D4219 (Vector3Offset_t687769E6D4ACBAE5CD5CDF84099E0C9AE27F9F51* __this, int32_t ___0_instanceSpace, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___space;
+		int32_t L_1 = ___0_instanceSpace;
+		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		int32_t L_2 = __this->___setup;
+		__this->___setup = ((int32_t)((int32_t)L_2&((int32_t)-3)));
+		return;
+	}
+
+IL_0019:
+	{
+		int32_t L_3 = __this->___setup;
+		__this->___setup = ((int32_t)((int32_t)L_3|2));
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshal_pinvoke(const InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332& unmarshaled, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_pinvoke& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___prefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___prefabException, NULL);
+}
+IL2CPP_EXTERN_C void InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshal_pinvoke_back(const InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_pinvoke& marshaled, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___prefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___prefabException, NULL);
+}
+IL2CPP_EXTERN_C void InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshal_pinvoke_cleanup(InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshal_com(const InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332& unmarshaled, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_com& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___prefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___prefabException, NULL);
+}
+IL2CPP_EXTERN_C void InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshal_com_back(const InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_com& marshaled, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___prefabException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332____prefab_FieldInfo_var, InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___prefabException, NULL);
+}
+IL2CPP_EXTERN_C void InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshal_com_cleanup(InstantiableItem_tAB5FB34542FF79D15CFAC5CDD0D2CBD73298E332_marshaled_com& marshaled)
+{
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88174
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mA33681E757A9A251F0F05CDE7E6508F0627D2F25 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2* L_0 = (U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2*)il2cpp_codegen_object_new(U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_il2cpp_TypeInfo_var);
+		U3CU3Ec__ctor_m4427767824F8E639FE24CC9DD496A95DF2C6CCA6(L_0, NULL);
+		((U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_il2cpp_TypeInfo_var))->___U3CU3E9 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2_il2cpp_TypeInfo_var))->___U3CU3E9), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 88175
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m4427767824F8E639FE24CC9DD496A95DF2C6CCA6 (U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88176
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 U3CU3Ec_U3CCheckChildrenValidityU3Eb__124_0_m8FD294B31314D2821EE0E6FDC3E37D3B0D941485 (U3CU3Ec_tD050F8D43CD05D29080EB0F1367713D814C2B5E2* __this, SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* ___0_sInstantiate, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		SplineInstantiate_t4D4D655A4A752D87E7BDDA71307E9D47847DD28C* L_0 = ___0_sInstantiate;
+		NullCheck(L_0);
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1;
+		L_1 = Object_GetEntityId_mA47FDD98E6DEC141206BD6B02F31B6436C6EF1D7(L_0, NULL);
+		return L_1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+IL2CPP_EXTERN_C void GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshal_pinvoke(const GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169& unmarshaled, GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_pinvoke& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke(unmarshaled.___Spline, marshaled.___Spline);
+	marshaled.___Positions = unmarshaled.___Positions;
+}
+IL2CPP_EXTERN_C void GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshal_pinvoke_back(const GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_pinvoke& marshaled, GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169& unmarshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 unmarshaledSpline_temp_0;
+	memset((&unmarshaledSpline_temp_0), 0, sizeof(unmarshaledSpline_temp_0));
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke_back(marshaled.___Spline, unmarshaledSpline_temp_0);
+	unmarshaled.___Spline = unmarshaledSpline_temp_0;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledPositions_temp_1;
+	memset((&unmarshaledPositions_temp_1), 0, sizeof(unmarshaledPositions_temp_1));
+	unmarshaledPositions_temp_1 = marshaled.___Positions;
+	unmarshaled.___Positions = unmarshaledPositions_temp_1;
+}
+IL2CPP_EXTERN_C void GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshal_pinvoke_cleanup(GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_pinvoke& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke_cleanup(marshaled.___Spline);
+}
+
+
+IL2CPP_EXTERN_C void GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshal_com(const GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169& unmarshaled, GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_com& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com(unmarshaled.___Spline, marshaled.___Spline);
+	marshaled.___Positions = unmarshaled.___Positions;
+}
+IL2CPP_EXTERN_C void GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshal_com_back(const GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_com& marshaled, GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169& unmarshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 unmarshaledSpline_temp_0;
+	memset((&unmarshaledSpline_temp_0), 0, sizeof(unmarshaledSpline_temp_0));
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_back(marshaled.___Spline, unmarshaledSpline_temp_0);
+	unmarshaled.___Spline = unmarshaledSpline_temp_0;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledPositions_temp_1;
+	memset((&unmarshaledPositions_temp_1), 0, sizeof(unmarshaledPositions_temp_1));
+	unmarshaledPositions_temp_1 = marshaled.___Positions;
+	unmarshaled.___Positions = unmarshaledPositions_temp_1;
+}
+IL2CPP_EXTERN_C void GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshal_com_cleanup(GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_marshaled_com& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_cleanup(marshaled.___Spline);
+}
+// Method Definition Index: 88177
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void GetPosition_Execute_mA71BAE9674CAECC53ACF77523CD73753501781CE (GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3* L_0 = (NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3*)(&__this->___Positions);
+		int32_t L_1 = ___0_index;
+		NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 L_2 = __this->___Spline;
+		int32_t L_3 = ___0_index;
+		float L_4 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_3,NULL));
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3* L_5 = (NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3*)(&__this->___Positions);
+		int32_t L_6;
+		L_6 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_5)->___m_Length);
+		float L_7 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_6,NULL));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = SplineUtility_EvaluatePosition_TisNativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_mCBD21E8D2377B957C4C1331821F9161EF62B7962(L_2, ((float)(L_4/((float)il2cpp_codegen_subtract(L_7, (1.0f))))), NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(float3_t7600B73F092B37F484B12910A5269F30C778D31E, (L_0)->___m_Buffer, L_1, (L_8));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPosition_Execute_mA71BAE9674CAECC53ACF77523CD73753501781CE_AdjustorThunk (RuntimeObject* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169>(__this);
+	GetPosition_Execute_mA71BAE9674CAECC53ACF77523CD73753501781CE(_thisAdjusted, ___0_index, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+IL2CPP_EXTERN_C void GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshal_pinvoke(const GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA& unmarshaled, GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_pinvoke& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke(unmarshaled.___Spline, marshaled.___Spline);
+	marshaled.___Positions = unmarshaled.___Positions;
+	marshaled.___Tangents = unmarshaled.___Tangents;
+	marshaled.___Normals = unmarshaled.___Normals;
+}
+IL2CPP_EXTERN_C void GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshal_pinvoke_back(const GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_pinvoke& marshaled, GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA& unmarshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 unmarshaledSpline_temp_0;
+	memset((&unmarshaledSpline_temp_0), 0, sizeof(unmarshaledSpline_temp_0));
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke_back(marshaled.___Spline, unmarshaledSpline_temp_0);
+	unmarshaled.___Spline = unmarshaledSpline_temp_0;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledPositions_temp_1;
+	memset((&unmarshaledPositions_temp_1), 0, sizeof(unmarshaledPositions_temp_1));
+	unmarshaledPositions_temp_1 = marshaled.___Positions;
+	unmarshaled.___Positions = unmarshaledPositions_temp_1;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledTangents_temp_2;
+	memset((&unmarshaledTangents_temp_2), 0, sizeof(unmarshaledTangents_temp_2));
+	unmarshaledTangents_temp_2 = marshaled.___Tangents;
+	unmarshaled.___Tangents = unmarshaledTangents_temp_2;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledNormals_temp_3;
+	memset((&unmarshaledNormals_temp_3), 0, sizeof(unmarshaledNormals_temp_3));
+	unmarshaledNormals_temp_3 = marshaled.___Normals;
+	unmarshaled.___Normals = unmarshaledNormals_temp_3;
+}
+IL2CPP_EXTERN_C void GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshal_pinvoke_cleanup(GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_pinvoke& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_pinvoke_cleanup(marshaled.___Spline);
+}
+
+
+IL2CPP_EXTERN_C void GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshal_com(const GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA& unmarshaled, GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_com& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com(unmarshaled.___Spline, marshaled.___Spline);
+	marshaled.___Positions = unmarshaled.___Positions;
+	marshaled.___Tangents = unmarshaled.___Tangents;
+	marshaled.___Normals = unmarshaled.___Normals;
+}
+IL2CPP_EXTERN_C void GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshal_com_back(const GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_com& marshaled, GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA& unmarshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 unmarshaledSpline_temp_0;
+	memset((&unmarshaledSpline_temp_0), 0, sizeof(unmarshaledSpline_temp_0));
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_back(marshaled.___Spline, unmarshaledSpline_temp_0);
+	unmarshaled.___Spline = unmarshaledSpline_temp_0;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledPositions_temp_1;
+	memset((&unmarshaledPositions_temp_1), 0, sizeof(unmarshaledPositions_temp_1));
+	unmarshaledPositions_temp_1 = marshaled.___Positions;
+	unmarshaled.___Positions = unmarshaledPositions_temp_1;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledTangents_temp_2;
+	memset((&unmarshaledTangents_temp_2), 0, sizeof(unmarshaledTangents_temp_2));
+	unmarshaledTangents_temp_2 = marshaled.___Tangents;
+	unmarshaled.___Tangents = unmarshaledTangents_temp_2;
+	NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 unmarshaledNormals_temp_3;
+	memset((&unmarshaledNormals_temp_3), 0, sizeof(unmarshaledNormals_temp_3));
+	unmarshaledNormals_temp_3 = marshaled.___Normals;
+	unmarshaled.___Normals = unmarshaledNormals_temp_3;
+}
+IL2CPP_EXTERN_C void GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshal_com_cleanup(GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_marshaled_com& marshaled)
+{
+	NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_marshal_com_cleanup(marshaled.___Spline);
+}
+// Method Definition Index: 88178
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void GetPositionTangentNormal_Execute_mC6C765C3876B89491599EBC187B2AA519C09DD1B (GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 L_0 = __this->___Spline;
+		int32_t L_1 = ___0_index;
+		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1,NULL));
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3* L_3 = (NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3*)(&__this->___Positions);
+		int32_t L_4;
+		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_3)->___m_Length);
+		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
+		bool L_6;
+		L_6 = SplineUtility_Evaluate_TisNativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9_m90BEE432B7497E507E16CFE73233F7DBB4738552(L_0, ((float)(L_2/((float)il2cpp_codegen_subtract(L_5, (1.0f))))), (&V_0), (&V_1), (&V_2), NULL);
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3* L_7 = (NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3*)(&__this->___Positions);
+		int32_t L_8 = ___0_index;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = V_0;
+		IL2CPP_NATIVEARRAY_SET_ITEM(float3_t7600B73F092B37F484B12910A5269F30C778D31E, (L_7)->___m_Buffer, L_8, (L_9));
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3* L_10 = (NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3*)(&__this->___Tangents);
+		int32_t L_11 = ___0_index;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12 = V_1;
+		IL2CPP_NATIVEARRAY_SET_ITEM(float3_t7600B73F092B37F484B12910A5269F30C778D31E, (L_10)->___m_Buffer, L_11, (L_12));
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3* L_13 = (NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3*)(&__this->___Normals);
+		int32_t L_14 = ___0_index;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15 = V_2;
+		IL2CPP_NATIVEARRAY_SET_ITEM(float3_t7600B73F092B37F484B12910A5269F30C778D31E, (L_13)->___m_Buffer, L_14, (L_15));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPositionTangentNormal_Execute_mC6C765C3876B89491599EBC187B2AA519C09DD1B_AdjustorThunk (RuntimeObject* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA>(__this);
+	GetPositionTangentNormal_Execute_mC6C765C3876B89491599EBC187B2AA519C09DD1B(_thisAdjusted, ___0_index, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88180
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineJobs_EvaluatePosition_m26E3D5AD6A05CE891336AD0B1A6D059BD0FA1A0A (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___0_spline, NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___1_positions, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IJobParallelForExtensions_Schedule_TisGetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_m08B4667B39E5725DAD4902F9BDB4D15EF8C0A6FD_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169));
+		NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 L_0 = ___0_spline;
+		(&V_1)->___Spline = L_0;
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 L_1 = ___1_positions;
+		(&V_1)->___Positions = L_1;
+		GetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169 L_2 = V_1;
+		int32_t L_3;
+		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_positions))->___m_Length);
+		il2cpp_codegen_initobj((&V_2), sizeof(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08));
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_4 = V_2;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_5;
+		L_5 = IJobParallelForExtensions_Schedule_TisGetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_m08B4667B39E5725DAD4902F9BDB4D15EF8C0A6FD(L_2, L_3, 1, L_4, IJobParallelForExtensions_Schedule_TisGetPosition_tB3C921418D3C484DEB65CCB01DD50FC1757FD169_m08B4667B39E5725DAD4902F9BDB4D15EF8C0A6FD_RuntimeMethod_var);
+		V_0 = L_5;
+		JobHandle_Complete_mDCED35A125AAB37EDDAB2E31C805B4904B614A4A((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 88182
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineJobs_EvaluatePositionTangentNormal_mA34F34A71A22C00901E17E7DA8CDD8DB802DAA34 (NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 ___0_spline, NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___1_positions, NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___2_tangents, NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 ___3_normals, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IJobParallelForExtensions_Schedule_TisGetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_m06BDB7853E7E801AB71370FE7B41DE40CD5105A4_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA));
+		NativeSpline_t6FFE682AE142C2692DE72080121D9A961481FCA9 L_0 = ___0_spline;
+		(&V_1)->___Spline = L_0;
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 L_1 = ___1_positions;
+		(&V_1)->___Positions = L_1;
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 L_2 = ___2_tangents;
+		(&V_1)->___Tangents = L_2;
+		NativeArray_1_t4CB8C2A6DBEDF6C671F933ADC9E21367D90886F3 L_3 = ___3_normals;
+		(&V_1)->___Normals = L_3;
+		GetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA L_4 = V_1;
+		int32_t L_5;
+		L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_positions))->___m_Length);
+		il2cpp_codegen_initobj((&V_2), sizeof(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08));
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_6 = V_2;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_7;
+		L_7 = IJobParallelForExtensions_Schedule_TisGetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_m06BDB7853E7E801AB71370FE7B41DE40CD5105A4(L_4, L_5, 1, L_6, IJobParallelForExtensions_Schedule_TisGetPositionTangentNormal_t4AD0648BFB6A048C60470BA3B86C61EC0D1C11EA_m06BDB7853E7E801AB71370FE7B41DE40CD5105A4_RuntimeMethod_var);
+		V_0 = L_7;
+		JobHandle_Complete_mDCED35A125AAB37EDDAB2E31C805B4904B614A4A((&V_0), NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88183
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, int32_t ___0_spline, int32_t ___1_knot, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_spline;
+		__this->___Spline = L_0;
+		int32_t L_1 = ___1_knot;
+		__this->___Knot = L_1;
+		return;
+	}
+}
+// Method Definition Index: 88184
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_op_Equality_mD56520483C36684D2AB5BAAD5C67E24C2EE7612F (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_indexA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_indexB, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_0 = ___1_indexB;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB((&___0_indexA), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 88185
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_op_Inequality_mE0375A6A57A3D6B159624B5CE3822086FB5F85F7 (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_indexA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_indexB, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_0 = ___1_indexB;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB((&___0_indexA), L_0, NULL);
+		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 88186
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_otherIndex, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___Spline;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_1 = ___0_otherIndex;
+		int32_t L_2 = L_1.___Spline;
+		if ((!(((uint32_t)L_0) == ((uint32_t)L_2))))
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		int32_t L_3 = __this->___Knot;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_4 = ___0_otherIndex;
+		int32_t L_5 = L_4.___Knot;
+		return (bool)((((int32_t)L_3) == ((int32_t)L_5))? 1 : 0);
+	}
+
+IL_001d:
+	{
+		return (bool)0;
+	}
+}
+IL2CPP_EXTERN_C  bool SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB_AdjustorThunk (RuntimeObject* __this, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___0_otherIndex, const RuntimeMethod* method)
+{
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F>(__this);
+	bool _returnValue;
+	_returnValue = SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB(_thisAdjusted, ___0_otherIndex, method);
+	return _returnValue;
+}
+// Method Definition Index: 88187
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_Equals_mE695B045700A70C6E31AF9051FE42AFBD1D5095E (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		if (L_0)
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0005:
+	{
+		RuntimeObject* L_1 = ___0_obj;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_1, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		RuntimeObject* L_2 = ___0_obj;
+		V_0 = ((*(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F*)UnBox(L_2, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var)));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_3 = V_0;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = SplineKnotIndex_Equals_mA31ECC7A6CAC3E5E028A6349344845A0C9B4B8AB(__this, L_3, NULL);
+		return L_4;
+	}
+
+IL_001c:
+	{
+		return (bool)0;
+	}
+}
+IL2CPP_EXTERN_C  bool SplineKnotIndex_Equals_mE695B045700A70C6E31AF9051FE42AFBD1D5095E_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F>(__this);
+	bool _returnValue;
+	_returnValue = SplineKnotIndex_Equals_mE695B045700A70C6E31AF9051FE42AFBD1D5095E(_thisAdjusted, ___0_obj, method);
+	return _returnValue;
+}
+// Method Definition Index: 88188
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineKnotIndex_IsValid_mA84D202E2031DC11F51F9BA2E2935EEFFE6194D1 (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___Spline;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		int32_t L_1 = __this->___Knot;
+		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0016:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 88189
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineKnotIndex_GetHashCode_m300A8FFA4CBA8246F1C17549B6F9662FF33BAF66 (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___Spline;
+		int32_t L_1 = __this->___Knot;
+		return ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_0, ((int32_t)397)))^L_1));
+	}
+}
+IL2CPP_EXTERN_C  int32_t SplineKnotIndex_GetHashCode_m300A8FFA4CBA8246F1C17549B6F9662FF33BAF66_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F>(__this);
+	int32_t _returnValue;
+	_returnValue = SplineKnotIndex_GetHashCode_m300A8FFA4CBA8246F1C17549B6F9662FF33BAF66(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88190
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SplineKnotIndex_ToString_m37121F48A4DE10B2B87A7F6D5BA6435F6B36018D (SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5EF41BD2CC21FC9C5BC0F6D807C9544866772047);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___Spline;
+		int32_t L_1 = L_0;
+		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
+		int32_t L_3 = __this->___Knot;
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		String_t* L_6;
+		L_6 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral5EF41BD2CC21FC9C5BC0F6D807C9544866772047, L_2, L_5, NULL);
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  String_t* SplineKnotIndex_ToString_m37121F48A4DE10B2B87A7F6D5BA6435F6B36018D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F>(__this);
+	String_t* _returnValue;
+	_returnValue = SplineKnotIndex_ToString_m37121F48A4DE10B2B87A7F6D5BA6435F6B36018D(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88191
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineKnotIndex__cctor_m0130A2AF4A67BDD693F56138D6A82BFAF06EA434 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_0), (-1), (-1), NULL);
+		((SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticFields*)il2cpp_codegen_static_fields_for(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var))->___Invalid = L_0;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88192
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineMath_RayLineParameter_mE7496A4CE51F43C9740032F0DAD6F0BA881CD4FE (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_lineOrigin, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_lineDir, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_ro;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___2_lineOrigin;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___1_rd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___1_rd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___3_lineDir;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		L_6 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_4, L_5, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7;
+		L_7 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_3, L_6, NULL);
+		V_0 = L_7;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = V_0;
+		float L_9;
+		L_9 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_2, L_8, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___3_lineDir;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11 = V_0;
+		float L_12;
+		L_12 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_10, L_11, NULL);
+		return ((float)(L_9/L_12));
+	}
+}
+// Method Definition Index: 88193
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineMath_RayLineDistance_m0BDE04567A125F845EF835FCB1014CC641F7260B (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_ro;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_rd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___3_b;
+		ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE L_4;
+		L_4 = SplineMath_RayLineNearestPoint_m4C3EA55AC707B6096E8E1D046A10C27EF1F2B99C(L_0, L_1, L_2, L_3, NULL);
+		V_0 = L_4;
+		ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE L_5 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = L_5.___Item2;
+		ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE L_7 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = L_7.___Item1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_6, L_8, NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 88194
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE SplineMath_RayLineNearestPoint_m4C3EA55AC707B6096E8E1D046A10C27EF1F2B99C (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_ro;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_rd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___3_b;
+		ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE L_4;
+		L_4 = SplineMath_RayLineNearestPoint_m8547F74AD118BB5BB2FC9AEC97EB94B82784E859(L_0, L_1, L_2, L_3, (&V_0), (&V_1), NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 88195
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE SplineMath_RayLineNearestPoint_m8547F74AD118BB5BB2FC9AEC97EB94B82784E859 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_ro, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_b, float* ___4_rayParam, float* ___5_lineParam, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___3_b;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___2_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		float* L_3 = ___5_lineParam;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_ro;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___1_rd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___2_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = V_0;
+		float L_8;
+		L_8 = SplineMath_RayLineParameter_mE7496A4CE51F43C9740032F0DAD6F0BA881CD4FE(L_4, L_5, L_6, L_7, NULL);
+		il2cpp_codegen_stind<float>((float*)L_3, (float)L_8);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = ___2_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = V_0;
+		float* L_11 = ___5_lineParam;
+		float L_12 = il2cpp_codegen_ldind<float, float>(L_11);
+		float L_13;
+		L_13 = math_saturate_m1F6367213DC93C866B8B2244B17F23968FF1AED6_inline(L_12, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14;
+		L_14 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_10, L_13, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15;
+		L_15 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_9, L_14, NULL);
+		V_1 = L_15;
+		float* L_16 = ___4_rayParam;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17 = ___1_rd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_18 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19 = ___0_ro;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_20;
+		L_20 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_18, L_19, NULL);
+		float L_21;
+		L_21 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_17, L_20, NULL);
+		il2cpp_codegen_stind<float>((float*)L_16, (float)L_21);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_22 = ___0_ro;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_23 = ___1_rd;
+		float* L_24 = ___4_rayParam;
+		float L_25 = il2cpp_codegen_ldind<float, float>(L_24);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_26;
+		L_26 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_23, L_25, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_27;
+		L_27 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_22, L_26, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28 = V_1;
+		ValueTuple_2_t6655C9FEB781CB2ABF263426BD49DFB354615EEE L_29;
+		memset((&L_29), 0, sizeof(L_29));
+		ValueTuple_2__ctor_mAE225F0F8FE980BE29873A72A49BA3C3E6A5EB88((&L_29), L_27, L_28, NULL);
+		return L_29;
+	}
+}
+// Method Definition Index: 88196
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineMath_PointLineNearestPoint_m3ED1029ACA6ACC44F056F1797E1B8F3D2BA50CF0 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_p, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_b, float* ___3_lineParam, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___2_b;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = V_0;
+		float L_4;
+		L_4 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_3, NULL);
+		V_1 = L_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Implicit_m040FCA97192E8ACF8DC585AE73FAD82D9685F066_inline((0.0f), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = V_0;
+		float L_7 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_6, ((float)((1.0f)/L_7)), NULL);
+		float L_9 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10;
+		L_10 = math_select_mEF61E83E746E30CB99DEE447C8CE6604F3F0A924_inline(L_5, L_8, (bool)((((float)L_9) > ((float)(1.17549435E-38f)))? 1 : 0), NULL);
+		V_2 = L_10;
+		float* L_11 = ___3_lineParam;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12 = V_2;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13 = ___0_p;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = ___1_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15;
+		L_15 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_13, L_14, NULL);
+		float L_16;
+		L_16 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_12, L_15, NULL);
+		il2cpp_codegen_stind<float>((float*)L_11, (float)L_16);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17 = ___1_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_18 = V_2;
+		float* L_19 = ___3_lineParam;
+		float L_20 = il2cpp_codegen_ldind<float, float>(L_19);
+		float L_21 = V_1;
+		float L_22;
+		L_22 = math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline(L_20, (0.0f), L_21, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_23;
+		L_23 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_18, L_22, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24;
+		L_24 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_17, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 88197
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineMath_DistancePointLine_m11F12FCA6C85B91C0C59F671E09DEAC31F7FFA4F (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_p, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_p;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_b;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = SplineMath_PointLineNearestPoint_m3ED1029ACA6ACC44F056F1797E1B8F3D2BA50CF0(L_0, L_1, L_2, (&V_0), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_p;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_3, L_4, NULL);
+		float L_6;
+		L_6 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 88198
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineMath_GetUnitCircleTangentLength_mD383CDA31127278788A8D2C950E86A78763C9DC9 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0;
+		L_0 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline((2.0f), NULL);
+		return ((float)(((float)il2cpp_codegen_multiply((4.0f), ((float)il2cpp_codegen_subtract(L_0, (1.0f)))))/(3.0f)));
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88219
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineMesh_GetVertexAndIndexCount_m1AB722E2955BDB50FF98B0EFC8A068EB97AFC34F (int32_t ___0_sides, int32_t ___1_segments, bool ___2_capped, bool ___3_closed, bool ___4_closeRing, int32_t* ___5_vertexCount, int32_t* ___6_indexCount, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	int32_t G_B2_0 = 0;
+	int32_t G_B2_1 = 0;
+	int32_t* G_B2_2 = NULL;
+	int32_t G_B1_0 = 0;
+	int32_t G_B1_1 = 0;
+	int32_t* G_B1_2 = NULL;
+	int32_t G_B3_0 = 0;
+	int32_t G_B3_1 = 0;
+	int32_t G_B3_2 = 0;
+	int32_t* G_B3_3 = NULL;
+	int32_t* G_B5_0 = NULL;
+	int32_t* G_B4_0 = NULL;
+	int32_t G_B6_0 = 0;
+	int32_t* G_B6_1 = NULL;
+	int32_t G_B8_0 = 0;
+	int32_t* G_B8_1 = NULL;
+	int32_t G_B7_0 = 0;
+	int32_t* G_B7_1 = NULL;
+	int32_t G_B9_0 = 0;
+	int32_t G_B9_1 = 0;
+	int32_t* G_B9_2 = NULL;
+	{
+		int32_t* L_0 = ___5_vertexCount;
+		int32_t L_1 = ___0_sides;
+		int32_t L_2 = ___1_segments;
+		bool L_3 = ___2_capped;
+		if (L_3)
+		{
+			G_B2_0 = L_2;
+			G_B2_1 = L_1;
+			G_B2_2 = L_0;
+			goto IL_000a;
+		}
+		G_B1_0 = L_2;
+		G_B1_1 = L_1;
+		G_B1_2 = L_0;
+	}
+	{
+		G_B3_0 = 0;
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		G_B3_3 = G_B1_2;
+		goto IL_000b;
+	}
+
+IL_000a:
+	{
+		G_B3_0 = 2;
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+		G_B3_3 = G_B2_2;
+	}
+
+IL_000b:
+	{
+		il2cpp_codegen_stind<int32_t>((int32_t*)G_B3_3, (int32_t)((int32_t)il2cpp_codegen_multiply(G_B3_2, ((int32_t)il2cpp_codegen_add(G_B3_1, G_B3_0)))));
+		int32_t* L_4 = ___6_indexCount;
+		bool L_5 = ___4_closeRing;
+		if (L_5)
+		{
+			G_B5_0 = L_4;
+			goto IL_0019;
+		}
+		G_B4_0 = L_4;
+	}
+	{
+		int32_t L_6 = ___0_sides;
+		G_B6_0 = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
+		G_B6_1 = G_B4_0;
+		goto IL_001a;
+	}
+
+IL_0019:
+	{
+		int32_t L_7 = ___0_sides;
+		G_B6_0 = L_7;
+		G_B6_1 = G_B5_0;
+	}
+
+IL_001a:
+	{
+		int32_t L_8 = ___1_segments;
+		bool L_9 = ___3_closed;
+		bool L_10 = ___2_capped;
+		if (L_10)
+		{
+			G_B8_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(G_B6_0, 6)), ((int32_t)il2cpp_codegen_subtract(L_8, ((((int32_t)L_9) == ((int32_t)0))? 1 : 0)))));
+			G_B8_1 = G_B6_1;
+			goto IL_0029;
+		}
+		G_B7_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(G_B6_0, 6)), ((int32_t)il2cpp_codegen_subtract(L_8, ((((int32_t)L_9) == ((int32_t)0))? 1 : 0)))));
+		G_B7_1 = G_B6_1;
+	}
+	{
+		G_B9_0 = 0;
+		G_B9_1 = G_B7_0;
+		G_B9_2 = G_B7_1;
+		goto IL_0030;
+	}
+
+IL_0029:
+	{
+		int32_t L_11 = ___0_sides;
+		G_B9_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_subtract(L_11, 2)), 3)), 2));
+		G_B9_1 = G_B8_0;
+		G_B9_2 = G_B8_1;
+	}
+
+IL_0030:
+	{
+		il2cpp_codegen_stind<int32_t>((int32_t*)G_B9_2, (int32_t)((int32_t)il2cpp_codegen_add(G_B9_1, G_B9_0)));
+		int32_t* L_12 = ___5_vertexCount;
+		int32_t L_13 = il2cpp_codegen_ldind<int32_t, int32_t>(L_12);
+		if ((((int32_t)L_13) <= ((int32_t)3)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		int32_t* L_14 = ___6_indexCount;
+		int32_t L_15 = il2cpp_codegen_ldind<int32_t, int32_t>(L_14);
+		return (bool)((((int32_t)L_15) > ((int32_t)5))? 1 : 0);
+	}
+
+IL_003f:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 88220
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineMesh_GetVertexAndIndexCount_m5EEA9373AE1B10B59ADF75B34587D50D19D6ACBA (int32_t ___0_sides, int32_t ___1_segments, bool ___2_capped, bool ___3_closed, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___4_range, int32_t* ___5_vertexCount, int32_t* ___6_indexCount, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_sides;
+		int32_t L_1 = ___1_segments;
+		bool L_2 = ___2_capped;
+		bool L_3 = ___3_closed;
+		int32_t* L_4 = ___5_vertexCount;
+		int32_t* L_5 = ___6_indexCount;
+		CHECKED_LOCAL_INIT(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticInit,(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_6;
+		L_6 = SplineMesh_GetVertexAndIndexCount_m1AB722E2955BDB50FF98B0EFC8A068EB97AFC34F(L_0, L_1, L_2, L_3, (bool)1, L_4, L_5, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88233
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineMesh__cctor_m7D61B1DF1CBB8390D96B70B4053D97CCD723BF00 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_0 = (VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2*)(VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2*)SZArrayNew(VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2_il2cpp_TypeInfo_var, (uint32_t)3);
+		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_1 = L_0;
+		VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		VertexAttributeDescriptor__ctor_m713B31395FB13FDEB2665F5C4C31572D5875A43A((&L_2), 0, 0, 3, 0, NULL);
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76)L_2);
+		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_3 = L_1;
+		VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		VertexAttributeDescriptor__ctor_m713B31395FB13FDEB2665F5C4C31572D5875A43A((&L_4), 1, 0, 3, 0, NULL);
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76)L_4);
+		VertexAttributeDescriptorU5BU5D_t5D10E60612F12777F59B7E33939F9075DB0E02B2* L_5 = L_3;
+		VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		VertexAttributeDescriptor__ctor_m713B31395FB13FDEB2665F5C4C31572D5875A43A((&L_6), 4, 0, 2, 0, NULL);
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(2), (VertexAttributeDescriptor_tD4231FBF57335465D16308D2A18E8E83D36BFA76)L_6);
+		((SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticFields*)il2cpp_codegen_static_fields_for(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var))->___k_PipeVertexAttribs = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&((SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticFields*)il2cpp_codegen_static_fields_for(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var))->___k_PipeVertexAttribs), (void*)L_5);
+		Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* L_7 = (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F*)il2cpp_codegen_object_new(Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var);
+		Circle__ctor_mAFEBAFCF3FD4424A2C457ED7A88D8D8F77D8EAAE(L_7, NULL);
+		((SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticFields*)il2cpp_codegen_static_fields_for(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var))->___s_DefaultShape = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&((SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_StaticFields*)il2cpp_codegen_static_fields_for(SplineMesh_tA0043666AB3AC14BD1D99CDB55655E29304A8F4E_il2cpp_TypeInfo_var))->___s_DefaultShape), (void*)L_7);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88241
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_position_mC88BF60A3235848A2F5014D8F0D0E87202440DAE (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___U3CpositionU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_position_mC88BF60A3235848A2F5014D8F0D0E87202440DAE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23>(__this);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 _returnValue;
+	_returnValue = VertexData_get_position_mC88BF60A3235848A2F5014D8F0D0E87202440DAE_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88242
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VertexData_set_position_mF2A410115F8D57AB53DEA3C75685BF88CD96089D (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___U3CpositionU3Ek__BackingField = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void VertexData_set_position_mF2A410115F8D57AB53DEA3C75685BF88CD96089D_AdjustorThunk (RuntimeObject* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method)
+{
+	VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23>(__this);
+	VertexData_set_position_mF2A410115F8D57AB53DEA3C75685BF88CD96089D_inline(_thisAdjusted, ___0_value, method);
+}
+// Method Definition Index: 88243
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_normal_m7694BE344AEDDC46B2766CFC02C1F506466A5EB5 (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___U3CnormalU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_normal_m7694BE344AEDDC46B2766CFC02C1F506466A5EB5_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23>(__this);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 _returnValue;
+	_returnValue = VertexData_get_normal_m7694BE344AEDDC46B2766CFC02C1F506466A5EB5_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88244
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VertexData_set_normal_m71EC0858D9FD213A6619C6F969C03F293EA23187 (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___U3CnormalU3Ek__BackingField = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void VertexData_set_normal_m71EC0858D9FD213A6619C6F969C03F293EA23187_AdjustorThunk (RuntimeObject* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method)
+{
+	VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23>(__this);
+	VertexData_set_normal_m71EC0858D9FD213A6619C6F969C03F293EA23187_inline(_thisAdjusted, ___0_value, method);
+}
+// Method Definition Index: 88245
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 VertexData_get_texture_mE696CCAD7AD2A7F4A94448A4DA0780EEB75BC700 (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CtextureU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 VertexData_get_texture_mE696CCAD7AD2A7F4A94448A4DA0780EEB75BC700_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23>(__this);
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 _returnValue;
+	_returnValue = VertexData_get_texture_mE696CCAD7AD2A7F4A94448A4DA0780EEB75BC700_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88246
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VertexData_set_texture_m40C9D62DEC80DA23C7092789CA3F8864E11F6D29 (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
+		__this->___U3CtextureU3Ek__BackingField = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void VertexData_set_texture_m40C9D62DEC80DA23C7092789CA3F8864E11F6D29_AdjustorThunk (RuntimeObject* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method)
+{
+	VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23>(__this);
+	VertexData_set_texture_m40C9D62DEC80DA23C7092789CA3F8864E11F6D29_inline(_thisAdjusted, ___0_value, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshal_pinvoke(const SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF& unmarshaled, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_pinvoke& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___SplineException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___SplineException, NULL);
+}
+IL2CPP_EXTERN_C void SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshal_pinvoke_back(const SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_pinvoke& marshaled, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___SplineException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___SplineException, NULL);
+}
+IL2CPP_EXTERN_C void SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshal_pinvoke_cleanup(SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshal_com(const SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF& unmarshaled, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_com& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___SplineException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___SplineException, NULL);
+}
+IL2CPP_EXTERN_C void SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshal_com_back(const SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_com& marshaled, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___SplineException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF____Spline_FieldInfo_var, SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___SplineException, NULL);
+}
+IL2CPP_EXTERN_C void SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshal_com_cleanup(SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF_marshaled_com& marshaled)
+{
+}
+// Method Definition Index: 88247
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineModificationData__ctor_m7EC9C675F49DB3843FA55A98DA8065D0747A9105 (SplineModificationData_tD468243C2B8D1D2837DFBD9A04B7601EDC28C2AF* __this, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, int32_t ___1_modification, int32_t ___2_knotIndex, float ___3_prevCurveLength, float ___4_nextCurveLength, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_0 = ___0_spline;
+		__this->___Spline = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Spline), (void*)L_0);
+		int32_t L_1 = ___1_modification;
+		__this->___Modification = L_1;
+		int32_t L_2 = ___2_knotIndex;
+		__this->___KnotIndex = L_2;
+		float L_3 = ___3_prevCurveLength;
+		__this->___PrevCurveLength = L_3;
+		float L_4 = ___4_nextCurveLength;
+		__this->___NextCurveLength = L_4;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88248
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplinePathRef__ctor_m29350C31BBCB3C4F7EF209B976A0143463BF558A (SplinePathRef_tA27565276930154D3D14E22CF26B3C01978CBDB8* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88249
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplinePathRef__ctor_m38B4FCCF00F09C7BF112FA9057E5E66054CB4D8A (SplinePathRef_tA27565276930154D3D14E22CF26B3C01978CBDB8* __this, RuntimeObject* ___0_slices, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToArray_TisSliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52_mCAEFE91AA343B00CFC4A36110E5247799C384613_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_slices;
+		SliceRefU5BU5D_t28314636AB0AA7AA7BD7D059AF782D476086EF43* L_1;
+		L_1 = Enumerable_ToArray_TisSliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52_mCAEFE91AA343B00CFC4A36110E5247799C384613(L_0, Enumerable_ToArray_TisSliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52_mCAEFE91AA343B00CFC4A36110E5247799C384613_RuntimeMethod_var);
+		__this->___Splines = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Splines), (void*)L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88250
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SliceRef__ctor_mEA55159F6C677A86ECCDEA55AB3FCEA8C0144F81 (SliceRef_t7B77FDCC43537727C4CA6969A9A84DECB55C6D52* __this, int32_t ___0_splineIndex, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___1_range, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_splineIndex;
+		__this->___Index = L_0;
+		SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 L_1 = ___1_range;
+		__this->___Range = L_1;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88251
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplinePath__ctor_m0562A119688E3ACE12C64746A6136FF12A0DD897 (SplinePath_tE1084A861F73C64678055DFCD9B84B3ABC9B4DB6* __this, RuntimeObject* ___0_slices, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplinePath_1__ctor_m17999AB4399C4E126E8325F2EABADA96D0CC04D5_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = ___0_slices;
+		SplinePath_1__ctor_m17999AB4399C4E126E8325F2EABADA96D0CC04D5(__this, L_0, SplinePath_1__ctor_m17999AB4399C4E126E8325F2EABADA96D0CC04D5_RuntimeMethod_var);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88277
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Start;
+		return L_0;
+	}
+}
+// Method Definition Index: 88278
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRange_set_Start_m7FDF0514BBD9DDDD172430F8F2D2F3D1BFBAB017 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_value;
+		__this->___m_Start = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88279
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_End_mFDEA15F9DBE6BAB51D2C3EC483EAB3A7DD21ADAB (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0;
+		L_0 = SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline(__this, NULL);
+		int32_t L_1;
+		L_1 = SplineRange_get_Item_m99AAFB6C1F7595D844E1D8AC912B7AC818F57BEF(__this, ((int32_t)il2cpp_codegen_subtract(L_0, 1)), NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 88280
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Count;
+		return L_0;
+	}
+}
+// Method Definition Index: 88281
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRange_set_Count_mAFDBC43FB0DB4F71ED0CE163F06E144ABEC946A4 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_value;
+		int32_t L_1;
+		L_1 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(L_0, 0, NULL);
+		__this->___m_Count = L_1;
+		return;
+	}
+}
+// Method Definition Index: 88282
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_Direction_mB267FF0827A7AB70131F2C98301A4DBD6E8D0A1C (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Direction;
+		return L_0;
+	}
+}
+// Method Definition Index: 88283
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRange_set_Direction_mAC159C19BFAD03FDA6F489875467632CFCB0B9AB (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_value;
+		__this->___m_Direction = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88284
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRange__ctor_m06EFDF2A13B91C2664C843DDE5DBBD9027D1D7D7 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_start, int32_t ___1_count, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	int32_t G_B2_0 = 0;
+	int32_t G_B2_1 = 0;
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* G_B2_2 = NULL;
+	int32_t G_B1_0 = 0;
+	int32_t G_B1_1 = 0;
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* G_B1_2 = NULL;
+	int32_t G_B3_0 = 0;
+	int32_t G_B3_1 = 0;
+	int32_t G_B3_2 = 0;
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* G_B3_3 = NULL;
+	{
+		int32_t L_0 = ___0_start;
+		int32_t L_1 = ___1_count;
+		int32_t L_2 = ___1_count;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			G_B2_0 = L_1;
+			G_B2_1 = L_0;
+			G_B2_2 = __this;
+			goto IL_000a;
+		}
+		G_B1_0 = L_1;
+		G_B1_1 = L_0;
+		G_B1_2 = __this;
+	}
+	{
+		G_B3_0 = 0;
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		G_B3_3 = G_B1_2;
+		goto IL_000b;
+	}
+
+IL_000a:
+	{
+		G_B3_0 = 1;
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+		G_B3_3 = G_B2_2;
+	}
+
+IL_000b:
+	{
+		SplineRange__ctor_mBD384AF9E33176CD8412B30D5B650EA2D3597271(G_B3_3, G_B3_2, G_B3_1, G_B3_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88285
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRange__ctor_mBD384AF9E33176CD8412B30D5B650EA2D3597271 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_start, int32_t ___1_count, int32_t ___2_direction, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_start;
+		__this->___m_Start = L_0;
+		int32_t L_1 = ___1_count;
+		int32_t L_2;
+		L_2 = math_abs_m60792D8BFB76DDDECDF8445E2DA227F0A9F5FD51_inline(L_1, NULL);
+		__this->___m_Count = L_2;
+		int32_t L_3 = ___2_direction;
+		__this->___m_Direction = L_3;
+		return;
+	}
+}
+// Method Definition Index: 88286
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRange_get_Item_m99AAFB6C1F7595D844E1D8AC912B7AC818F57BEF (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0;
+		L_0 = SplineRange_get_Direction_mB267FF0827A7AB70131F2C98301A4DBD6E8D0A1C_inline(__this, NULL);
+		if ((((int32_t)L_0) == ((int32_t)1)))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		int32_t L_1 = __this->___m_Start;
+		int32_t L_2 = ___0_index;
+		return ((int32_t)il2cpp_codegen_add(L_1, L_2));
+	}
+
+IL_0012:
+	{
+		int32_t L_3 = __this->___m_Start;
+		int32_t L_4 = ___0_index;
+		return ((int32_t)il2cpp_codegen_subtract(L_3, L_4));
+	}
+}
+// Method Definition Index: 88287
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineRange_GetEnumerator_m18E1A3F37D70D222E02E6403A09923E527FD2718 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 L_0 = (*(SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1*)__this);
+		SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		SplineRangeEnumerator__ctor_m301A9C9AB2BD0D0476E759E10D16BFAC666402E5((&L_1), L_0, NULL);
+		SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782 L_2 = L_1;
+		RuntimeObject* L_3 = Box(SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_il2cpp_TypeInfo_var, &L_2);
+		return (RuntimeObject*)L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* SplineRange_GetEnumerator_m18E1A3F37D70D222E02E6403A09923E527FD2718_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = SplineRange_GetEnumerator_m18E1A3F37D70D222E02E6403A09923E527FD2718(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88288
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineRange_System_Collections_IEnumerable_GetEnumerator_mBC4ECC83BCA21FB318F73DA436D3A5F4EF9A054A (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0;
+		L_0 = SplineRange_GetEnumerator_m18E1A3F37D70D222E02E6403A09923E527FD2718(__this, NULL);
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* SplineRange_System_Collections_IEnumerable_GetEnumerator_mBC4ECC83BCA21FB318F73DA436D3A5F4EF9A054A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = SplineRange_System_Collections_IEnumerable_GetEnumerator_mBC4ECC83BCA21FB318F73DA436D3A5F4EF9A054A(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88289
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SplineRange_ToString_mD54B16AEBFDC7F3B63897117F64C675011682C32 (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2B0D69F201A63FF37D9FFCF1C064EC8DA831ED89);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0;
+		L_0 = SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline(__this, NULL);
+		int32_t L_1 = L_0;
+		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
+		int32_t L_3;
+		L_3 = SplineRange_get_End_mFDEA15F9DBE6BAB51D2C3EC483EAB3A7DD21ADAB(__this, NULL);
+		int32_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_4);
+		String_t* L_6;
+		L_6 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral2B0D69F201A63FF37D9FFCF1C064EC8DA831ED89, L_2, L_5, NULL);
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  String_t* SplineRange_ToString_mD54B16AEBFDC7F3B63897117F64C675011682C32_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1>(__this);
+	String_t* _returnValue;
+	_returnValue = SplineRange_ToString_mD54B16AEBFDC7F3B63897117F64C675011682C32(_thisAdjusted, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshal_pinvoke(const SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782& unmarshaled, SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_pinvoke& marshaled)
+{
+	marshaled.___m_Index = unmarshaled.___m_Index;
+	marshaled.___m_Start = unmarshaled.___m_Start;
+	marshaled.___m_End = unmarshaled.___m_End;
+	marshaled.___m_Count = unmarshaled.___m_Count;
+	marshaled.___m_Reverse = static_cast<int32_t>(unmarshaled.___m_Reverse);
+}
+IL2CPP_EXTERN_C void SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshal_pinvoke_back(const SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_pinvoke& marshaled, SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782& unmarshaled)
+{
+	int32_t unmarshaledm_Index_temp_0 = 0;
+	unmarshaledm_Index_temp_0 = marshaled.___m_Index;
+	unmarshaled.___m_Index = unmarshaledm_Index_temp_0;
+	int32_t unmarshaledm_Start_temp_1 = 0;
+	unmarshaledm_Start_temp_1 = marshaled.___m_Start;
+	unmarshaled.___m_Start = unmarshaledm_Start_temp_1;
+	int32_t unmarshaledm_End_temp_2 = 0;
+	unmarshaledm_End_temp_2 = marshaled.___m_End;
+	unmarshaled.___m_End = unmarshaledm_End_temp_2;
+	int32_t unmarshaledm_Count_temp_3 = 0;
+	unmarshaledm_Count_temp_3 = marshaled.___m_Count;
+	unmarshaled.___m_Count = unmarshaledm_Count_temp_3;
+	bool unmarshaledm_Reverse_temp_4 = false;
+	unmarshaledm_Reverse_temp_4 = static_cast<bool>(marshaled.___m_Reverse);
+	unmarshaled.___m_Reverse = unmarshaledm_Reverse_temp_4;
+}
+IL2CPP_EXTERN_C void SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshal_pinvoke_cleanup(SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshal_com(const SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782& unmarshaled, SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_com& marshaled)
+{
+	marshaled.___m_Index = unmarshaled.___m_Index;
+	marshaled.___m_Start = unmarshaled.___m_Start;
+	marshaled.___m_End = unmarshaled.___m_End;
+	marshaled.___m_Count = unmarshaled.___m_Count;
+	marshaled.___m_Reverse = static_cast<int32_t>(unmarshaled.___m_Reverse);
+}
+IL2CPP_EXTERN_C void SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshal_com_back(const SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_com& marshaled, SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782& unmarshaled)
+{
+	int32_t unmarshaledm_Index_temp_0 = 0;
+	unmarshaledm_Index_temp_0 = marshaled.___m_Index;
+	unmarshaled.___m_Index = unmarshaledm_Index_temp_0;
+	int32_t unmarshaledm_Start_temp_1 = 0;
+	unmarshaledm_Start_temp_1 = marshaled.___m_Start;
+	unmarshaled.___m_Start = unmarshaledm_Start_temp_1;
+	int32_t unmarshaledm_End_temp_2 = 0;
+	unmarshaledm_End_temp_2 = marshaled.___m_End;
+	unmarshaled.___m_End = unmarshaledm_End_temp_2;
+	int32_t unmarshaledm_Count_temp_3 = 0;
+	unmarshaledm_Count_temp_3 = marshaled.___m_Count;
+	unmarshaled.___m_Count = unmarshaledm_Count_temp_3;
+	bool unmarshaledm_Reverse_temp_4 = false;
+	unmarshaledm_Reverse_temp_4 = static_cast<bool>(marshaled.___m_Reverse);
+	unmarshaled.___m_Reverse = unmarshaledm_Reverse_temp_4;
+}
+IL2CPP_EXTERN_C void SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshal_com_cleanup(SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782_marshaled_com& marshaled)
+{
+}
+// Method Definition Index: 88290
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineRangeEnumerator_MoveNext_mD7F160934A6C7FC1A43387F1F02A3B082878A36B (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Index;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		int32_t L_1 = V_0;
+		__this->___m_Index = L_1;
+		int32_t L_2 = V_0;
+		int32_t L_3 = __this->___m_Count;
+		return (bool)((((int32_t)L_2) < ((int32_t)L_3))? 1 : 0);
+	}
+}
+IL2CPP_EXTERN_C  bool SplineRangeEnumerator_MoveNext_mD7F160934A6C7FC1A43387F1F02A3B082878A36B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782>(__this);
+	bool _returnValue;
+	_returnValue = SplineRangeEnumerator_MoveNext_mD7F160934A6C7FC1A43387F1F02A3B082878A36B(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88291
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRangeEnumerator_Reset_m239822992C54B013C18EF864BC10CAC75F65D9F6 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		__this->___m_Index = (-1);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void SplineRangeEnumerator_Reset_m239822992C54B013C18EF864BC10CAC75F65D9F6_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782>(__this);
+	SplineRangeEnumerator_Reset_m239822992C54B013C18EF864BC10CAC75F65D9F6(_thisAdjusted, method);
+}
+// Method Definition Index: 88292
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineRangeEnumerator_get_Current_m878CFC6620D283BD9B083C75F75D0557DC05DF56 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = __this->___m_Reverse;
+		if (L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		int32_t L_1 = __this->___m_Start;
+		int32_t L_2 = __this->___m_Index;
+		return ((int32_t)il2cpp_codegen_add(L_1, L_2));
+	}
+
+IL_0016:
+	{
+		int32_t L_3 = __this->___m_End;
+		int32_t L_4 = __this->___m_Index;
+		return ((int32_t)il2cpp_codegen_subtract(L_3, L_4));
+	}
+}
+IL2CPP_EXTERN_C  int32_t SplineRangeEnumerator_get_Current_m878CFC6620D283BD9B083C75F75D0557DC05DF56_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782>(__this);
+	int32_t _returnValue;
+	_returnValue = SplineRangeEnumerator_get_Current_m878CFC6620D283BD9B083C75F75D0557DC05DF56(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88293
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SplineRangeEnumerator_System_Collections_IEnumerator_get_Current_mCCF53031B3BE064CAFD663BD491CEB6FFC412778 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0;
+		L_0 = SplineRangeEnumerator_get_Current_m878CFC6620D283BD9B083C75F75D0557DC05DF56(__this, NULL);
+		int32_t L_1 = L_0;
+		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* SplineRangeEnumerator_System_Collections_IEnumerator_get_Current_mCCF53031B3BE064CAFD663BD491CEB6FFC412778_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = SplineRangeEnumerator_System_Collections_IEnumerator_get_Current_mCCF53031B3BE064CAFD663BD491CEB6FFC412778(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 88294
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRangeEnumerator__ctor_m301A9C9AB2BD0D0476E759E10D16BFAC666402E5 (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1 ___0_range, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t G_B3_0 = 0;
+	{
+		__this->___m_Index = (-1);
+		int32_t L_0;
+		L_0 = SplineRange_get_Direction_mB267FF0827A7AB70131F2C98301A4DBD6E8D0A1C_inline((&___0_range), NULL);
+		__this->___m_Reverse = (bool)((((int32_t)L_0) == ((int32_t)1))? 1 : 0);
+		int32_t L_1;
+		L_1 = SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline((&___0_range), NULL);
+		V_0 = L_1;
+		bool L_2 = __this->___m_Reverse;
+		if (L_2)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		int32_t L_3;
+		L_3 = SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline((&___0_range), NULL);
+		int32_t L_4;
+		L_4 = SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline((&___0_range), NULL);
+		G_B3_0 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		goto IL_0047;
+	}
+
+IL_0038:
+	{
+		int32_t L_5;
+		L_5 = SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline((&___0_range), NULL);
+		int32_t L_6;
+		L_6 = SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline((&___0_range), NULL);
+		G_B3_0 = ((int32_t)il2cpp_codegen_subtract(L_5, L_6));
+	}
+
+IL_0047:
+	{
+		V_1 = G_B3_0;
+		int32_t L_7 = V_0;
+		int32_t L_8 = V_1;
+		int32_t L_9;
+		L_9 = math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline(L_7, L_8, NULL);
+		__this->___m_Start = L_9;
+		int32_t L_10 = V_0;
+		int32_t L_11 = V_1;
+		int32_t L_12;
+		L_12 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(L_10, L_11, NULL);
+		__this->___m_End = L_12;
+		int32_t L_13;
+		L_13 = SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline((&___0_range), NULL);
+		__this->___m_Count = L_13;
+		return;
+	}
+}
+// Method Definition Index: 88295
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineRangeEnumerator_Dispose_m64415DB83EC462A2CE734557A84BE4EDFBA08A8D (SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void SplineRangeEnumerator_Dispose_m64415DB83EC462A2CE734557A84BE4EDFBA08A8D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SplineRangeEnumerator_tCAD5A57A91462DE23B29B0A54DCDA29DCE222782>(__this);
+	SplineRangeEnumerator_Dispose_m64415DB83EC462A2CE734557A84BE4EDFBA08A8D(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88322
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineTypeUtility_GetTangentMode_m4334EFB20E57E2C69E89F0EB87436D7375DD0140 (uint8_t ___0_splineType, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uint8_t L_0 = ___0_splineType;
+		if ((((int32_t)L_0) == ((int32_t)1)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		uint8_t L_1 = ___0_splineType;
+		if ((((int32_t)L_1) == ((int32_t)2)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		goto IL_000e;
+	}
+
+IL_000a:
+	{
+		return (int32_t)(2);
+	}
+
+IL_000c:
+	{
+		return (int32_t)(1);
+	}
+
+IL_000e:
+	{
+		return (int32_t)(0);
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88324
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_EvaluateNurbs_mD06DAF3E54EE115C2A62EE0FF72A6C8B34AAA80A (float ___0_t, List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* ___1_controlPoints, List_1_t495F03F47D827883530F951D563C0BB7340E5995* ___2_knotVector, int32_t ___3_order, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___4_position, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m28E85CD48E20210B71DB671CAD4560F63DAE3B09_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t495F03F47D827883530F951D563C0BB7340E5995_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	double V_0 = 0.0;
+	double V_1 = 0.0;
+	int32_t V_2 = 0;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_0 = ___4_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ((float3_t7600B73F092B37F484B12910A5269F30C778D31E_StaticFields*)il2cpp_codegen_static_fields_for(float3_t7600B73F092B37F484B12910A5269F30C778D31E_il2cpp_TypeInfo_var))->___zero;
+		*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_0 = L_1;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_2 = ___2_knotVector;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = List_1_get_Count_m918767C5956A2384AA39CBEA32A2A722DE32B2F8_inline(L_2, NULL);
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_4 = ___1_controlPoints;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_4, NULL);
+		int32_t L_6 = ___3_order;
+		if ((((int32_t)L_3) < ((int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_5, L_6)), 1)))))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_7 = ___1_controlPoints;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_7, NULL);
+		int32_t L_9 = ___3_order;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		float L_10 = ___0_t;
+		if ((((float)L_10) < ((float)(0.0f))))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		float L_11 = ___0_t;
+		if ((!(((float)(1.0f)) < ((float)L_11))))
+		{
+			goto IL_0039;
+		}
+	}
+
+IL_0037:
+	{
+		return (bool)0;
+	}
+
+IL_0039:
+	{
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_12 = ___2_knotVector;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_13 = (List_1_t495F03F47D827883530F951D563C0BB7340E5995*)il2cpp_codegen_object_new(List_1_t495F03F47D827883530F951D563C0BB7340E5995_il2cpp_TypeInfo_var);
+		List_1__ctor_m28E85CD48E20210B71DB671CAD4560F63DAE3B09(L_13, L_12, List_1__ctor_m28E85CD48E20210B71DB671CAD4560F63DAE3B09_RuntimeMethod_var);
+		___2_knotVector = L_13;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_14 = ___2_knotVector;
+		NullCheck(L_14);
+		double L_15;
+		L_15 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_14, 0, NULL);
+		V_0 = L_15;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_16 = ___2_knotVector;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_17 = ___2_knotVector;
+		NullCheck(L_17);
+		int32_t L_18;
+		L_18 = List_1_get_Count_m918767C5956A2384AA39CBEA32A2A722DE32B2F8_inline(L_17, NULL);
+		NullCheck(L_16);
+		double L_19;
+		L_19 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_16, ((int32_t)il2cpp_codegen_subtract(L_18, 1)), NULL);
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_20 = ___2_knotVector;
+		NullCheck(L_20);
+		double L_21;
+		L_21 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_20, 0, NULL);
+		V_1 = ((double)il2cpp_codegen_subtract(L_19, L_21));
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_22 = ___2_knotVector;
+		NullCheck(L_22);
+		double L_23;
+		L_23 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_22, 0, NULL);
+		if ((!(((double)L_23) == ((double)(0.0)))))
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_24 = ___2_knotVector;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_25 = ___2_knotVector;
+		NullCheck(L_25);
+		int32_t L_26;
+		L_26 = List_1_get_Count_m918767C5956A2384AA39CBEA32A2A722DE32B2F8_inline(L_25, NULL);
+		NullCheck(L_24);
+		double L_27;
+		L_27 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_24, ((int32_t)il2cpp_codegen_subtract(L_26, 1)), NULL);
+		if ((((double)L_27) == ((double)(1.0))))
+		{
+			goto IL_00b4;
+		}
+	}
+
+IL_008b:
+	{
+		V_4 = 0;
+		goto IL_00aa;
+	}
+
+IL_0090:
+	{
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_28 = ___2_knotVector;
+		int32_t L_29 = V_4;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_30 = ___2_knotVector;
+		int32_t L_31 = V_4;
+		NullCheck(L_30);
+		double L_32;
+		L_32 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_30, L_31, NULL);
+		double L_33 = V_0;
+		double L_34 = V_1;
+		NullCheck(L_28);
+		List_1_set_Item_m7F79918A071C0B2A29FEBFB3D2E3EEF303D29A29(L_28, L_29, ((double)(((double)il2cpp_codegen_subtract(L_32, L_33))/L_34)), NULL);
+		int32_t L_35 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_35, 1));
+	}
+
+IL_00aa:
+	{
+		int32_t L_36 = V_4;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_37 = ___2_knotVector;
+		NullCheck(L_37);
+		int32_t L_38;
+		L_38 = List_1_get_Count_m918767C5956A2384AA39CBEA32A2A722DE32B2F8_inline(L_37, NULL);
+		if ((((int32_t)L_36) < ((int32_t)L_38)))
+		{
+			goto IL_0090;
+		}
+	}
+
+IL_00b4:
+	{
+		int32_t L_39 = ___3_order;
+		V_2 = L_39;
+		goto IL_00bc;
+	}
+
+IL_00b8:
+	{
+		int32_t L_40 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_40, 1));
+	}
+
+IL_00bc:
+	{
+		int32_t L_41 = V_2;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_42 = ___1_controlPoints;
+		NullCheck(L_42);
+		int32_t L_43;
+		L_43 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_42, NULL);
+		if ((((int32_t)L_41) >= ((int32_t)L_43)))
+		{
+			goto IL_00d0;
+		}
+	}
+	{
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_44 = ___2_knotVector;
+		int32_t L_45 = V_2;
+		NullCheck(L_44);
+		double L_46;
+		L_46 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_44, L_45, NULL);
+		float L_47 = ___0_t;
+		double L_48 = (il2cpp_codegen_conv<double,float,float,false,false>(L_47,NULL));
+		if ((((double)L_46) <= ((double)L_48)))
+		{
+			goto IL_00b8;
+		}
+	}
+
+IL_00d0:
+	{
+		int32_t L_49 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_49, 1));
+		int32_t L_50 = ___3_order;
+		float L_51 = ___0_t;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_52 = ___2_knotVector;
+		int32_t L_53 = V_2;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_54;
+		L_54 = SplineUtility_GetNurbsBasisFunctions_mA59543B7FDC8058F7624EEF600AFAA0D312D4E88(L_50, L_51, L_52, L_53, NULL);
+		V_3 = L_54;
+		V_5 = 0;
+		goto IL_0113;
+	}
+
+IL_00e3:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_55 = ___4_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_56 = ___4_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_57 = (*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_56);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_58 = V_3;
+		int32_t L_59 = V_5;
+		NullCheck(L_58);
+		int32_t L_60 = L_59;
+		float L_61 = (L_58)->GetAt(static_cast<il2cpp_array_size_t>(L_60));
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_62 = ___1_controlPoints;
+		int32_t L_63 = V_2;
+		int32_t L_64 = ___3_order;
+		int32_t L_65 = V_5;
+		NullCheck(L_62);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_66;
+		L_66 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_62, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_63, L_64)), 1)), L_65)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_67;
+		L_67 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_61, L_66, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_68;
+		L_68 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_57, L_67, NULL);
+		*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_55 = L_68;
+		int32_t L_69 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_69, 1));
+	}
+
+IL_0113:
+	{
+		int32_t L_70 = V_5;
+		int32_t L_71 = ___3_order;
+		if ((((int32_t)L_70) < ((int32_t)L_71)))
+		{
+			goto IL_00e3;
+		}
+	}
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 88325
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* SplineUtility_GetNurbsBasisFunctions_mA59543B7FDC8058F7624EEF600AFAA0D312D4E88 (int32_t ___0_degree, float ___1_t, List_1_t495F03F47D827883530F951D563C0BB7340E5995* ___2_knotVector, int32_t ___3_span, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_1 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	float V_5 = 0.0f;
+	int32_t V_6 = 0;
+	float V_7 = 0.0f;
+	{
+		int32_t L_0 = ___0_degree;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		V_0 = L_1;
+		int32_t L_2 = ___0_degree;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_2);
+		V_1 = L_3;
+		int32_t L_4 = ___0_degree;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		V_2 = L_5;
+		V_3 = 0;
+		goto IL_0035;
+	}
+
+IL_0019:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = V_0;
+		int32_t L_7 = V_3;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (float)(0.0f));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = V_1;
+		int32_t L_9 = V_3;
+		NullCheck(L_8);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (float)(0.0f));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = V_2;
+		int32_t L_11 = V_3;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (float)(1.0f));
+		int32_t L_12 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0035:
+	{
+		int32_t L_13 = V_3;
+		int32_t L_14 = ___0_degree;
+		if ((((int32_t)L_13) < ((int32_t)L_14)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		V_4 = 1;
+		goto IL_00b9;
+	}
+
+IL_003e:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = V_0;
+		int32_t L_16 = V_4;
+		float L_17 = ___1_t;
+		double L_18 = (il2cpp_codegen_conv<double,float,float,false,false>(L_17,NULL));
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_19 = ___2_knotVector;
+		int32_t L_20 = ___3_span;
+		int32_t L_21 = V_4;
+		NullCheck(L_19);
+		double L_22;
+		L_22 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_19, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_20, 1)), L_21)), NULL);
+		float L_23 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_18, L_22)),NULL));
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (float)L_23);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = V_1;
+		int32_t L_25 = V_4;
+		List_1_t495F03F47D827883530F951D563C0BB7340E5995* L_26 = ___2_knotVector;
+		int32_t L_27 = ___3_span;
+		int32_t L_28 = V_4;
+		NullCheck(L_26);
+		double L_29;
+		L_29 = List_1_get_Item_m2B427D7B2367495464DE6E4579A4739049C226CE(L_26, ((int32_t)il2cpp_codegen_add(L_27, L_28)), NULL);
+		float L_30 = ___1_t;
+		double L_31 = (il2cpp_codegen_conv<double,float,float,false,false>(L_30,NULL));
+		float L_32 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_29, L_31)),NULL));
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (float)L_32);
+		V_5 = (0.0f);
+		V_6 = 0;
+		goto IL_00a7;
+	}
+
+IL_0070:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_33 = V_2;
+		int32_t L_34 = V_6;
+		NullCheck(L_33);
+		int32_t L_35 = L_34;
+		float L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_37 = V_1;
+		int32_t L_38 = V_6;
+		NullCheck(L_37);
+		int32_t L_39 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+		float L_40 = (L_37)->GetAt(static_cast<il2cpp_array_size_t>(L_39));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_41 = V_0;
+		int32_t L_42 = V_4;
+		int32_t L_43 = V_6;
+		NullCheck(L_41);
+		int32_t L_44 = ((int32_t)il2cpp_codegen_subtract(L_42, L_43));
+		float L_45 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_44));
+		V_7 = ((float)(L_36/((float)il2cpp_codegen_add(L_40, L_45))));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_46 = V_2;
+		int32_t L_47 = V_6;
+		float L_48 = V_5;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_49 = V_1;
+		int32_t L_50 = V_6;
+		NullCheck(L_49);
+		int32_t L_51 = ((int32_t)il2cpp_codegen_add(L_50, 1));
+		float L_52 = (L_49)->GetAt(static_cast<il2cpp_array_size_t>(L_51));
+		float L_53 = V_7;
+		NullCheck(L_46);
+		(L_46)->SetAt(static_cast<il2cpp_array_size_t>(L_47), (float)((float)il2cpp_codegen_add(L_48, ((float)il2cpp_codegen_multiply(L_52, L_53)))));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_54 = V_0;
+		int32_t L_55 = V_4;
+		int32_t L_56 = V_6;
+		NullCheck(L_54);
+		int32_t L_57 = ((int32_t)il2cpp_codegen_subtract(L_55, L_56));
+		float L_58 = (L_54)->GetAt(static_cast<il2cpp_array_size_t>(L_57));
+		float L_59 = V_7;
+		V_5 = ((float)il2cpp_codegen_multiply(L_58, L_59));
+		int32_t L_60 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_60, 1));
+	}
+
+IL_00a7:
+	{
+		int32_t L_61 = V_6;
+		int32_t L_62 = V_4;
+		if ((((int32_t)L_61) < ((int32_t)L_62)))
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_63 = V_2;
+		int32_t L_64 = V_4;
+		float L_65 = V_5;
+		NullCheck(L_63);
+		(L_63)->SetAt(static_cast<il2cpp_array_size_t>(L_64), (float)L_65);
+		int32_t L_66 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_66, 1));
+	}
+
+IL_00b9:
+	{
+		int32_t L_67 = V_4;
+		int32_t L_68 = ___0_degree;
+		if ((((int32_t)L_67) < ((int32_t)L_68)))
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_69 = V_2;
+		return L_69;
+	}
+}
+// Method Definition Index: 88343
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineUtility_GetSegmentCount_m38568E00B65531CE025AAB5E65E5E3CEE20D42FF (float ___0_length, int32_t ___1_resolution, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_length;
+		int32_t L_1 = ___1_resolution;
+		int32_t L_2;
+		L_2 = SplineUtility_GetSubdivisionCount_m6AF53FEA69AAE85344725F75CAF2ACB65C7BC1B5(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 88344
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineUtility_GetSubdivisionCount_m6AF53FEA69AAE85344725F75CAF2ACB65C7BC1B5 (float ___0_length, int32_t ___1_resolution, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_length;
+		float L_1;
+		L_1 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_0, NULL);
+		int32_t L_2 = ___1_resolution;
+		float L_3 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2,NULL));
+		float L_4;
+		L_4 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline((1024.0f), ((float)il2cpp_codegen_multiply(L_1, L_3)), NULL);
+		float L_5;
+		L_5 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline((6.0f), L_4, NULL);
+		int32_t L_6 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_5,NULL));
+		return L_6;
+	}
+}
+// Method Definition Index: 88353
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SplineUtility_WrapInterpolation_m5B4F6DE0F91482077554C7DFA70A47E4400E4C52 (float ___0_t, bool ___1_closed, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = ___1_closed;
+		if (L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		float L_1 = ___0_t;
+		float L_2;
+		L_2 = math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline(L_1, (0.0f), (1.0f), NULL);
+		return L_2;
+	}
+
+IL_0014:
+	{
+		float L_3 = ___0_t;
+		if ((((float)(fmodf(L_3, (1.0f)))) == ((float)(0.0f))))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		float L_4 = ___0_t;
+		float L_5 = ___0_t;
+		float L_6;
+		L_6 = math_floor_mA14E7C30508D82A8766C2C6EC71948DA38E20EC4_inline(L_5, NULL);
+		return ((float)il2cpp_codegen_subtract(L_4, L_6));
+	}
+
+IL_002b:
+	{
+		float L_7 = ___0_t;
+		float L_8;
+		L_8 = math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline(L_7, (0.0f), (1.0f), NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 88359
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineUtility_PreviousIndex_m03C304E723FFE789AB50A11FC5BD1C4F0BE88C23 (int32_t ___0_index, int32_t ___1_count, bool ___2_wrap, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = ___2_wrap;
+		if (L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		int32_t L_1 = ___0_index;
+		int32_t L_2;
+		L_2 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(((int32_t)il2cpp_codegen_subtract(L_1, 1)), 0, NULL);
+		return L_2;
+	}
+
+IL_000d:
+	{
+		int32_t L_3 = ___0_index;
+		int32_t L_4 = ___1_count;
+		int32_t L_5 = ___1_count;
+		return ((int32_t)(((int32_t)il2cpp_codegen_add(L_3, ((int32_t)il2cpp_codegen_subtract(L_4, 1))))%L_5));
+	}
+}
+// Method Definition Index: 88360
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineUtility_NextIndex_mE588D0FF2C3D18ADB4B6A5A1078B434448805318 (int32_t ___0_index, int32_t ___1_count, bool ___2_wrap, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = ___2_wrap;
+		if (L_0)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		int32_t L_1 = ___0_index;
+		int32_t L_2 = ___1_count;
+		int32_t L_3;
+		L_3 = math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline(((int32_t)il2cpp_codegen_add(L_1, 1)), ((int32_t)il2cpp_codegen_subtract(L_2, 1)), NULL);
+		return L_3;
+	}
+
+IL_000f:
+	{
+		int32_t L_4 = ___0_index;
+		int32_t L_5 = ___1_count;
+		return ((int32_t)(((int32_t)il2cpp_codegen_add(L_4, 1))%L_5));
+	}
+}
+// Method Definition Index: 88361
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetExplicitLinearTangent_m9758E14DCE9340DB8E9E85BCDE9ECBCE64B3B8B2 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_point, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_to, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___1_to;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_point;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E_inline(L_2, (3.0f), NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 88362
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetExplicitLinearTangent_mBAFF1A9892463422FD9CDF0CC1E12B718C595E67 (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___0_from, BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 ___1_to, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_0 = ___1_to;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___Position;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_2 = ___0_from;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = L_2.___Position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_1, L_3, NULL);
+		V_0 = L_4;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_5 = ___0_from;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_6 = L_5.___Rotation;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_7;
+		L_7 = math_inverse_m8305E4E7E64CA25699FB81534CA2CFFE4E760B81_inline(L_6, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_8, (0.330000013f), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10;
+		L_10 = math_mul_m4540C50F543A18949B785DE65D8F3E18ED6C9F20_inline(L_7, L_9, NULL);
+		return L_10;
+	}
+}
+// Method Definition Index: 88363
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetCatmullRomTangent_m2E44C6B513931E0B2BD8A325EEAAE3DCB9962ED0 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_next, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = SplineUtility_GetAutoSmoothTangent_mE4BE33A6759205EC5F2E47B781696050AC8E1966(L_0, L_1, (0.5f), NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 88364
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetAutoSmoothTangent_mE4BE33A6759205EC5F2E47B781696050AC8E1966 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_next, float ___2_tension, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_previous;
+		bool L_1;
+		L_1 = float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2_inline((&___1_next), L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Implicit_m040FCA97192E8ACF8DC585AE73FAD82D9685F066_inline((0.0f), NULL);
+		return L_2;
+	}
+
+IL_0015:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___1_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_3, L_4, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___1_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_6, L_7, NULL);
+		float L_9;
+		L_9 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_8, NULL);
+		float L_10;
+		L_10 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_9, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11;
+		L_11 = float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E_inline(L_5, L_10, NULL);
+		float L_12 = ___2_tension;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13;
+		L_13 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_11, L_12, NULL);
+		return L_13;
+	}
+}
+// Method Definition Index: 88365
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetAutoSmoothTangent_mDA45A4EAD4D0BB890E66139BA757D80FDBD17E15 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_current, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, float ___3_tension, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	float V_6 = 0.0f;
+	float V_7 = 0.0f;
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___1_current;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		float L_3;
+		L_3 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_2, NULL);
+		V_0 = L_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___2_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___1_current;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		L_6 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_4, L_5, NULL);
+		float L_7;
+		L_7 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_6, NULL);
+		V_1 = L_7;
+		float L_8 = V_0;
+		if ((!(((float)L_8) == ((float)(0.0f)))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = ___2_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___1_current;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11;
+		L_11 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_9, L_10, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		L_12 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_11, (0.100000001f), NULL);
+		return L_12;
+	}
+
+IL_0034:
+	{
+		float L_13 = V_1;
+		if ((!(((float)L_13) == ((float)(0.0f)))))
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = ___1_current;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16;
+		L_16 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_14, L_15, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17;
+		L_17 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_16, (0.100000001f), NULL);
+		return L_17;
+	}
+
+IL_004e:
+	{
+		float L_18 = ___3_tension;
+		V_2 = L_18;
+		float L_19 = ___3_tension;
+		V_3 = ((float)il2cpp_codegen_multiply((2.0f), L_19));
+		float L_20 = V_0;
+		float L_21 = V_2;
+		float L_22;
+		L_22 = math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline(L_20, L_21, NULL);
+		V_4 = L_22;
+		float L_23 = V_0;
+		float L_24 = V_3;
+		float L_25;
+		L_25 = math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline(L_23, L_24, NULL);
+		V_5 = L_25;
+		float L_26 = V_1;
+		float L_27 = V_2;
+		float L_28;
+		L_28 = math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline(L_26, L_27, NULL);
+		V_6 = L_28;
+		float L_29 = V_1;
+		float L_30 = V_3;
+		float L_31;
+		L_31 = math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline(L_29, L_30, NULL);
+		V_7 = L_31;
+		float L_32 = V_5;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_33 = ___2_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_34;
+		L_34 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_32, L_33, NULL);
+		float L_35 = V_7;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_36 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_37;
+		L_37 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_35, L_36, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_38;
+		L_38 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_34, L_37, NULL);
+		float L_39 = V_7;
+		float L_40 = V_5;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_41 = ___1_current;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_42;
+		L_42 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(((float)il2cpp_codegen_subtract(L_39, L_40)), L_41, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_43;
+		L_43 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_38, L_42, NULL);
+		float L_44 = V_4;
+		float L_45 = V_4;
+		float L_46 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_47;
+		L_47 = float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E_inline(L_43, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((3.0f), L_44)), ((float)il2cpp_codegen_add(L_45, L_46)))), NULL);
+		return L_47;
+	}
+}
+// Method Definition Index: 88366
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_GetUniformAutoSmoothTangent_m3C70B6EFFF333BC48D442E5529C984003B009CE7 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_next, float ___2_tension, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___1_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		float L_3 = ___2_tension;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 88367
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 SplineUtility_GetAutoSmoothKnot_mE4219010AE721A76D3FEA6178A9925784802CFA0 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_4;
+		L_4 = SplineUtility_GetAutoSmoothKnot_mB67DC8039EE77FC60C60BB0B8540E2FFD7748C97(L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 88368
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 SplineUtility_GetAutoSmoothKnot_mB67DC8039EE77FC60C60BB0B8540E2FFD7748C97 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_normal, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___3_normal;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_4;
+		L_4 = SplineUtility_GetAutoSmoothKnot_m627B2A1DAA0EE92E1DA18D0E44490D3E37206C0E(L_0, L_1, L_2, L_3, (0.5f), NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 88369
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 SplineUtility_GetAutoSmoothKnot_m627B2A1DAA0EE92E1DA18D0E44490D3E37206C0E (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_position, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_previous, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_next, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_normal, float ___4_tension, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___2_next;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_previous;
+		float L_3 = ___4_tension;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = SplineUtility_GetAutoSmoothTangent_mDA45A4EAD4D0BB890E66139BA757D80FDBD17E15(L_0, L_1, L_2, L_3, NULL);
+		V_0 = L_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___1_previous;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___0_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = ___2_next;
+		float L_8 = ___4_tension;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = SplineUtility_GetAutoSmoothTangent_mDA45A4EAD4D0BB890E66139BA757D80FDBD17E15(L_5, L_6, L_7, L_8, NULL);
+		V_1 = L_9;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = V_0;
+		float L_11;
+		L_11 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_10, NULL);
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&V_2), (0.0f), (0.0f), L_11, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12 = V_1;
+		float L_13;
+		L_13 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_12, NULL);
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&V_3), (0.0f), (0.0f), L_13, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = V_1;
+		V_4 = L_14;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15 = V_2;
+		float L_16 = L_15.___z;
+		if ((!(((float)L_16) == ((float)(0.0f)))))
+		{
+			goto IL_0061;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17 = V_3;
+		float L_18 = L_17.___z;
+		(&V_2)->___z = L_18;
+	}
+
+IL_0061:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19 = V_3;
+		float L_20 = L_19.___z;
+		if ((!(((float)L_20) == ((float)(0.0f)))))
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_21 = V_2;
+		float L_22 = L_21.___z;
+		(&V_3)->___z = L_22;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_23 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24;
+		L_24 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_23, NULL);
+		V_4 = L_24;
+	}
+
+IL_0083:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_25 = ___0_position;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_26 = V_2;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_27;
+		L_27 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_26, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29 = V_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_30 = ___3_normal;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_31;
+		L_31 = SplineUtility_GetKnotRotation_m4FF18AA514A9FE46F4A61FE759F778B4F5E7F67A(L_29, L_30, NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_32;
+		memset((&L_32), 0, sizeof(L_32));
+		BezierKnot__ctor_mB37521C440E51D7DCD058392D873B8EF55CFFCBA((&L_32), L_25, L_27, L_28, L_31, NULL);
+		return L_32;
+	}
+}
+// Method Definition Index: 88370
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA SplineUtility_GetKnotRotation_m4FF18AA514A9FE46F4A61FE759F778B4F5E7F67A (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_tangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_normal, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E G_B5_0;
+	memset((&G_B5_0), 0, sizeof(G_B5_0));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_tangent;
+		float L_1;
+		L_1 = math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline(L_0, NULL);
+		if ((!(((float)L_1) == ((float)(0.0f)))))
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline(L_2, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___1_normal;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline(L_4, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6;
+		L_6 = Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline(L_3, L_5, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_7;
+		L_7 = Quaternion_op_Implicit_m3B5888709B4687392B98248D087D839919DF62AF_inline(L_6, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = math_forward_m47650C87CA1ED22F33A1D7791213461F261594A1_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline(L_7, L_8, NULL);
+		___0_tangent = L_9;
+	}
+
+IL_0033:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___0_tangent;
+		il2cpp_codegen_initobj((&V_1), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		L_12 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_10, L_11, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13 = ___1_normal;
+		il2cpp_codegen_initobj((&V_1), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15;
+		L_15 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_13, L_14, NULL);
+		float L_16;
+		L_16 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_12, L_15, NULL);
+		float L_17;
+		L_17 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_16, NULL);
+		bool L_18;
+		L_18 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_17, (1.0f), NULL);
+		if (L_18)
+		{
+			goto IL_0087;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19 = ___1_normal;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline(L_19, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_21 = ___0_tangent;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline(L_21, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline(L_20, L_22, NULL);
+		V_2 = L_23;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_2), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_25;
+		L_25 = Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline(L_24, NULL);
+		G_B5_0 = L_25;
+		goto IL_00a0;
+	}
+
+IL_0087:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_26 = ___0_tangent;
+		il2cpp_codegen_initobj((&V_1), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_27 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28;
+		L_28 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_26, L_27, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29;
+		L_29 = math_right_mC65DC395C2545A859F63C60699EF47B84A3D0AD1_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_30;
+		L_30 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_28, L_29, NULL);
+		G_B5_0 = L_30;
+	}
+
+IL_00a0:
+	{
+		V_0 = G_B5_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_31 = ___0_tangent;
+		il2cpp_codegen_initobj((&V_1), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_32 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_33;
+		L_33 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_31, L_32, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_34 = V_0;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_35;
+		L_35 = quaternion_LookRotationSafe_mE8932C641E5AEFCF2B57885C3790998EC7D89670(L_33, L_34, NULL);
+		return L_35;
+	}
+}
+// Method Definition Index: 88371
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_SetPivot_mDEF1517D5BF17B1F934FB041CB3ABBE51CD6913D (SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___0_container, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	{
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_0 = ___0_container;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		V_0 = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_position;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = V_0;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_2, L_4, NULL);
+		V_1 = L_5;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___1_position;
+		NullCheck(L_6);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_6, L_7, NULL);
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_8 = ___0_container;
+		NullCheck(L_8);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_9;
+		L_9 = SplineContainer_get_Spline_m7029D34D27F67B91152B2D1FA1ABDDC1FE3CA1AB(L_8, NULL);
+		V_2 = L_9;
+		V_3 = 0;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_10 = V_2;
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_10, NULL);
+		V_4 = L_11;
+		goto IL_004b;
+	}
+
+IL_002e:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_12 = V_2;
+		int32_t L_13 = V_3;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_14 = V_2;
+		int32_t L_15 = V_3;
+		NullCheck(L_14);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_16;
+		L_16 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_14, L_15, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_18;
+		L_18 = Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline(L_17, NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_19;
+		L_19 = BezierKnot_op_Subtraction_mFF9648A5D10867530A17CE62DF6AE66E87B101DF(L_16, L_18, NULL);
+		NullCheck(L_12);
+		Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4(L_12, L_13, L_19, NULL);
+		int32_t L_20 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+	}
+
+IL_004b:
+	{
+		int32_t L_21 = V_3;
+		int32_t L_22 = V_4;
+		if ((((int32_t)L_21) < ((int32_t)L_22)))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 88372
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_FitSplineToPoints_m005632D405934EFBF3A240BF992780EBE2A778C4 (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* ___0_points, float ___1_errorThreshold, bool ___2_closed, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** ___3_spline, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CurveUtility_t0BA1C50D3315A5FEDCE480D56CE3B882A9E0640C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Insert_mDD9B88B581FB24BC9AF2FACB395FE66CE045509F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m8FD81C227762E6BAA880D08A0A154333D0BE8E87_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_EvaluateTangent_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_mCA2D3396F4F78C9CA57A5E2E56B40D88AAF88D38_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_GetNormalizedInterpolation_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m1C3294B17297853213EFE3D66890F52C08DA999E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral03CB8733C81A1628BE74F5233B4E1E434AA0BE85);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	CHECKED_LOCAL(CurveUtility_t0BA1C50D3315A5FEDCE480D56CE3B882A9E0640C_StaticInit);
+	//<source_info:<no-source>:1>
+	List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* V_0 = NULL;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	int32_t V_5 = 0;
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	int32_t V_9 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_0 = ___0_points;
+		if (!L_0)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_1 = ___0_points;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_1, NULL);
+		if ((((int32_t)L_2) >= ((int32_t)2)))
+		{
+			goto IL_001f;
+		}
+	}
+
+IL_000c:
+	{
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral03CB8733C81A1628BE74F5233B4E1E434AA0BE85, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_3 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_4 = (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)il2cpp_codegen_object_new(Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6(L_4, NULL);
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_3, (RuntimeObject*)L_4);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_3, (void*)(RuntimeObject*)L_4);
+		return (bool)0;
+	}
+
+IL_001f:
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_5 = ___0_points;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_6 = (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6*)il2cpp_codegen_object_new(List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6_il2cpp_TypeInfo_var);
+		List_1__ctor_m8FD81C227762E6BAA880D08A0A154333D0BE8E87(L_6, L_5, List_1__ctor_m8FD81C227762E6BAA880D08A0A154333D0BE8E87_RuntimeMethod_var);
+		V_0 = L_6;
+		bool L_7 = ___2_closed;
+		if (!L_7)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_8 = V_0;
+		NullCheck(L_8);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_8, 0, NULL);
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_10 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_11 = L_10;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_11, NULL);
+		NullCheck(L_11);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13;
+		L_13 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_11, ((int32_t)il2cpp_codegen_subtract(L_12, 1)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14;
+		L_14 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_9, L_13, NULL);
+		float L_15;
+		L_15 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_14, NULL);
+		if ((!(((float)L_15) > ((float)(0.00100000005f)))))
+		{
+			goto IL_005c;
+		}
+	}
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_16 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_17 = V_0;
+		NullCheck(L_17);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_18;
+		L_18 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_17, 0, NULL);
+		NullCheck(L_16);
+		List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_inline(L_16, L_18, List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_RuntimeMethod_var);
+	}
+
+IL_005c:
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_19 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_20 = V_0;
+		NullCheck(L_20);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_21;
+		L_21 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_20, 1, NULL);
+		NullCheck(L_19);
+		List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_inline(L_19, L_21, List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_RuntimeMethod_var);
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_22 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_23 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_24 = L_23;
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_24, NULL);
+		NullCheck(L_24);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_26;
+		L_26 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_24, ((int32_t)il2cpp_codegen_subtract(L_25, 3)), NULL);
+		NullCheck(L_22);
+		List_1_Insert_mDD9B88B581FB24BC9AF2FACB395FE66CE045509F(L_22, 0, L_26, List_1_Insert_mDD9B88B581FB24BC9AF2FACB395FE66CE045509F_RuntimeMethod_var);
+	}
+
+IL_007e:
+	{
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_27 = V_0;
+		NullCheck(L_27);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28;
+		L_28 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_27, 1, NULL);
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_29 = V_0;
+		NullCheck(L_29);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_30;
+		L_30 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_29, 0, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_31;
+		L_31 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_28, L_30, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_32;
+		L_32 = math_normalize_m4D1B19FBF19DA53FD9183A7AA8B014EA44535D61_inline(L_31, NULL);
+		V_1 = L_32;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_33 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_34 = L_33;
+		NullCheck(L_34);
+		int32_t L_35;
+		L_35 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_34, NULL);
+		NullCheck(L_34);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_36;
+		L_36 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_34, ((int32_t)il2cpp_codegen_subtract(L_35, 2)), NULL);
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_37 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_38 = L_37;
+		NullCheck(L_38);
+		int32_t L_39;
+		L_39 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_38, NULL);
+		NullCheck(L_38);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_40;
+		L_40 = List_1_get_Item_mDDBEBB5C8EAEE9D5B5759E5F786052C3CBF2EF66(L_38, ((int32_t)il2cpp_codegen_subtract(L_39, 1)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_41;
+		L_41 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_36, L_40, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_42;
+		L_42 = math_normalize_m4D1B19FBF19DA53FD9183A7AA8B014EA44535D61_inline(L_41, NULL);
+		V_2 = L_42;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_43 = V_0;
+		List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* L_44 = V_0;
+		NullCheck(L_44);
+		int32_t L_45;
+		L_45 = List_1_get_Count_m4FFB175F8DAE5AB81144E07755B2AC56551F84E4_inline(L_44, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_46 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_47 = V_2;
+		float L_48 = ___1_errorThreshold;
+		bool L_49 = ___2_closed;
+		bool L_50 = ___2_closed;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_51 = ___3_spline;
+		bool L_52;
+		L_52 = SplineUtility_FitSplineToPointsStepInternal_mE9E22FB99D22AADF00076BB6709086EAC8B541A6(L_43, 0, ((int32_t)il2cpp_codegen_subtract(L_45, 1)), L_46, L_47, L_48, L_49, L_50, L_51, NULL);
+		if (!L_52)
+		{
+			goto IL_02b4;
+		}
+	}
+	{
+		bool L_53 = ___2_closed;
+		if (!L_53)
+		{
+			goto IL_0144;
+		}
+	}
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_54 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_55 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_54);
+		NullCheck(L_55);
+		int32_t L_56;
+		L_56 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_55, NULL);
+		if ((((int32_t)L_56) <= ((int32_t)2)))
+		{
+			goto IL_0144;
+		}
+	}
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_57 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_58 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_57);
+		NullCheck(L_58);
+		Spline_RemoveAt_m95A3C8A939849C0B772FC18874D1DC5A0EA8E597(L_58, 0, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_59 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_60 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_59);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_61 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_62 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_61);
+		NullCheck(L_62);
+		int32_t L_63;
+		L_63 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_62, NULL);
+		NullCheck(L_60);
+		Spline_RemoveAt_m95A3C8A939849C0B772FC18874D1DC5A0EA8E597(L_60, ((int32_t)il2cpp_codegen_subtract(L_63, 1)), NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_64 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_65 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_64);
+		NullCheck(L_65);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_66;
+		L_66 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_65, 0, NULL);
+		V_4 = L_66;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_67 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_68 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_67);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_69 = L_68;
+		NullCheck(L_69);
+		int32_t L_70;
+		L_70 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_69, NULL);
+		NullCheck(L_69);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_71;
+		L_71 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_69, ((int32_t)il2cpp_codegen_subtract(L_70, 1)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_72 = L_71.___TangentOut;
+		(&V_4)->___TangentIn = L_72;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_73 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_74 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_73);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_75 = V_4;
+		NullCheck(L_74);
+		Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4(L_74, 0, L_75, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_76 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_77 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_76);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_78 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_79 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_78);
+		NullCheck(L_79);
+		int32_t L_80;
+		L_80 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_79, NULL);
+		NullCheck(L_77);
+		Spline_RemoveAt_m95A3C8A939849C0B772FC18874D1DC5A0EA8E597(L_77, ((int32_t)il2cpp_codegen_subtract(L_80, 1)), NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_81 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_82 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_81);
+		NullCheck(L_82);
+		Spline_set_Closed_m0020DC57C5CCA06C08FE3E75B16291B1D970CBB3(L_82, (bool)1, NULL);
+	}
+
+IL_0144:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_83 = ((float3_t7600B73F092B37F484B12910A5269F30C778D31E_StaticFields*)il2cpp_codegen_static_fields_for(float3_t7600B73F092B37F484B12910A5269F30C778D31E_il2cpp_TypeInfo_var))->___zero;
+		V_3 = L_83;
+		V_5 = 0;
+		goto IL_02a4;
+	}
+
+IL_0152:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_84 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_85 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_84);
+		int32_t L_86 = V_5;
+		NullCheck(L_85);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_87;
+		L_87 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_85, L_86, NULL);
+		V_6 = L_87;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_88 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_89 = L_88.___TangentOut;
+		V_7 = L_89;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_90 = V_7;
+		float L_91;
+		L_91 = math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline(L_90, NULL);
+		if ((!(((float)L_91) == ((float)(0.0f)))))
+		{
+			goto IL_0188;
+		}
+	}
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_92 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_93 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_92);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_94 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_95 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_94);
+		int32_t L_96 = V_5;
+		float L_97 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_96,NULL));
+		float L_98;
+		L_98 = SplineUtility_GetNormalizedInterpolation_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m1C3294B17297853213EFE3D66890F52C08DA999E(L_95, L_97, 2, SplineUtility_GetNormalizedInterpolation_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m1C3294B17297853213EFE3D66890F52C08DA999E_RuntimeMethod_var);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_99;
+		L_99 = SplineUtility_EvaluateTangent_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_mCA2D3396F4F78C9CA57A5E2E56B40D88AAF88D38(L_93, L_98, SplineUtility_EvaluateTangent_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_mCA2D3396F4F78C9CA57A5E2E56B40D88AAF88D38_RuntimeMethod_var);
+		V_7 = L_99;
+	}
+
+IL_0188:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_100 = V_7;
+		il2cpp_codegen_initobj((&V_10), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_101 = V_10;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_102;
+		L_102 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_100, L_101, NULL);
+		V_8 = L_102;
+		int32_t L_103 = V_5;
+		if (L_103)
+		{
+			goto IL_01a9;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_104 = V_8;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_105;
+		L_105 = SplineUtility_CalculatePreferredNormalForDirection_mC5B5916806B4BD20DEFC7C4425CD8E1D97DD0334(L_104, NULL);
+		V_3 = L_105;
+		goto IL_01c6;
+	}
+
+IL_01a9:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_106 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_107 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_106);
+		int32_t L_108 = V_5;
+		NullCheck(L_107);
+		BezierCurve_t9D2CC33508284289953A8A3A881F91ED39502988 L_109;
+		L_109 = Spline_GetCurve_mDAD6A01E094E60B0F7ACFEA80874FCE08018BEBC(L_107, ((int32_t)il2cpp_codegen_subtract(L_108, 1)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_110 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_111 = ((float3_t7600B73F092B37F484B12910A5269F30C778D31E_StaticFields*)il2cpp_codegen_static_fields_for(float3_t7600B73F092B37F484B12910A5269F30C778D31E_il2cpp_TypeInfo_var))->___zero;
+		CHECKED_LOCAL_INIT(CurveUtility_t0BA1C50D3315A5FEDCE480D56CE3B882A9E0640C_StaticInit,(CurveUtility_t0BA1C50D3315A5FEDCE480D56CE3B882A9E0640C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_112;
+		L_112 = CurveUtility_EvaluateUpVector_mAB431298420838BF31125CA6F5BE749938E60D20(L_109, (1.0f), L_110, L_111, (bool)0, NULL);
+		V_3 = L_112;
+	}
+
+IL_01c6:
+	{
+		V_9 = 4;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_113 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_114 = L_113.___TangentIn;
+		il2cpp_codegen_initobj((&V_10), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_115 = V_10;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_116;
+		L_116 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_114, L_115, NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_117 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_118 = L_117.___TangentOut;
+		il2cpp_codegen_initobj((&V_10), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_119 = V_10;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_120;
+		L_120 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_118, L_119, NULL);
+		float L_121;
+		L_121 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_116, L_120, NULL);
+		if ((!(((float)L_121) <= ((float)(-0.999000013f)))))
+		{
+			goto IL_022e;
+		}
+	}
+	{
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_122 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_123 = L_122.___TangentIn;
+		float L_124;
+		L_124 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_123, NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_125 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_126 = L_125.___TangentOut;
+		float L_127;
+		L_127 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_126, NULL);
+		float L_128;
+		L_128 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(((float)il2cpp_codegen_subtract(L_124, L_127)), NULL);
+		if ((!(((float)L_128) <= ((float)(0.00100000005f)))))
+		{
+			goto IL_022b;
+		}
+	}
+	{
+		V_9 = 2;
+		goto IL_022e;
+	}
+
+IL_022b:
+	{
+		V_9 = 3;
+	}
+
+IL_022e:
+	{
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_129 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_130 = L_129.___TangentIn;
+		float L_131;
+		L_131 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_130, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_132;
+		memset((&L_132), 0, sizeof(L_132));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_132), (0.0f), (0.0f), ((-L_131)), NULL);
+		(&V_6)->___TangentIn = L_132;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_133 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_134 = L_133.___TangentOut;
+		float L_135;
+		L_135 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_134, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_136;
+		memset((&L_136), 0, sizeof(L_136));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_136), (0.0f), (0.0f), L_135, NULL);
+		(&V_6)->___TangentOut = L_136;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_137 = V_8;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_138 = V_3;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_139;
+		L_139 = quaternion_LookRotationSafe_mE8932C641E5AEFCF2B57885C3790998EC7D89670(L_137, L_138, NULL);
+		(&V_6)->___Rotation = L_139;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_140 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_141 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_140);
+		int32_t L_142 = V_5;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_143 = V_6;
+		NullCheck(L_141);
+		Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4(L_141, L_142, L_143, NULL);
+		int32_t L_144 = V_9;
+		if ((((int32_t)L_144) == ((int32_t)4)))
+		{
+			goto IL_029e;
+		}
+	}
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_145 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_146 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_145);
+		int32_t L_147 = V_5;
+		int32_t L_148 = V_9;
+		NullCheck(L_146);
+		Spline_SetTangentModeNoNotify_m238C211DF84C92F3DA110173F66AD5B4E89155A0(L_146, L_147, L_148, 1, NULL);
+	}
+
+IL_029e:
+	{
+		int32_t L_149 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_149, 1));
+	}
+
+IL_02a4:
+	{
+		int32_t L_150 = V_5;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_151 = ___3_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_152 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_151);
+		NullCheck(L_152);
+		int32_t L_153;
+		L_153 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_152, NULL);
+		if ((((int32_t)L_150) < ((int32_t)L_153)))
+		{
+			goto IL_0152;
+		}
+	}
+	{
+		return (bool)1;
+	}
+
+IL_02b4:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 88373
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_FitSplineToPointsStepInternal_mE9E22FB99D22AADF00076BB6709086EAC8B541A6 (RuntimeObject* ___0_allPoints, int32_t ___1_rangeStart, int32_t ___2_rangeEnd, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___3_leftTangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___4_rightTangent, float ___5_errorThreshold, bool ___6_closed, bool ___7_splineClosed, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** ___8_spline, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_t886E4934EB2332A59B1997F770130866B7054489_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t44A5BD29425024C69D2E7244DFEEF3410CB1F4CC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_1 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_2 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_3 = NULL;
+	float V_4 = 0.0f;
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_5 = NULL;
+	float V_6 = 0.0f;
+	int32_t V_7 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_9 = NULL;
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_10 = NULL;
+	int32_t V_11 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_13;
+	memset((&V_13), 0, sizeof(V_13));
+	float V_14 = 0.0f;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_15;
+	memset((&V_15), 0, sizeof(V_15));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_16;
+	memset((&V_16), 0, sizeof(V_16));
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_17;
+	memset((&V_17), 0, sizeof(V_17));
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_18;
+	memset((&V_18), 0, sizeof(V_18));
+	int32_t V_19 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_20;
+	memset((&V_20), 0, sizeof(V_20));
+	int32_t V_21 = 0;
+	int32_t V_22 = 0;
+	float V_23 = 0.0f;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_24;
+	memset((&V_24), 0, sizeof(V_24));
+	int32_t V_25 = 0;
+	BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* V_26 = NULL;
+	int32_t V_27 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_28;
+	memset((&V_28), 0, sizeof(V_28));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_29;
+	memset((&V_29), 0, sizeof(V_29));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_30;
+	memset((&V_30), 0, sizeof(V_30));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_31;
+	memset((&V_31), 0, sizeof(V_31));
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_32 = NULL;
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_33 = NULL;
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_34 = NULL;
+	float V_35 = 0.0f;
+	RuntimeObject* V_36 = NULL;
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_37;
+	memset((&V_37), 0, sizeof(V_37));
+	int32_t V_38 = 0;
+	int32_t V_39 = 0;
+	int32_t V_40 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_41;
+	memset((&V_41), 0, sizeof(V_41));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_42;
+	memset((&V_42), 0, sizeof(V_42));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_43;
+	memset((&V_43), 0, sizeof(V_43));
+	float V_44 = 0.0f;
+	float V_45 = 0.0f;
+	int32_t V_46 = 0;
+	float V_47 = 0.0f;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_48;
+	memset((&V_48), 0, sizeof(V_48));
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_0 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_1 = (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)il2cpp_codegen_object_new(Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6(L_1, NULL);
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_0, (RuntimeObject*)L_1);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_0, (void*)(RuntimeObject*)L_1);
+		int32_t L_2 = ___2_rangeEnd;
+		int32_t L_3 = ___1_rangeStart;
+		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_2, L_3)), 1));
+		int32_t L_4 = V_0;
+		if ((((int32_t)L_4) >= ((int32_t)2)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0014:
+	{
+		int32_t L_5 = V_0;
+		if ((!(((uint32_t)L_5) == ((uint32_t)2))))
+		{
+			goto IL_00be;
+		}
+	}
+	{
+		RuntimeObject* L_6 = ___0_allPoints;
+		int32_t L_7 = ___1_rangeStart;
+		NullCheck(L_6);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_6, L_7);
+		RuntimeObject* L_9 = ___0_allPoints;
+		int32_t L_10 = ___2_rangeEnd;
+		NullCheck(L_9);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11;
+		L_11 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_9, L_10);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		L_12 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_8, L_11, NULL);
+		float L_13;
+		L_13 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_12, NULL);
+		V_14 = ((float)(L_13/(3.0f)));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = ___3_leftTangent;
+		float L_15 = V_14;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16;
+		L_16 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_14, L_15, NULL);
+		V_15 = L_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17 = ___4_rightTangent;
+		float L_18 = V_14;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19;
+		L_19 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_17, L_18, NULL);
+		V_16 = L_19;
+		RuntimeObject* L_20 = ___0_allPoints;
+		int32_t L_21 = ___1_rangeStart;
+		NullCheck(L_20);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_22;
+		L_22 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_20, L_21);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_23 = V_15;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24;
+		L_24 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_23, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_25 = V_15;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_26;
+		L_26 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_27;
+		L_27 = Quaternion_op_Implicit_m3B5888709B4687392B98248D087D839919DF62AF_inline(L_26, NULL);
+		BezierKnot__ctor_mB37521C440E51D7DCD058392D873B8EF55CFFCBA((&V_17), L_22, L_24, L_25, L_27, NULL);
+		RuntimeObject* L_28 = ___0_allPoints;
+		int32_t L_29 = ___1_rangeStart;
+		NullCheck(L_28);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_30;
+		L_30 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_28, ((int32_t)il2cpp_codegen_add(L_29, 1)));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_31 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_32 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_33;
+		L_33 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_32, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_34;
+		L_34 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_35;
+		L_35 = Quaternion_op_Implicit_m3B5888709B4687392B98248D087D839919DF62AF_inline(L_34, NULL);
+		BezierKnot__ctor_mB37521C440E51D7DCD058392D873B8EF55CFFCBA((&V_18), L_30, L_31, L_33, L_35, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_36 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_37 = (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)il2cpp_codegen_object_new(Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6(L_37, NULL);
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_36, (RuntimeObject*)L_37);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_36, (void*)(RuntimeObject*)L_37);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_38 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_39 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_38);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_40 = V_17;
+		NullCheck(L_39);
+		Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23(L_39, L_40, 4, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_41 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_42 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_41);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_43 = V_18;
+		NullCheck(L_42);
+		Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23(L_42, L_43, 4, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_44 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_45 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_44);
+		bool L_46 = ___6_closed;
+		NullCheck(L_45);
+		Spline_set_Closed_m0020DC57C5CCA06C08FE3E75B16291B1D970CBB3(L_45, L_46, NULL);
+		return (bool)1;
+	}
+
+IL_00be:
+	{
+		int32_t L_47 = V_0;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_48 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_47);
+		V_1 = L_48;
+		int32_t L_49 = V_0;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_50 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_49);
+		V_2 = L_50;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_51 = V_2;
+		NullCheck(L_51);
+		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)(0.0f));
+		int32_t L_52 = V_0;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_53 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_subtract(L_52, 1)));
+		V_3 = L_53;
+		V_4 = (0.0f);
+		V_19 = 1;
+		goto IL_0120;
+	}
+
+IL_00e9:
+	{
+		RuntimeObject* L_54 = ___0_allPoints;
+		int32_t L_55 = ___1_rangeStart;
+		int32_t L_56 = V_19;
+		NullCheck(L_54);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_57;
+		L_57 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_54, ((int32_t)il2cpp_codegen_add(L_55, L_56)));
+		RuntimeObject* L_58 = ___0_allPoints;
+		int32_t L_59 = ___1_rangeStart;
+		int32_t L_60 = V_19;
+		NullCheck(L_58);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_61;
+		L_61 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_58, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_59, L_60)), 1)));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_62;
+		L_62 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_57, L_61, NULL);
+		V_20 = L_62;
+		float L_63 = V_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_64 = V_20;
+		float L_65;
+		L_65 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_64, NULL);
+		V_4 = ((float)il2cpp_codegen_add(L_63, L_65));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_66 = V_3;
+		int32_t L_67 = V_19;
+		float L_68 = V_4;
+		NullCheck(L_66);
+		(L_66)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_67, 1))), (float)L_68);
+		int32_t L_69 = V_19;
+		V_19 = ((int32_t)il2cpp_codegen_add(L_69, 1));
+	}
+
+IL_0120:
+	{
+		int32_t L_70 = V_19;
+		int32_t L_71 = V_0;
+		if ((((int32_t)L_70) < ((int32_t)L_71)))
+		{
+			goto IL_00e9;
+		}
+	}
+	{
+		V_21 = 0;
+		goto IL_013d;
+	}
+
+IL_012a:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_72 = V_2;
+		int32_t L_73 = V_21;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_74 = V_3;
+		int32_t L_75 = V_21;
+		NullCheck(L_74);
+		int32_t L_76 = L_75;
+		float L_77 = (L_74)->GetAt(static_cast<il2cpp_array_size_t>(L_76));
+		float L_78 = V_4;
+		NullCheck(L_72);
+		(L_72)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_73, 1))), (float)((float)(L_77/L_78)));
+		int32_t L_79 = V_21;
+		V_21 = ((int32_t)il2cpp_codegen_add(L_79, 1));
+	}
+
+IL_013d:
+	{
+		int32_t L_80 = V_21;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_81 = V_3;
+		NullCheck(L_81);
+		int32_t L_82 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_81)->max_length),NULL));
+		if ((((int32_t)L_80) < ((int32_t)L_82)))
+		{
+			goto IL_012a;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_83 = V_2;
+		V_1 = L_83;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_84 = ___8_spline;
+		RuntimeObject* L_85 = ___0_allPoints;
+		int32_t L_86 = ___1_rangeStart;
+		int32_t L_87 = ___2_rangeEnd;
+		bool L_88 = ___6_closed;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_89 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_90 = ___3_leftTangent;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_91 = ___4_rightTangent;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_92;
+		L_92 = SplineUtility_GenerateSplineFromTValues_mCC45F3B6653E62B3D1A64149A6EF454BB538A20A(L_85, L_86, L_87, L_88, L_89, L_90, L_91, NULL);
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_84, (RuntimeObject*)L_92);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_84, (void*)(RuntimeObject*)L_92);
+		int32_t L_93 = V_0;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_94 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)L_93);
+		V_5 = L_94;
+		V_22 = 0;
+		goto IL_0187;
+	}
+
+IL_0164:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_95 = V_1;
+		int32_t L_96 = V_22;
+		NullCheck(L_95);
+		int32_t L_97 = L_96;
+		float L_98 = (L_95)->GetAt(static_cast<il2cpp_array_size_t>(L_97));
+		V_23 = L_98;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_99 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_100 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_99);
+		float L_101 = V_23;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_102;
+		L_102 = SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054(L_100, L_101, SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		V_24 = L_102;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_103 = V_5;
+		int32_t L_104 = V_22;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_105 = V_24;
+		NullCheck(L_103);
+		(L_103)->SetAt(static_cast<il2cpp_array_size_t>(L_104), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_105);
+		int32_t L_106 = V_22;
+		V_22 = ((int32_t)il2cpp_codegen_add(L_106, 1));
+	}
+
+IL_0187:
+	{
+		int32_t L_107 = V_22;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_108 = V_1;
+		NullCheck(L_108);
+		int32_t L_109 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_108)->max_length),NULL));
+		if ((((int32_t)L_107) < ((int32_t)L_109)))
+		{
+			goto IL_0164;
+		}
+	}
+	{
+		RuntimeObject* L_110 = ___0_allPoints;
+		int32_t L_111 = ___1_rangeStart;
+		int32_t L_112 = ___2_rangeEnd;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_113 = V_5;
+		float L_114 = ___5_errorThreshold;
+		bool L_115 = ___7_splineClosed;
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_116;
+		L_116 = SplineUtility_ComputeMaxError_m42F18793DAAED8D527BC13D220522F7BC5B9E7FC(L_110, L_111, L_112, L_113, L_114, L_115, NULL);
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_117 = L_116;
+		float L_118 = L_117.___Item1;
+		V_6 = L_118;
+		int32_t L_119 = L_117.___Item2;
+		V_7 = L_119;
+		float L_120 = V_6;
+		float L_121 = ___5_errorThreshold;
+		if ((!(((float)L_120) < ((float)L_121))))
+		{
+			goto IL_01b3;
+		}
+	}
+	{
+		return (bool)1;
+	}
+
+IL_01b3:
+	{
+		float L_122 = V_6;
+		float L_123 = ___5_errorThreshold;
+		if ((!(((float)L_122) < ((float)((float)il2cpp_codegen_multiply((4.0f), L_123))))))
+		{
+			goto IL_0438;
+		}
+	}
+	{
+		V_25 = 0;
+		goto IL_0430;
+	}
+
+IL_01ca:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_124 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_125 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_124);
+		NullCheck(L_125);
+		int32_t L_126;
+		L_126 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_125, NULL);
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_127 = (BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213*)(BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213*)SZArrayNew(BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213_il2cpp_TypeInfo_var, (uint32_t)L_126);
+		V_26 = L_127;
+		V_27 = 0;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_128 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_129 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_128);
+		NullCheck(L_129);
+		RuntimeObject* L_130;
+		L_130 = Spline_get_Knots_mE5D749DA585ABE6D3D475E42143119FC414812C5_inline(L_129, NULL);
+		NullCheck(L_130);
+		RuntimeObject* L_131;
+		L_131 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IEnumerable_1_t886E4934EB2332A59B1997F770130866B7054489_il2cpp_TypeInfo_var, L_130);
+		V_36 = L_131;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0212:
+			{
+				{
+					RuntimeObject* L_132 = V_36;
+					if (!L_132)
+					{
+						goto IL_021d;
+					}
+				}
+				{
+					RuntimeObject* L_133 = V_36;
+					NullCheck(L_133);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_133);
+				}
+
+IL_021d:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				goto IL_0207_1;
+			}
+
+IL_01ed_1:
+			{
+				RuntimeObject* L_134 = V_36;
+				NullCheck(L_134);
+				BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_135;
+				L_135 = InterfaceFuncInvoker0< BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 >::Invoke(0, IEnumerator_1_t44A5BD29425024C69D2E7244DFEEF3410CB1F4CC_il2cpp_TypeInfo_var, L_134);
+				V_37 = L_135;
+				BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_136 = V_26;
+				int32_t L_137 = V_27;
+				BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_138 = V_37;
+				NullCheck(L_136);
+				(L_136)->SetAt(static_cast<il2cpp_array_size_t>(L_137), (BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3)L_138);
+				int32_t L_139 = V_27;
+				V_27 = ((int32_t)il2cpp_codegen_add(L_139, 1));
+			}
+
+IL_0207_1:
+			{
+				RuntimeObject* L_140 = V_36;
+				NullCheck(L_140);
+				bool L_141;
+				L_141 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_140);
+				if (L_141)
+				{
+					goto IL_01ed_1;
+				}
+			}
+			{
+				goto IL_021e;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_021e:
+	{
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_142 = V_26;
+		NullCheck(L_142);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_143 = ((L_142)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___Position;
+		V_28 = L_143;
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_144 = V_26;
+		NullCheck(L_144);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_145 = ((L_144)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___Position;
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_146 = V_26;
+		NullCheck(L_146);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_147 = ((L_146)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___TangentOut;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_148;
+		L_148 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_145, L_147, NULL);
+		V_29 = L_148;
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_149 = V_26;
+		NullCheck(L_149);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_150 = ((L_149)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___Position;
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_151 = V_26;
+		NullCheck(L_151);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_152 = ((L_151)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___TangentIn;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_153;
+		L_153 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_150, L_152, NULL);
+		V_30 = L_153;
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_154 = V_26;
+		NullCheck(L_154);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_155 = ((L_154)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___Position;
+		V_31 = L_155;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_156 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)4);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_157 = L_156;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_158 = V_28;
+		NullCheck(L_157);
+		(L_157)->SetAt(static_cast<il2cpp_array_size_t>(0), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_158);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_159 = L_157;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_160 = V_29;
+		NullCheck(L_159);
+		(L_159)->SetAt(static_cast<il2cpp_array_size_t>(1), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_160);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_161 = L_159;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_162 = V_30;
+		NullCheck(L_161);
+		(L_161)->SetAt(static_cast<il2cpp_array_size_t>(2), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_162);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_163 = L_161;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_164 = V_31;
+		NullCheck(L_163);
+		(L_163)->SetAt(static_cast<il2cpp_array_size_t>(3), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_164);
+		V_32 = L_163;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_165 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)3);
+		V_33 = L_165;
+		V_38 = 0;
+		goto IL_02e9;
+	}
+
+IL_02b7:
+	{
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_166 = V_33;
+		int32_t L_167 = V_38;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_168 = V_32;
+		int32_t L_169 = V_38;
+		NullCheck(L_168);
+		int32_t L_170 = ((int32_t)il2cpp_codegen_add(L_169, 1));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_171 = (L_168)->GetAt(static_cast<il2cpp_array_size_t>(L_170));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_172 = V_32;
+		int32_t L_173 = V_38;
+		NullCheck(L_172);
+		int32_t L_174 = L_173;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_175 = (L_172)->GetAt(static_cast<il2cpp_array_size_t>(L_174));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_176;
+		L_176 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_171, L_175, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_177;
+		L_177 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_176, (3.0f), NULL);
+		NullCheck(L_166);
+		(L_166)->SetAt(static_cast<il2cpp_array_size_t>(L_167), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_177);
+		int32_t L_178 = V_38;
+		V_38 = ((int32_t)il2cpp_codegen_add(L_178, 1));
+	}
+
+IL_02e9:
+	{
+		int32_t L_179 = V_38;
+		if ((((int32_t)L_179) <= ((int32_t)2)))
+		{
+			goto IL_02b7;
+		}
+	}
+	{
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_180 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)2);
+		V_34 = L_180;
+		V_39 = 0;
+		goto IL_032d;
+	}
+
+IL_02fb:
+	{
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_181 = V_34;
+		int32_t L_182 = V_39;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_183 = V_33;
+		int32_t L_184 = V_39;
+		NullCheck(L_183);
+		int32_t L_185 = ((int32_t)il2cpp_codegen_add(L_184, 1));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_186 = (L_183)->GetAt(static_cast<il2cpp_array_size_t>(L_185));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_187 = V_33;
+		int32_t L_188 = V_39;
+		NullCheck(L_187);
+		int32_t L_189 = L_188;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_190 = (L_187)->GetAt(static_cast<il2cpp_array_size_t>(L_189));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_191;
+		L_191 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_186, L_190, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_192;
+		L_192 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_191, (2.0f), NULL);
+		NullCheck(L_181);
+		(L_181)->SetAt(static_cast<il2cpp_array_size_t>(L_182), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_192);
+		int32_t L_193 = V_39;
+		V_39 = ((int32_t)il2cpp_codegen_add(L_193, 1));
+	}
+
+IL_032d:
+	{
+		int32_t L_194 = V_39;
+		if ((((int32_t)L_194) <= ((int32_t)1)))
+		{
+			goto IL_02fb;
+		}
+	}
+	{
+		int32_t L_195 = ___1_rangeStart;
+		V_40 = L_195;
+		goto IL_03ba;
+	}
+
+IL_033a:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_196 = V_1;
+		int32_t L_197 = V_40;
+		NullCheck(L_196);
+		int32_t L_198 = L_197;
+		float L_199 = (L_196)->GetAt(static_cast<il2cpp_array_size_t>(L_198));
+		float L_200 = L_199;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_201 = V_32;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_202;
+		L_202 = SplineUtility_Bernstein_mC30BA73DB354B37A17F8628F5100ED265FDDFC15(L_200, L_201, 3, NULL);
+		V_41 = L_202;
+		float L_203 = L_200;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_204 = V_33;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_205;
+		L_205 = SplineUtility_Bernstein_mC30BA73DB354B37A17F8628F5100ED265FDDFC15(L_203, L_204, 2, NULL);
+		V_42 = L_205;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_206 = V_34;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_207;
+		L_207 = SplineUtility_Bernstein_mC30BA73DB354B37A17F8628F5100ED265FDDFC15(L_203, L_206, 1, NULL);
+		V_43 = L_207;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_208 = V_41;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_209 = V_5;
+		int32_t L_210 = V_40;
+		NullCheck(L_209);
+		int32_t L_211 = L_210;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_212 = (L_209)->GetAt(static_cast<il2cpp_array_size_t>(L_211));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_213;
+		L_213 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_208, L_212, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_214 = V_42;
+		float L_215;
+		L_215 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_213, L_214, NULL);
+		V_44 = L_215;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_216 = V_42;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_217 = V_42;
+		float L_218;
+		L_218 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_216, L_217, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_219 = V_41;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_220 = V_5;
+		int32_t L_221 = V_40;
+		NullCheck(L_220);
+		int32_t L_222 = L_221;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_223 = (L_220)->GetAt(static_cast<il2cpp_array_size_t>(L_222));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_224;
+		L_224 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_219, L_223, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_225 = V_43;
+		float L_226;
+		L_226 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_224, L_225, NULL);
+		V_45 = ((float)il2cpp_codegen_add(L_218, L_226));
+		float L_227 = V_45;
+		if ((((float)L_227) == ((float)(0.0f))))
+		{
+			goto IL_03b4;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_228 = V_1;
+		int32_t L_229 = V_40;
+		NullCheck(L_228);
+		float* L_230 = ((L_228)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_229)));
+		float L_231 = il2cpp_codegen_ldind<float, float>(L_230);
+		float L_232 = V_44;
+		float L_233 = V_45;
+		il2cpp_codegen_stind<float>((float*)L_230, (float)((float)il2cpp_codegen_subtract(L_231, ((float)(L_232/L_233)))));
+	}
+
+IL_03b4:
+	{
+		int32_t L_234 = V_40;
+		V_40 = ((int32_t)il2cpp_codegen_add(L_234, 1));
+	}
+
+IL_03ba:
+	{
+		int32_t L_235 = V_40;
+		int32_t L_236 = V_0;
+		if ((((int32_t)L_235) < ((int32_t)((int32_t)il2cpp_codegen_subtract(L_236, 1)))))
+		{
+			goto IL_033a;
+		}
+	}
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_237 = ___8_spline;
+		RuntimeObject* L_238 = ___0_allPoints;
+		int32_t L_239 = ___1_rangeStart;
+		int32_t L_240 = ___2_rangeEnd;
+		bool L_241 = ___6_closed;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_242 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_243 = ___3_leftTangent;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_244 = ___4_rightTangent;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_245;
+		L_245 = SplineUtility_GenerateSplineFromTValues_mCC45F3B6653E62B3D1A64149A6EF454BB538A20A(L_238, L_239, L_240, L_241, L_242, L_243, L_244, NULL);
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_237, (RuntimeObject*)L_245);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_237, (void*)(RuntimeObject*)L_245);
+		V_46 = 0;
+		goto IL_03fd;
+	}
+
+IL_03da:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_246 = V_1;
+		int32_t L_247 = V_46;
+		NullCheck(L_246);
+		int32_t L_248 = L_247;
+		float L_249 = (L_246)->GetAt(static_cast<il2cpp_array_size_t>(L_248));
+		V_47 = L_249;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_250 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_251 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_250);
+		float L_252 = V_47;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_253;
+		L_253 = SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054(L_251, L_252, SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		V_48 = L_253;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_254 = V_5;
+		int32_t L_255 = V_46;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_256 = V_48;
+		NullCheck(L_254);
+		(L_254)->SetAt(static_cast<il2cpp_array_size_t>(L_255), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_256);
+		int32_t L_257 = V_46;
+		V_46 = ((int32_t)il2cpp_codegen_add(L_257, 1));
+	}
+
+IL_03fd:
+	{
+		int32_t L_258 = V_46;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_259 = V_5;
+		NullCheck(L_259);
+		int32_t L_260 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_259)->max_length),NULL));
+		if ((((int32_t)L_258) < ((int32_t)L_260)))
+		{
+			goto IL_03da;
+		}
+	}
+	{
+		RuntimeObject* L_261 = ___0_allPoints;
+		int32_t L_262 = ___1_rangeStart;
+		int32_t L_263 = ___2_rangeEnd;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_264 = V_5;
+		float L_265 = ___5_errorThreshold;
+		bool L_266 = ___7_splineClosed;
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_267;
+		L_267 = SplineUtility_ComputeMaxError_m42F18793DAAED8D527BC13D220522F7BC5B9E7FC(L_261, L_262, L_263, L_264, L_265, L_266, NULL);
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_268 = L_267;
+		float L_269 = L_268.___Item1;
+		V_35 = L_269;
+		int32_t L_270 = L_268.___Item2;
+		V_7 = L_270;
+		float L_271 = V_35;
+		float L_272 = ___5_errorThreshold;
+		if ((!(((float)L_271) < ((float)L_272))))
+		{
+			goto IL_042a;
+		}
+	}
+	{
+		return (bool)1;
+	}
+
+IL_042a:
+	{
+		int32_t L_273 = V_25;
+		V_25 = ((int32_t)il2cpp_codegen_add(L_273, 1));
+	}
+
+IL_0430:
+	{
+		int32_t L_274 = V_25;
+		if ((((int32_t)L_274) < ((int32_t)4)))
+		{
+			goto IL_01ca;
+		}
+	}
+
+IL_0438:
+	{
+		int32_t L_275 = V_0;
+		if ((!(((uint32_t)L_275) == ((uint32_t)3))))
+		{
+			goto IL_0443;
+		}
+	}
+	{
+		int32_t L_276 = ___1_rangeStart;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_276, 1));
+		goto IL_045c;
+	}
+
+IL_0443:
+	{
+		int32_t L_277 = V_7;
+		if (L_277)
+		{
+			goto IL_044f;
+		}
+	}
+	{
+		int32_t L_278 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_278, 1));
+		goto IL_045c;
+	}
+
+IL_044f:
+	{
+		int32_t L_279 = V_7;
+		int32_t L_280 = V_0;
+		if ((!(((uint32_t)L_279) == ((uint32_t)((int32_t)il2cpp_codegen_subtract(L_280, 1))))))
+		{
+			goto IL_045c;
+		}
+	}
+	{
+		int32_t L_281 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_subtract(L_281, 1));
+	}
+
+IL_045c:
+	{
+		RuntimeObject* L_282 = ___0_allPoints;
+		int32_t L_283 = V_7;
+		NullCheck(L_282);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_284;
+		L_284 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_282, ((int32_t)il2cpp_codegen_subtract(L_283, 1)));
+		RuntimeObject* L_285 = ___0_allPoints;
+		int32_t L_286 = V_7;
+		NullCheck(L_285);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_287;
+		L_287 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_285, L_286);
+		RuntimeObject* L_288 = ___0_allPoints;
+		int32_t L_289 = V_7;
+		NullCheck(L_288);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_290;
+		L_290 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_288, ((int32_t)il2cpp_codegen_add(L_289, 1)));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_291;
+		L_291 = SplineUtility_CalculateCenterTangent_m83B98E90B8F3A153986D633791CA2C0CC3BB0ED4(L_284, L_287, L_290, NULL);
+		V_8 = L_291;
+		RuntimeObject* L_292 = ___0_allPoints;
+		int32_t L_293 = ___1_rangeStart;
+		int32_t L_294 = V_7;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_295 = ___3_leftTangent;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_296 = V_8;
+		float L_297 = ___5_errorThreshold;
+		bool L_298 = ___7_splineClosed;
+		bool L_299;
+		L_299 = SplineUtility_FitSplineToPointsStepInternal_mE9E22FB99D22AADF00076BB6709086EAC8B541A6(L_292, L_293, L_294, L_295, L_296, L_297, (bool)0, L_298, (&V_9), NULL);
+		if (!L_299)
+		{
+			goto IL_04af;
+		}
+	}
+	{
+		RuntimeObject* L_300 = ___0_allPoints;
+		int32_t L_301 = V_7;
+		int32_t L_302 = ___2_rangeEnd;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_303 = V_8;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_304;
+		L_304 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_303, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_305 = ___4_rightTangent;
+		float L_306 = ___5_errorThreshold;
+		bool L_307 = ___7_splineClosed;
+		bool L_308;
+		L_308 = SplineUtility_FitSplineToPointsStepInternal_mE9E22FB99D22AADF00076BB6709086EAC8B541A6(L_300, L_301, L_302, L_304, L_305, L_306, (bool)0, L_307, (&V_10), NULL);
+		if (L_308)
+		{
+			goto IL_04b9;
+		}
+	}
+
+IL_04af:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_309 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_310 = (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)il2cpp_codegen_object_new(Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6(L_310, NULL);
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_309, (RuntimeObject*)L_310);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_309, (void*)(RuntimeObject*)L_310);
+		return (bool)0;
+	}
+
+IL_04b9:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_311 = V_9;
+		NullCheck(L_311);
+		int32_t L_312;
+		L_312 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_311, NULL);
+		V_11 = ((int32_t)il2cpp_codegen_subtract(L_312, 1));
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_313 = V_9;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_314 = L_313;
+		NullCheck(L_314);
+		int32_t L_315;
+		L_315 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_314, NULL);
+		NullCheck(L_314);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_316;
+		L_316 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_314, ((int32_t)il2cpp_codegen_subtract(L_315, 1)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_317 = L_316.___TangentIn;
+		V_12 = L_317;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_318 = V_9;
+		int32_t L_319 = V_11;
+		NullCheck(L_318);
+		Spline_RemoveAt_m95A3C8A939849C0B772FC18874D1DC5A0EA8E597(L_318, L_319, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_320 = V_9;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_321 = V_10;
+		NullCheck(L_320);
+		Spline_Add_m49E9A6EB6BB110B6ACA41DE57347E04482055D7F(L_320, L_321, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_322 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_323 = V_9;
+		il2cpp_codegen_stind<RuntimeObject*>((RuntimeObject**)L_322, (RuntimeObject*)L_323);
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_322, (void*)(RuntimeObject*)L_323);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_324 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_325 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_324);
+		int32_t L_326 = V_11;
+		NullCheck(L_325);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_327;
+		L_327 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_325, L_326, NULL);
+		V_13 = L_327;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_328 = V_12;
+		(&V_13)->___TangentIn = L_328;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76** L_329 = ___8_spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_330 = il2cpp_codegen_ldind<Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*>(L_329);
+		int32_t L_331 = V_11;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_332 = V_13;
+		NullCheck(L_330);
+		Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4(L_330, L_331, L_332, NULL);
+		return (bool)1;
+	}
+}
+// Method Definition Index: 88374
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_CalculatePreferredNormalForDirection_mC5B5916806B4BD20DEFC7C4425CD8E1D97DD0334 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_splineDirection, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_splineDirection;
+		il2cpp_codegen_initobj((&V_3), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = math_right_mC65DC395C2545A859F63C60699EF47B84A3D0AD1_inline(NULL);
+		float L_5;
+		L_5 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_3, L_4, NULL);
+		float L_6;
+		L_6 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_5, NULL);
+		(&V_1)->___x = L_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		float L_9;
+		L_9 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_7, L_8, NULL);
+		float L_10;
+		L_10 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_9, NULL);
+		(&V_1)->___y = L_10;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		L_12 = math_forward_m47650C87CA1ED22F33A1D7791213461F261594A1_inline(NULL);
+		float L_13;
+		L_13 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_11, L_12, NULL);
+		float L_14;
+		L_14 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_13, NULL);
+		(&V_1)->___z = L_14;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15 = V_1;
+		float L_16 = L_15.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17 = V_1;
+		float L_18 = L_17.___y;
+		if ((!(((float)L_16) < ((float)L_18))))
+		{
+			goto IL_008d;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19 = V_1;
+		float L_20 = L_19.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_21 = V_1;
+		float L_22 = L_21.___z;
+		if ((!(((float)L_20) < ((float)L_22))))
+		{
+			goto IL_008d;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_23;
+		L_23 = math_right_mC65DC395C2545A859F63C60699EF47B84A3D0AD1_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_25;
+		L_25 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_23, L_24, NULL);
+		il2cpp_codegen_initobj((&V_3), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_26 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_27;
+		L_27 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_25, L_26, NULL);
+		V_2 = L_27;
+		goto IL_00df;
+	}
+
+IL_008d:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28 = V_1;
+		float L_29 = L_28.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_30 = V_1;
+		float L_31 = L_30.___x;
+		if ((!(((float)L_29) < ((float)L_31))))
+		{
+			goto IL_00c5;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_32 = V_1;
+		float L_33 = L_32.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_34 = V_1;
+		float L_35 = L_34.___z;
+		if ((!(((float)L_33) < ((float)L_35))))
+		{
+			goto IL_00c5;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_36;
+		L_36 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_37 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_38;
+		L_38 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_36, L_37, NULL);
+		il2cpp_codegen_initobj((&V_3), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_39 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_40;
+		L_40 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_38, L_39, NULL);
+		V_2 = L_40;
+		goto IL_00df;
+	}
+
+IL_00c5:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_41;
+		L_41 = math_forward_m47650C87CA1ED22F33A1D7791213461F261594A1_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_42 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_43;
+		L_43 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_41, L_42, NULL);
+		il2cpp_codegen_initobj((&V_3), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_44 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_45;
+		L_45 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_43, L_44, NULL);
+		V_2 = L_45;
+	}
+
+IL_00df:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_46 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_47 = V_2;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_48;
+		L_48 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_46, L_47, NULL);
+		il2cpp_codegen_initobj((&V_3), sizeof(float3_t7600B73F092B37F484B12910A5269F30C778D31E));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_49 = V_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_50;
+		L_50 = math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline(L_48, L_49, NULL);
+		return L_50;
+	}
+}
+// Method Definition Index: 88375
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_CalculateCenterTangent_m83B98E90B8F3A153986D633791CA2C0CC3BB0ED4 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_prevPoint, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_centerPoint, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_nextPoint, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_prevPoint;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_centerPoint;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_0, L_1, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___1_centerPoint;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___2_nextPoint;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_3, L_4, NULL);
+		V_0 = L_5;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7;
+		L_7 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_2, L_6, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E_inline(L_7, (2.0f), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = math_normalize_m4D1B19FBF19DA53FD9183A7AA8B014EA44535D61_inline(L_8, NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 88376
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SplineUtility_Bernstein_mC30BA73DB354B37A17F8628F5100ED265FDDFC15 (float ___0_t, float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ___1_bezier, int32_t ___2_degree, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_0 = ___1_bezier;
+		NullCheck(L_0);
+		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_2 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)L_1);
+		V_0 = L_2;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_3 = ___1_bezier;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_4 = V_0;
+		NullCheck((RuntimeArray*)L_3);
+		Array_CopyTo_mFD42E3443AB3B850ED6F19359698E242A08E1BAB((RuntimeArray*)L_3, (RuntimeArray*)L_4, 0, NULL);
+		V_1 = 1;
+		goto IL_0055;
+	}
+
+IL_0015:
+	{
+		V_2 = 0;
+		goto IL_004b;
+	}
+
+IL_0019:
+	{
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_5 = V_0;
+		int32_t L_6 = V_2;
+		float L_7 = ___0_t;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_8 = V_0;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		L_12 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(((float)il2cpp_codegen_subtract((1.0f), L_7)), L_11, NULL);
+		float L_13 = ___0_t;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_14 = V_0;
+		int32_t L_15 = V_2;
+		NullCheck(L_14);
+		int32_t L_16 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_18;
+		L_18 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_13, L_17, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19;
+		L_19 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_12, L_18, NULL);
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_19);
+		int32_t L_20 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+	}
+
+IL_004b:
+	{
+		int32_t L_21 = V_2;
+		int32_t L_22 = ___2_degree;
+		int32_t L_23 = V_1;
+		if ((((int32_t)L_21) <= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_22, L_23)))))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		int32_t L_24 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
+	}
+
+IL_0055:
+	{
+		int32_t L_25 = V_1;
+		int32_t L_26 = ___2_degree;
+		if ((((int32_t)L_25) <= ((int32_t)L_26)))
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_27 = V_0;
+		NullCheck(L_27);
+		int32_t L_28 = 0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_28));
+		return L_29;
+	}
+}
+// Method Definition Index: 88377
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineUtility_GenerateSplineFromTValues_mCC45F3B6653E62B3D1A64149A6EF454BB538A20A (RuntimeObject* ___0_allPoints, int32_t ___1_rangeStart, int32_t ___2_rangeEnd, bool ___3_closed, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___4_tValues, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___5_leftTangent, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___6_rightTangent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_1 = NULL;
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_2 = NULL;
+	SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* V_3 = NULL;
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	float V_6 = 0.0f;
+	float V_7 = 0.0f;
+	float V_8 = 0.0f;
+	float V_9 = 0.0f;
+	float V_10 = 0.0f;
+	float V_11 = 0.0f;
+	float V_12 = 0.0f;
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_13;
+	memset((&V_13), 0, sizeof(V_13));
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_14;
+	memset((&V_14), 0, sizeof(V_14));
+	int32_t V_15 = 0;
+	float V_16 = 0.0f;
+	int32_t V_17 = 0;
+	float V_18 = 0.0f;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_19;
+	memset((&V_19), 0, sizeof(V_19));
+	float G_B9_0 = 0.0f;
+	float G_B12_0 = 0.0f;
+	{
+		int32_t L_0 = ___2_rangeEnd;
+		int32_t L_1 = ___1_rangeStart;
+		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_0, L_1)), 1));
+		int32_t L_2 = V_0;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_3 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)L_2);
+		V_1 = L_3;
+		int32_t L_4 = V_0;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_5 = (float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251*)SZArrayNew(float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		V_2 = L_5;
+		V_15 = 0;
+		goto IL_008a;
+	}
+
+IL_0019:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = ___4_tValues;
+		int32_t L_7 = V_15;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		float L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		V_16 = L_9;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_10 = V_1;
+		int32_t L_11 = V_15;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12 = ___5_leftTangent;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13;
+		L_13 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_12, (3.0f), NULL);
+		float L_14 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15;
+		L_15 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_13, L_14, NULL);
+		float L_16 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_17;
+		L_17 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_15, ((float)il2cpp_codegen_subtract((1.0f), L_16)), NULL);
+		float L_18 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19;
+		L_19 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_17, ((float)il2cpp_codegen_subtract((1.0f), L_18)), NULL);
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_19);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_20 = V_2;
+		int32_t L_21 = V_15;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_22 = ___6_rightTangent;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_23;
+		L_23 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_22, (3.0f), NULL);
+		float L_24 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_25;
+		L_25 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_23, L_24, NULL);
+		float L_26 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_27;
+		L_27 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_25, L_26, NULL);
+		float L_28 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29;
+		L_29 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_27, ((float)il2cpp_codegen_subtract((1.0f), L_28)), NULL);
+		NullCheck(L_20);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(L_21), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_29);
+		int32_t L_30 = V_15;
+		V_15 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+	}
+
+IL_008a:
+	{
+		int32_t L_31 = V_15;
+		int32_t L_32 = V_0;
+		if ((((int32_t)L_31) < ((int32_t)L_32)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		il2cpp_array_size_t L_34[] = { (il2cpp_array_size_t)2, (il2cpp_array_size_t)2 };
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_33 = (SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4*)GenArrayNew(SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4_il2cpp_TypeInfo_var, L_34);
+		V_3 = L_33;
+		V_4 = (0.0f);
+		V_5 = (0.0f);
+		V_17 = 0;
+		goto IL_021d;
+	}
+
+IL_00ad:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35 = ___4_tValues;
+		int32_t L_36 = V_17;
+		NullCheck(L_35);
+		int32_t L_37 = L_36;
+		float L_38 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
+		V_18 = L_38;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_39 = V_3;
+		NullCheck(L_39);
+		float* L_40;
+		L_40 = (L_39)->GetAddressAt(0, 0);
+		float* L_41 = L_40;
+		float L_42 = il2cpp_codegen_ldind<float, float>(L_41);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_43 = V_1;
+		int32_t L_44 = V_17;
+		NullCheck(L_43);
+		int32_t L_45 = L_44;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_46 = (L_43)->GetAt(static_cast<il2cpp_array_size_t>(L_45));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_47 = V_1;
+		int32_t L_48 = V_17;
+		NullCheck(L_47);
+		int32_t L_49 = L_48;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
+		float L_51;
+		L_51 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_46, L_50, NULL);
+		il2cpp_codegen_stind<float>((float*)L_41, (float)((float)il2cpp_codegen_add(L_42, L_51)));
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_52 = V_3;
+		NullCheck(L_52);
+		float* L_53;
+		L_53 = (L_52)->GetAddressAt(0, 1);
+		float* L_54 = L_53;
+		float L_55 = il2cpp_codegen_ldind<float, float>(L_54);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_56 = V_1;
+		int32_t L_57 = V_17;
+		NullCheck(L_56);
+		int32_t L_58 = L_57;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_59 = (L_56)->GetAt(static_cast<il2cpp_array_size_t>(L_58));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_60 = V_2;
+		int32_t L_61 = V_17;
+		NullCheck(L_60);
+		int32_t L_62 = L_61;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_63 = (L_60)->GetAt(static_cast<il2cpp_array_size_t>(L_62));
+		float L_64;
+		L_64 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_59, L_63, NULL);
+		il2cpp_codegen_stind<float>((float*)L_54, (float)((float)il2cpp_codegen_add(L_55, L_64)));
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_65 = V_3;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_66 = V_3;
+		NullCheck(L_66);
+		float L_67;
+		L_67 = (L_66)->GetAt(0, 1);
+		NullCheck(L_65);
+		(L_65)->SetAt(1, 0, L_67);
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_68 = V_3;
+		NullCheck(L_68);
+		float* L_69;
+		L_69 = (L_68)->GetAddressAt(1, 1);
+		float* L_70 = L_69;
+		float L_71 = il2cpp_codegen_ldind<float, float>(L_70);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_72 = V_2;
+		int32_t L_73 = V_17;
+		NullCheck(L_72);
+		int32_t L_74 = L_73;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_75 = (L_72)->GetAt(static_cast<il2cpp_array_size_t>(L_74));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_76 = V_2;
+		int32_t L_77 = V_17;
+		NullCheck(L_76);
+		int32_t L_78 = L_77;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_79 = (L_76)->GetAt(static_cast<il2cpp_array_size_t>(L_78));
+		float L_80;
+		L_80 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_75, L_79, NULL);
+		il2cpp_codegen_stind<float>((float*)L_70, (float)((float)il2cpp_codegen_add(L_71, L_80)));
+		RuntimeObject* L_81 = ___0_allPoints;
+		int32_t L_82 = ___1_rangeStart;
+		int32_t L_83 = V_17;
+		NullCheck(L_81);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_84;
+		L_84 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_81, ((int32_t)il2cpp_codegen_add(L_82, L_83)));
+		RuntimeObject* L_85 = ___0_allPoints;
+		int32_t L_86 = ___1_rangeStart;
+		NullCheck(L_85);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_87;
+		L_87 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_85, L_86);
+		float L_88 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_89;
+		L_89 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_87, ((float)il2cpp_codegen_subtract((1.0f), L_88)), NULL);
+		float L_90 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_91;
+		L_91 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_89, ((float)il2cpp_codegen_subtract((1.0f), L_90)), NULL);
+		float L_92 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_93;
+		L_93 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_91, ((float)il2cpp_codegen_subtract((1.0f), L_92)), NULL);
+		RuntimeObject* L_94 = ___0_allPoints;
+		int32_t L_95 = ___1_rangeStart;
+		NullCheck(L_94);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_96;
+		L_96 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_94, L_95);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_97;
+		L_97 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_96, (3.0f), NULL);
+		float L_98 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_99;
+		L_99 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_97, L_98, NULL);
+		float L_100 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_101;
+		L_101 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_99, ((float)il2cpp_codegen_subtract((1.0f), L_100)), NULL);
+		float L_102 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_103;
+		L_103 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_101, ((float)il2cpp_codegen_subtract((1.0f), L_102)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_104;
+		L_104 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_93, L_103, NULL);
+		RuntimeObject* L_105 = ___0_allPoints;
+		int32_t L_106 = ___2_rangeEnd;
+		NullCheck(L_105);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_107;
+		L_107 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_105, L_106);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_108;
+		L_108 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_107, (3.0f), NULL);
+		float L_109 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_110;
+		L_110 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_108, L_109, NULL);
+		float L_111 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_112;
+		L_112 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_110, L_111, NULL);
+		float L_113 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_114;
+		L_114 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_112, ((float)il2cpp_codegen_subtract((1.0f), L_113)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_115;
+		L_115 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_104, L_114, NULL);
+		RuntimeObject* L_116 = ___0_allPoints;
+		int32_t L_117 = ___2_rangeEnd;
+		NullCheck(L_116);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_118;
+		L_118 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_116, L_117);
+		float L_119 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_120;
+		L_120 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_118, L_119, NULL);
+		float L_121 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_122;
+		L_122 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_120, L_121, NULL);
+		float L_123 = V_18;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_124;
+		L_124 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_122, L_123, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_125;
+		L_125 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_115, L_124, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_126;
+		L_126 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_84, L_125, NULL);
+		V_19 = L_126;
+		float L_127 = V_4;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_128 = V_1;
+		int32_t L_129 = V_17;
+		NullCheck(L_128);
+		int32_t L_130 = L_129;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_131 = (L_128)->GetAt(static_cast<il2cpp_array_size_t>(L_130));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_132 = V_19;
+		float L_133;
+		L_133 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_131, L_132, NULL);
+		V_4 = ((float)il2cpp_codegen_add(L_127, L_133));
+		float L_134 = V_5;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_135 = V_2;
+		int32_t L_136 = V_17;
+		NullCheck(L_135);
+		int32_t L_137 = L_136;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_138 = (L_135)->GetAt(static_cast<il2cpp_array_size_t>(L_137));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_139 = V_19;
+		float L_140;
+		L_140 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_138, L_139, NULL);
+		V_5 = ((float)il2cpp_codegen_add(L_134, L_140));
+		int32_t L_141 = V_17;
+		V_17 = ((int32_t)il2cpp_codegen_add(L_141, 1));
+	}
+
+IL_021d:
+	{
+		int32_t L_142 = V_17;
+		int32_t L_143 = V_0;
+		if ((((int32_t)L_142) < ((int32_t)L_143)))
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_144 = V_3;
+		NullCheck(L_144);
+		float L_145;
+		L_145 = (L_144)->GetAt(0, 0);
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_146 = V_3;
+		NullCheck(L_146);
+		float L_147;
+		L_147 = (L_146)->GetAt(1, 1);
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_148 = V_3;
+		NullCheck(L_148);
+		float L_149;
+		L_149 = (L_148)->GetAt(1, 0);
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_150 = V_3;
+		NullCheck(L_150);
+		float L_151;
+		L_151 = (L_150)->GetAt(0, 1);
+		V_6 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_145, L_147)), ((float)il2cpp_codegen_multiply(L_149, L_151))));
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_152 = V_3;
+		NullCheck(L_152);
+		float L_153;
+		L_153 = (L_152)->GetAt(0, 0);
+		float L_154 = V_5;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_155 = V_3;
+		NullCheck(L_155);
+		float L_156;
+		L_156 = (L_155)->GetAt(1, 0);
+		float L_157 = V_4;
+		V_7 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_153, L_154)), ((float)il2cpp_codegen_multiply(L_156, L_157))));
+		float L_158 = V_4;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_159 = V_3;
+		NullCheck(L_159);
+		float L_160;
+		L_160 = (L_159)->GetAt(1, 1);
+		float L_161 = V_5;
+		SingleU5BU2CU5D_t8C95DA2D5056EB0490FC7DCB1ED30E33DE1D53F4* L_162 = V_3;
+		NullCheck(L_162);
+		float L_163;
+		L_163 = (L_162)->GetAt(0, 1);
+		V_8 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_158, L_160)), ((float)il2cpp_codegen_multiply(L_161, L_163))));
+		float L_164 = V_6;
+		float L_165;
+		L_165 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_164, NULL);
+		if ((((float)L_165) < ((float)(9.99999997E-07f))))
+		{
+			goto IL_0291;
+		}
+	}
+	{
+		float L_166 = V_8;
+		float L_167 = V_6;
+		G_B9_0 = ((float)(L_166/L_167));
+		goto IL_0296;
+	}
+
+IL_0291:
+	{
+		G_B9_0 = (0.0f);
+	}
+
+IL_0296:
+	{
+		V_9 = G_B9_0;
+		float L_168 = V_6;
+		float L_169;
+		L_169 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_168, NULL);
+		if ((((float)L_169) < ((float)(9.99999997E-07f))))
+		{
+			goto IL_02ad;
+		}
+	}
+	{
+		float L_170 = V_7;
+		float L_171 = V_6;
+		G_B12_0 = ((float)(L_170/L_171));
+		goto IL_02b2;
+	}
+
+IL_02ad:
+	{
+		G_B12_0 = (0.0f);
+	}
+
+IL_02b2:
+	{
+		V_10 = G_B12_0;
+		RuntimeObject* L_172 = ___0_allPoints;
+		int32_t L_173 = ___2_rangeEnd;
+		NullCheck(L_172);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_174;
+		L_174 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_172, L_173);
+		RuntimeObject* L_175 = ___0_allPoints;
+		int32_t L_176 = ___1_rangeStart;
+		NullCheck(L_175);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_177;
+		L_177 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_175, L_176);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_178;
+		L_178 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_174, L_177, NULL);
+		float L_179;
+		L_179 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_178, NULL);
+		V_11 = L_179;
+		float L_180 = V_11;
+		V_12 = ((float)il2cpp_codegen_multiply((9.99999997E-07f), L_180));
+		float L_181 = V_9;
+		float L_182 = V_12;
+		if ((((float)L_181) < ((float)L_182)))
+		{
+			goto IL_02e4;
+		}
+	}
+	{
+		float L_183 = V_10;
+		float L_184 = V_12;
+		if ((!(((float)L_183) < ((float)L_184))))
+		{
+			goto IL_02f1;
+		}
+	}
+
+IL_02e4:
+	{
+		float L_185 = V_11;
+		float L_186 = ((float)(L_185/(3.0f)));
+		V_10 = L_186;
+		V_9 = L_186;
+	}
+
+IL_02f1:
+	{
+		RuntimeObject* L_187 = ___0_allPoints;
+		int32_t L_188 = ___1_rangeStart;
+		NullCheck(L_187);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_189;
+		L_189 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_187, L_188);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_190 = ___5_leftTangent;
+		float L_191 = V_9;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_192;
+		L_192 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_190, ((-L_191)), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_193 = ___5_leftTangent;
+		float L_194 = V_9;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_195;
+		L_195 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_193, L_194, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_196 = ((quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_StaticFields*)il2cpp_codegen_static_fields_for(quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_il2cpp_TypeInfo_var))->___identity;
+		BezierKnot__ctor_mB37521C440E51D7DCD058392D873B8EF55CFFCBA((&V_13), L_189, L_192, L_195, L_196, NULL);
+		RuntimeObject* L_197 = ___0_allPoints;
+		int32_t L_198 = ___2_rangeEnd;
+		NullCheck(L_197);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_199;
+		L_199 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_197, L_198);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_200 = ___6_rightTangent;
+		float L_201 = V_10;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_202;
+		L_202 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_200, L_201, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_203 = ___6_rightTangent;
+		float L_204 = V_10;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_205;
+		L_205 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_203, ((-L_204)), NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_206 = ((quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_StaticFields*)il2cpp_codegen_static_fields_for(quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_il2cpp_TypeInfo_var))->___identity;
+		BezierKnot__ctor_mB37521C440E51D7DCD058392D873B8EF55CFFCBA((&V_14), L_199, L_202, L_205, L_206, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_207 = (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)il2cpp_codegen_object_new(Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_il2cpp_TypeInfo_var);
+		Spline__ctor_mBEB56A7CCFAB5E8C174EA0A0CB13D9E2C253EFC6(L_207, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_208 = L_207;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_209 = V_13;
+		NullCheck(L_208);
+		Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23(L_208, L_209, 4, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_210 = L_208;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_211 = V_14;
+		NullCheck(L_210);
+		Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23(L_210, L_211, 4, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_212 = L_210;
+		bool L_213 = ___3_closed;
+		NullCheck(L_212);
+		Spline_set_Closed_m0020DC57C5CCA06C08FE3E75B16291B1D970CBB3(L_212, L_213, NULL);
+		return L_212;
+	}
+}
+// Method Definition Index: 88378
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 SplineUtility_ComputeMaxError_m42F18793DAAED8D527BC13D220522F7BC5B9E7FC (RuntimeObject* ___0_allPoints, int32_t ___1_rangeStart, int32_t ___2_rangeEnd, float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* ___3_positions, float ___4_errorThreshold, bool ___5_splineClosed, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t7DCCC7DD009C02CCD0551FA1BE730FB0086805B9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	float V_1 = 0.0f;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	float V_7 = 0.0f;
+	{
+		int32_t L_0 = ___2_rangeEnd;
+		int32_t L_1 = ___1_rangeStart;
+		V_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_0, L_1)), 1));
+		bool L_2 = ___5_splineClosed;
+		if (!L_2)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_3) <= ((int32_t)2)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		V_3 = 1;
+		int32_t L_4 = ___1_rangeStart;
+		int32_t L_5 = V_3;
+		if ((((int32_t)L_4) >= ((int32_t)L_5)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		int32_t L_6 = ___2_rangeEnd;
+		int32_t L_7 = V_3;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		float L_8 = ___4_errorThreshold;
+		int32_t L_9 = V_3;
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_10;
+		memset((&L_10), 0, sizeof(L_10));
+		ValueTuple_2__ctor_m97781CA41AC31FBC101049FC8A679C53E01EA32E((&L_10), L_8, L_9, NULL);
+		return L_10;
+	}
+
+IL_0021:
+	{
+		RuntimeObject* L_11 = ___0_allPoints;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t7DCCC7DD009C02CCD0551FA1BE730FB0086805B9_il2cpp_TypeInfo_var, L_11);
+		V_4 = ((int32_t)il2cpp_codegen_subtract(L_12, 2));
+		int32_t L_13 = ___1_rangeStart;
+		int32_t L_14 = V_4;
+		if ((((int32_t)L_13) >= ((int32_t)L_14)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		int32_t L_15 = ___2_rangeEnd;
+		int32_t L_16 = V_4;
+		if ((((int32_t)L_15) <= ((int32_t)L_16)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		float L_17 = ___4_errorThreshold;
+		int32_t L_18 = V_4;
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_19;
+		memset((&L_19), 0, sizeof(L_19));
+		ValueTuple_2__ctor_m97781CA41AC31FBC101049FC8A679C53E01EA32E((&L_19), L_17, L_18, NULL);
+		return L_19;
+	}
+
+IL_003f:
+	{
+		V_1 = (0.0f);
+		V_2 = 0;
+		V_5 = 0;
+		goto IL_007f;
+	}
+
+IL_004c:
+	{
+		int32_t L_20 = ___1_rangeStart;
+		int32_t L_21 = V_5;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_20, L_21));
+		RuntimeObject* L_22 = ___0_allPoints;
+		int32_t L_23 = V_6;
+		NullCheck(L_22);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24;
+		L_24 = InterfaceFuncInvoker1< float3_t7600B73F092B37F484B12910A5269F30C778D31E, int32_t >::Invoke(0, IReadOnlyList_1_t076DD3B516DED9D1874EC52ED0372E754273A30D_il2cpp_TypeInfo_var, L_22, L_23);
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_25 = ___3_positions;
+		int32_t L_26 = V_5;
+		NullCheck(L_25);
+		int32_t L_27 = L_26;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29;
+		L_29 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_24, L_28, NULL);
+		float L_30;
+		L_30 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_29, NULL);
+		V_7 = L_30;
+		float L_31 = V_7;
+		float L_32 = V_1;
+		if ((!(((float)L_31) > ((float)L_32))))
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		float L_33 = V_7;
+		V_1 = L_33;
+		int32_t L_34 = V_6;
+		V_2 = L_34;
+	}
+
+IL_0079:
+	{
+		int32_t L_35 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_35, 1));
+	}
+
+IL_007f:
+	{
+		int32_t L_36 = V_5;
+		int32_t L_37 = V_0;
+		if ((((int32_t)L_36) < ((int32_t)L_37)))
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		float L_38 = V_1;
+		int32_t L_39 = V_2;
+		ValueTuple_2_tB0B6C7AB2CEEB49DD04DB7150EC0628FD49D2FC6 L_40;
+		memset((&L_40), 0, sizeof(L_40));
+		ValueTuple_2__ctor_m97781CA41AC31FBC101049FC8A679C53E01EA32E((&L_40), L_38, L_39, NULL);
+		return L_40;
+	}
+}
+// Method Definition Index: 88388
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_AreKnotLinked_m2DDB22F81BC25B5EF58DFC30772EF4A4C50DDB50 (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_knotA, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___2_knotB, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t22382BF2632297D2EB152ED31E4EFA5E7A4350AE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_tD635267541D395F7A97C4F2313F22154371D99E5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	RuntimeObject* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		RuntimeObject* L_0 = ___0_container;
+		NullCheck(L_0);
+		KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* L_1;
+		L_1 = InterfaceFuncInvoker0< KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* >::Invoke(2, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_0);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_2 = ___1_knotA;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = KnotLinkCollection_TryGetKnotLinks_m3BB720E3EF49A6BF83E61B6058AF558D19929353(L_1, L_2, (&V_0), NULL);
+		if (L_3)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0012:
+	{
+		V_1 = 0;
+		goto IL_002b;
+	}
+
+IL_0016:
+	{
+		RuntimeObject* L_4 = V_0;
+		int32_t L_5 = V_1;
+		NullCheck(L_4);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_6;
+		L_6 = InterfaceFuncInvoker1< SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F, int32_t >::Invoke(0, IReadOnlyList_1_tD635267541D395F7A97C4F2313F22154371D99E5_il2cpp_TypeInfo_var, L_4, L_5);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_7 = ___2_knotB;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = SplineKnotIndex_op_Equality_mD56520483C36684D2AB5BAAD5C67E24C2EE7612F(L_6, L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		return (bool)1;
+	}
+
+IL_0027:
+	{
+		int32_t L_9 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+	}
+
+IL_002b:
+	{
+		int32_t L_10 = V_1;
+		RuntimeObject* L_11 = V_0;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t22382BF2632297D2EB152ED31E4EFA5E7A4350AE_il2cpp_TypeInfo_var, L_11);
+		if ((((int32_t)L_10) < ((int32_t)L_12)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 88392
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SplineUtility_AreTangentsModifiable_m7437BC80DEB3A0A021D78E5E1479EEBFEDC1585F (int32_t ___0_mode, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_mode;
+		if ((((int32_t)L_0) == ((int32_t)4)))
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		int32_t L_1 = ___0_mode;
+		if ((((int32_t)L_1) == ((int32_t)3)))
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		int32_t L_2 = ___0_mode;
+		return (bool)((((int32_t)L_2) == ((int32_t)2))? 1 : 0);
+	}
+
+IL_000d:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 88393
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_ReverseFlow_m0CA35F44F489A99E8C1FF7B5CEC197E6F33CB5B6 (RuntimeObject* ___0_container, int32_t ___1_splineIndex, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = ___0_container;
+		int32_t L_1 = ___1_splineIndex;
+		SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		SplineInfo__ctor_mC0BBD2BB4E6C25F28C4C87BF7F578E642AA8C007((&L_2), L_0, L_1, NULL);
+		SplineUtility_ReverseFlow_mF0BDE339529F85DF2C77BF84261FC0045D04A2E0(L_2, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88394
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_ReverseFlow_mF0BDE339529F85DF2C77BF84261FC0045D04A2E0 (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D ___0_splineInfo, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_0 = NULL;
+	BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* V_1 = NULL;
+	TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* V_2 = NULL;
+	List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* V_7 = NULL;
+	Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* V_9 = NULL;
+	int32_t V_10 = 0;
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_13;
+	memset((&V_13), 0, sizeof(V_13));
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA V_14;
+	memset((&V_14), 0, sizeof(V_14));
+	int32_t V_15 = 0;
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA V_16;
+	memset((&V_16), 0, sizeof(V_16));
+	List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* V_17 = NULL;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_18;
+	memset((&V_18), 0, sizeof(V_18));
+	int32_t V_19 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_20;
+	memset((&V_20), 0, sizeof(V_20));
+	int32_t G_B24_0 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* G_B24_1 = NULL;
+	int32_t G_B23_0 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* G_B23_1 = NULL;
+	int32_t G_B25_0 = 0;
+	int32_t G_B25_1 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F* G_B25_2 = NULL;
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_0;
+		L_0 = SplineInfo_get_Spline_m9F5B7F9C1AB780C8F67EE8618B245021AF8453D3((&___0_splineInfo), NULL);
+		V_0 = L_0;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_1;
+		L_1 = SplineInfo_get_Spline_m9F5B7F9C1AB780C8F67EE8618B245021AF8453D3((&___0_splineInfo), NULL);
+		NullCheck(L_1);
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_2;
+		L_2 = Spline_ToArray_m1AE3A85A456B9C2D6D7989637815CD54B3E4CE97(L_1, NULL);
+		V_1 = L_2;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_3 = V_0;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_3, NULL);
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_5 = (TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98*)(TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98*)SZArrayNew(TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		V_2 = L_5;
+		V_4 = 0;
+		goto IL_0038;
+	}
+
+IL_0026:
+	{
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_6 = V_2;
+		int32_t L_7 = V_4;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_8 = V_0;
+		int32_t L_9 = V_4;
+		NullCheck(L_8);
+		int32_t L_10;
+		L_10 = Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6(L_8, L_9, NULL);
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (int32_t)L_10);
+		int32_t L_11 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_0038:
+	{
+		int32_t L_12 = V_4;
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_13 = V_2;
+		NullCheck(L_13);
+		int32_t L_14 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_13)->max_length),NULL));
+		if ((((int32_t)L_12) < ((int32_t)L_14)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_15 = (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF*)il2cpp_codegen_object_new(List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF_il2cpp_TypeInfo_var);
+		List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A(L_15, List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A_RuntimeMethod_var);
+		V_3 = L_15;
+		V_5 = 0;
+		goto IL_0082;
+	}
+
+IL_004a:
+	{
+		int32_t L_16;
+		L_16 = SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline((&___0_splineInfo), NULL);
+		int32_t L_17 = V_5;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&V_6), L_16, L_17, NULL);
+		RuntimeObject* L_18;
+		L_18 = SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0DFCF624E6508BEDE80((&___0_splineInfo), NULL);
+		NullCheck(L_18);
+		KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* L_19;
+		L_19 = InterfaceFuncInvoker0< KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* >::Invoke(2, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_18);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_20 = V_6;
+		NullCheck(L_19);
+		RuntimeObject* L_21;
+		L_21 = KnotLinkCollection_GetKnotLinks_m99CC07F0F56E5B06AA43E1D2F277B4295E32AC63(L_19, L_20, NULL);
+		List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_22;
+		L_22 = Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1(L_21, Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1_RuntimeMethod_var);
+		V_7 = L_22;
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_23 = V_3;
+		List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_24 = V_7;
+		NullCheck(L_23);
+		List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_inline(L_23, L_24, List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_RuntimeMethod_var);
+		int32_t L_25 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_25, 1));
+	}
+
+IL_0082:
+	{
+		int32_t L_26 = V_5;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_27 = V_0;
+		NullCheck(L_27);
+		int32_t L_28;
+		L_28 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_27, NULL);
+		if ((((int32_t)L_26) < ((int32_t)L_28)))
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_29 = V_3;
+		NullCheck(L_29);
+		Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 L_30;
+		L_30 = List_1_GetEnumerator_mFE4EE193F45B84B10C2FD99BCEC5EF809E13D5AA(L_29, NULL);
+		V_8 = L_30;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00b8:
+			{
+				Enumerator_Dispose_m8B038C68DE92B8DD2F4F0EAFA7F16BEAC635DB93((&V_8), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_00ad_1;
+			}
+
+IL_0096_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_31;
+				L_31 = Enumerator_get_Current_m7DA6647598BF7826B5C87B907D2D52023D1E8FE1_inline((&V_8), NULL);
+				V_9 = L_31;
+				RuntimeObject* L_32;
+				L_32 = SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0DFCF624E6508BEDE80((&___0_splineInfo), NULL);
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_33 = V_9;
+				SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC(L_32, L_33, SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC_RuntimeMethod_var);
+			}
+
+IL_00ad_1:
+			{
+				bool L_34;
+				L_34 = Enumerator_MoveNext_mC746B086DA24CA14F54B4F645C571565CD53DA91((&V_8), NULL);
+				if (L_34)
+				{
+					goto IL_0096_1;
+				}
+			}
+			{
+				goto IL_00c6;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00c6:
+	{
+		V_10 = 0;
+		goto IL_01c1;
+	}
+
+IL_00ce:
+	{
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_35 = V_1;
+		int32_t L_36 = V_10;
+		NullCheck(L_35);
+		int32_t L_37 = L_36;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_38 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
+		V_11 = L_38;
+		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_39;
+		L_39 = SplineInfo_get_LocalToWorld_m869A5B6BA8ED932D7BEB13E3B10DCC8481476880((&___0_splineInfo), NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_40;
+		L_40 = BezierKnot_Transform_m84574D7BA783D2E66950698761338B142F961DD6((&V_11), L_39, NULL);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_41 = L_40;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_42 = L_41.___TangentIn;
+		V_12 = L_42;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_43 = L_41.___TangentOut;
+		V_13 = L_43;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_44 = V_11;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_45 = L_44.___Rotation;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_46;
+		L_46 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_47;
+		L_47 = math_mul_m4540C50F543A18949B785DE65D8F3E18ED6C9F20_inline(L_45, L_46, NULL);
+		float L_48;
+		L_48 = math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline((180.0f), NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_49;
+		L_49 = quaternion_AxisAngle_m7128DCF3F8BB27DA565E838EF8B066047D7F34EE_inline(L_47, L_48, NULL);
+		V_14 = L_49;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_50 = V_14;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_51;
+		L_51 = math_normalizesafe_m2DC5460F1FFF1E5C217C0AD73F0CE6B0BF5D4433_inline(L_50, NULL);
+		V_14 = L_51;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_52 = V_14;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_53 = V_11;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_54 = L_53.___Rotation;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_55;
+		L_55 = math_mul_m6A4CC556E38C7230745BB7637AF34A8867A4335C_inline(L_52, L_54, NULL);
+		(&V_11)->___Rotation = L_55;
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_56 = V_2;
+		int32_t L_57 = V_10;
+		NullCheck(L_56);
+		int32_t L_58 = L_57;
+		int32_t L_59 = (int32_t)(L_56)->GetAt(static_cast<il2cpp_array_size_t>(L_58));
+		if ((!(((uint32_t)L_59) == ((uint32_t)4))))
+		{
+			goto IL_0174;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_60;
+		L_60 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		float L_61;
+		L_61 = math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline((180.0f), NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_62;
+		L_62 = quaternion_AxisAngle_m7128DCF3F8BB27DA565E838EF8B066047D7F34EE_inline(L_60, L_61, NULL);
+		V_16 = L_62;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_63 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_64 = V_13;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_65;
+		L_65 = math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline(L_63, L_64, NULL);
+		(&V_11)->___TangentIn = L_65;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_66 = V_16;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_67 = V_12;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_68;
+		L_68 = math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline(L_66, L_67, NULL);
+		(&V_11)->___TangentOut = L_68;
+		goto IL_0197;
+	}
+
+IL_0174:
+	{
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_69 = V_2;
+		int32_t L_70 = V_10;
+		NullCheck(L_69);
+		int32_t L_71 = L_70;
+		int32_t L_72 = (int32_t)(L_69)->GetAt(static_cast<il2cpp_array_size_t>(L_71));
+		if ((!(((uint32_t)L_72) == ((uint32_t)3))))
+		{
+			goto IL_0197;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_73 = V_13;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_74;
+		L_74 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_73, NULL);
+		(&V_11)->___TangentIn = L_74;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_75 = V_12;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_76;
+		L_76 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_75, NULL);
+		(&V_11)->___TangentOut = L_76;
+	}
+
+IL_0197:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_77 = V_0;
+		NullCheck(L_77);
+		int32_t L_78;
+		L_78 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_77, NULL);
+		int32_t L_79 = V_10;
+		V_15 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_78, 1)), L_79));
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_80 = V_0;
+		int32_t L_81 = V_15;
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_82 = V_2;
+		int32_t L_83 = V_10;
+		NullCheck(L_82);
+		int32_t L_84 = L_83;
+		int32_t L_85 = (int32_t)(L_82)->GetAt(static_cast<il2cpp_array_size_t>(L_84));
+		NullCheck(L_80);
+		Spline_SetTangentMode_mA5E280D4663CB87BD2BD26837AC7AFC07DC06B25(L_80, L_81, L_85, 1, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_86 = V_0;
+		int32_t L_87 = V_15;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_88 = V_11;
+		NullCheck(L_86);
+		Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4(L_86, L_87, L_88, NULL);
+		int32_t L_89 = V_10;
+		V_10 = ((int32_t)il2cpp_codegen_add(L_89, 1));
+	}
+
+IL_01c1:
+	{
+		int32_t L_90 = V_10;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_91 = V_0;
+		NullCheck(L_91);
+		int32_t L_92;
+		L_92 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_91, NULL);
+		if ((((int32_t)L_90) < ((int32_t)L_92)))
+		{
+			goto IL_00ce;
+		}
+	}
+	{
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_93 = V_3;
+		NullCheck(L_93);
+		Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 L_94;
+		L_94 = List_1_GetEnumerator_mFE4EE193F45B84B10C2FD99BCEC5EF809E13D5AA(L_93, NULL);
+		V_8 = L_94;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_02b7:
+			{
+				Enumerator_Dispose_m8B038C68DE92B8DD2F4F0EAFA7F16BEAC635DB93((&V_8), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_02a9_1;
+			}
+
+IL_01db_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_95;
+				L_95 = Enumerator_get_Current_m7DA6647598BF7826B5C87B907D2D52023D1E8FE1_inline((&V_8), NULL);
+				V_17 = L_95;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_96 = V_17;
+				NullCheck(L_96);
+				int32_t L_97;
+				L_97 = List_1_get_Count_mE6A8F12587FEB3AFD9D8299A9A2912C0E5AA73AE_inline(L_96, NULL);
+				if ((((int32_t)L_97) == ((int32_t)1)))
+				{
+					goto IL_02a9_1;
+				}
+			}
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_98 = V_17;
+				NullCheck(L_98);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_99;
+				L_99 = List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E(L_98, 0, NULL);
+				V_18 = L_99;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_100 = V_18;
+				int32_t L_101 = L_100.___Spline;
+				int32_t* L_102 = (int32_t*)(&(&V_18)->___Spline);
+				int32_t L_103;
+				L_103 = SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline((&___0_splineInfo), NULL);
+				bool L_104;
+				L_104 = Int32_Equals_mC819D19A661B95BE253FB1769FD4D91961D20722(L_102, L_103, NULL);
+				if (L_104)
+				{
+					G_B24_0 = L_101;
+					G_B24_1 = (&V_18);
+					goto IL_0222_1;
+				}
+				G_B23_0 = L_101;
+				G_B23_1 = (&V_18);
+			}
+			{
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_105 = V_18;
+				int32_t L_106 = L_105.___Knot;
+				G_B25_0 = L_106;
+				G_B25_1 = G_B23_0;
+				G_B25_2 = G_B23_1;
+				goto IL_0232_1;
+			}
+
+IL_0222_1:
+			{
+				Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_107 = V_0;
+				NullCheck(L_107);
+				int32_t L_108;
+				L_108 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_107, NULL);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_109 = V_18;
+				int32_t L_110 = L_109.___Knot;
+				G_B25_0 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_108, 1)), L_110));
+				G_B25_1 = G_B24_0;
+				G_B25_2 = G_B24_1;
+			}
+
+IL_0232_1:
+			{
+				CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E(G_B25_2, G_B25_1, G_B25_0, NULL);
+				V_19 = 1;
+				goto IL_029e_1;
+			}
+
+IL_023c_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_111 = V_17;
+				int32_t L_112 = V_19;
+				NullCheck(L_111);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_113;
+				L_113 = List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E(L_111, L_112, NULL);
+				V_20 = L_113;
+				int32_t* L_114 = (int32_t*)(&(&V_20)->___Spline);
+				int32_t L_115;
+				L_115 = SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline((&___0_splineInfo), NULL);
+				bool L_116;
+				L_116 = Int32_Equals_mC819D19A661B95BE253FB1769FD4D91961D20722(L_114, L_115, NULL);
+				if (!L_116)
+				{
+					goto IL_0281_1;
+				}
+			}
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_117 = V_17;
+				int32_t L_118 = V_19;
+				int32_t L_119;
+				L_119 = SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline((&___0_splineInfo), NULL);
+				Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_120 = V_0;
+				NullCheck(L_120);
+				int32_t L_121;
+				L_121 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_120, NULL);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_122 = V_20;
+				int32_t L_123 = L_122.___Knot;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_124;
+				memset((&L_124), 0, sizeof(L_124));
+				SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_124), L_119, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_121, 1)), L_123)), NULL);
+				NullCheck(L_117);
+				List_1_set_Item_mA63CF9E8B5E2EF01FDD916F20047025D34064ABA(L_117, L_118, L_124, NULL);
+			}
+
+IL_0281_1:
+			{
+				RuntimeObject* L_125;
+				L_125 = SplineInfo_get_Container_m2969B0DD7FF8BBB0A999A0DFCF624E6508BEDE80((&___0_splineInfo), NULL);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_126 = V_18;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_127 = V_17;
+				int32_t L_128 = V_19;
+				NullCheck(L_127);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_129;
+				L_129 = List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E(L_127, L_128, NULL);
+				SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795(L_125, L_126, L_129, SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var);
+				int32_t L_130 = V_19;
+				V_19 = ((int32_t)il2cpp_codegen_add(L_130, 1));
+			}
+
+IL_029e_1:
+			{
+				int32_t L_131 = V_19;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_132 = V_17;
+				NullCheck(L_132);
+				int32_t L_133;
+				L_133 = List_1_get_Count_mE6A8F12587FEB3AFD9D8299A9A2912C0E5AA73AE_inline(L_132, NULL);
+				if ((((int32_t)L_131) < ((int32_t)L_133)))
+				{
+					goto IL_023c_1;
+				}
+			}
+
+IL_02a9_1:
+			{
+				bool L_134;
+				L_134 = Enumerator_MoveNext_mC746B086DA24CA14F54B4F645C571565CD53DA91((&V_8), NULL);
+				if (L_134)
+				{
+					goto IL_01db_1;
+				}
+			}
+			{
+				goto IL_02c5;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_02c5:
+	{
+		return;
+	}
+}
+// Method Definition Index: 88395
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_ReverseFlow_m814C7C2DADB3B452DE89CF1CCD9DC828CE261DF8 (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* ___0_spline, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* V_0 = NULL;
+	TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	int32_t V_8 = 0;
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA V_9;
+	memset((&V_9), 0, sizeof(V_9));
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_0 = ___0_spline;
+		NullCheck(L_0);
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_1;
+		L_1 = Spline_ToArray_m1AE3A85A456B9C2D6D7989637815CD54B3E4CE97(L_0, NULL);
+		V_0 = L_1;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_2 = ___0_spline;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_2, NULL);
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_4 = (TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98*)(TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98*)SZArrayNew(TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		V_1 = L_4;
+		V_2 = 0;
+		goto IL_0025;
+	}
+
+IL_0017:
+	{
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_5 = V_1;
+		int32_t L_6 = V_2;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_7 = ___0_spline;
+		int32_t L_8 = V_2;
+		NullCheck(L_7);
+		int32_t L_9;
+		L_9 = Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6(L_7, L_8, NULL);
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (int32_t)L_9);
+		int32_t L_10 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_10, 1));
+	}
+
+IL_0025:
+	{
+		int32_t L_11 = V_2;
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_12 = V_1;
+		NullCheck(L_12);
+		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
+		if ((((int32_t)L_11) < ((int32_t)L_13)))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		V_3 = 0;
+		goto IL_0113;
+	}
+
+IL_0032:
+	{
+		BezierKnotU5BU5D_tD73EE2AF8C0739CBCB3B8DBC36A179CBE7844213* L_14 = V_0;
+		int32_t L_15 = V_3;
+		NullCheck(L_14);
+		int32_t L_16 = L_15;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		V_4 = L_17;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_18 = V_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_19 = L_18.___TangentIn;
+		V_5 = L_19;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_20 = V_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_21 = L_20.___TangentOut;
+		V_6 = L_21;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_22 = V_4;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_23 = L_22.___Rotation;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24;
+		L_24 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_25;
+		L_25 = math_mul_m4540C50F543A18949B785DE65D8F3E18ED6C9F20_inline(L_23, L_24, NULL);
+		float L_26;
+		L_26 = math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline((180.0f), NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_27;
+		L_27 = quaternion_AxisAngle_m7128DCF3F8BB27DA565E838EF8B066047D7F34EE_inline(L_25, L_26, NULL);
+		V_7 = L_27;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_28 = V_7;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_29;
+		L_29 = math_normalizesafe_m2DC5460F1FFF1E5C217C0AD73F0CE6B0BF5D4433_inline(L_28, NULL);
+		V_7 = L_29;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_30 = V_7;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_31 = V_4;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_32 = L_31.___Rotation;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_33;
+		L_33 = math_mul_m6A4CC556E38C7230745BB7637AF34A8867A4335C_inline(L_30, L_32, NULL);
+		(&V_4)->___Rotation = L_33;
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_34 = V_1;
+		int32_t L_35 = V_3;
+		NullCheck(L_34);
+		int32_t L_36 = L_35;
+		int32_t L_37 = (int32_t)(L_34)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
+		if ((!(((uint32_t)L_37) == ((uint32_t)4))))
+		{
+			goto IL_00cb;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_38;
+		L_38 = math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline(NULL);
+		float L_39;
+		L_39 = math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline((180.0f), NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_40;
+		L_40 = quaternion_AxisAngle_m7128DCF3F8BB27DA565E838EF8B066047D7F34EE_inline(L_38, L_39, NULL);
+		V_9 = L_40;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_41 = V_9;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_42 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_43;
+		L_43 = math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline(L_41, L_42, NULL);
+		(&V_4)->___TangentIn = L_43;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_44 = V_9;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_45 = V_5;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_46;
+		L_46 = math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline(L_44, L_45, NULL);
+		(&V_4)->___TangentOut = L_46;
+		goto IL_00ed;
+	}
+
+IL_00cb:
+	{
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_47 = V_1;
+		int32_t L_48 = V_3;
+		NullCheck(L_47);
+		int32_t L_49 = L_48;
+		int32_t L_50 = (int32_t)(L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
+		if ((!(((uint32_t)L_50) == ((uint32_t)3))))
+		{
+			goto IL_00ed;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_51 = V_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_52;
+		L_52 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_51, NULL);
+		(&V_4)->___TangentIn = L_52;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_53 = V_5;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_54;
+		L_54 = float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline(L_53, NULL);
+		(&V_4)->___TangentOut = L_54;
+	}
+
+IL_00ed:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_55 = ___0_spline;
+		NullCheck(L_55);
+		int32_t L_56;
+		L_56 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_55, NULL);
+		int32_t L_57 = V_3;
+		V_8 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_56, 1)), L_57));
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_58 = ___0_spline;
+		int32_t L_59 = V_8;
+		TangentModeU5BU5D_t91193393B54F405D065E47465D2B28FF6E7DED98* L_60 = V_1;
+		int32_t L_61 = V_3;
+		NullCheck(L_60);
+		int32_t L_62 = L_61;
+		int32_t L_63 = (int32_t)(L_60)->GetAt(static_cast<il2cpp_array_size_t>(L_62));
+		NullCheck(L_58);
+		Spline_SetTangentMode_mA5E280D4663CB87BD2BD26837AC7AFC07DC06B25(L_58, L_59, L_63, 1, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_64 = ___0_spline;
+		int32_t L_65 = V_8;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_66 = V_4;
+		NullCheck(L_64);
+		Spline_set_Item_m851C213A9F832E797ACF84E44DCDEB6BBD9ACDA4(L_64, L_65, L_66, NULL);
+		int32_t L_67 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_67, 1));
+	}
+
+IL_0113:
+	{
+		int32_t L_68 = V_3;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_69 = ___0_spline;
+		NullCheck(L_69);
+		int32_t L_70;
+		L_70 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_69, NULL);
+		if ((((int32_t)L_68) < ((int32_t)L_70)))
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 88396
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F SplineUtility_JoinSplinesOnKnots_m53EFE26ABC99DAC43ED8AEE6D16499009C9C2401 (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_mainKnot, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___2_otherKnot, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_RemoveSplineAt_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m8C4A651824831B9930EB2CBAE36A54A98D247529_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral489397DAD948FDB4B0A4E4F468E7E2C6845A621A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral62603C3FA236E185A6784AC751690255D59B718B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral90863A27891D32438ECC6F17E03FAEC058225808);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAB7506B6355893254378DC793D4C47C757F0336B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFCDC5B7EF318C0BE16EAA8ED288842248BC69F2C);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	bool V_0 = false;
+	bool V_1 = false;
+	List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* V_2 = NULL;
+	int32_t V_3 = 0;
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_4 = NULL;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_7 = NULL;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	int32_t V_11 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	int32_t V_13 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_14;
+	memset((&V_14), 0, sizeof(V_14));
+	Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 V_15;
+	memset((&V_15), 0, sizeof(V_15));
+	List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* V_16 = NULL;
+	int32_t V_17 = 0;
+	int32_t V_18 = 0;
+	List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* V_19 = NULL;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_20;
+	memset((&V_20), 0, sizeof(V_20));
+	int32_t V_21 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_22;
+	memset((&V_22), 0, sizeof(V_22));
+	int32_t V_23 = 0;
+	int32_t V_24 = 0;
+	int32_t G_B46_0 = 0;
+	int32_t G_B70_0 = 0;
+	int32_t G_B69_0 = 0;
+	int32_t G_B71_0 = 0;
+	int32_t G_B71_1 = 0;
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_0 = ___1_mainKnot;
+		int32_t L_1 = L_0.___Spline;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_2 = ___2_otherKnot;
+		int32_t L_3 = L_2.___Spline;
+		if ((!(((uint32_t)L_1) == ((uint32_t)L_3))))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		RuntimeObject* L_4 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteralAB7506B6355893254378DC793D4C47C757F0336B, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_4, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_5 = V_10;
+		return L_5;
+	}
+
+IL_0029:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_6 = ___1_mainKnot;
+		int32_t L_7 = L_6.___Spline;
+		if ((((int32_t)L_7) < ((int32_t)0)))
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_8 = ___1_mainKnot;
+		int32_t L_9 = L_8.___Spline;
+		RuntimeObject* L_10 = ___0_container;
+		NullCheck(L_10);
+		RuntimeObject* L_11;
+		L_11 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_10);
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var, L_11);
+		if ((((int32_t)L_9) <= ((int32_t)L_12)))
+		{
+			goto IL_0070;
+		}
+	}
+
+IL_0045:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_13 = ___1_mainKnot;
+		int32_t L_14 = L_13.___Spline;
+		int32_t L_15 = L_14;
+		RuntimeObject* L_16 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_15);
+		String_t* L_17;
+		L_17 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral489397DAD948FDB4B0A4E4F468E7E2C6845A621A, L_16, NULL);
+		RuntimeObject* L_18 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_17, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_18, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_19 = V_10;
+		return L_19;
+	}
+
+IL_0070:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_20 = ___2_otherKnot;
+		int32_t L_21 = L_20.___Spline;
+		if ((((int32_t)L_21) < ((int32_t)0)))
+		{
+			goto IL_008c;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_22 = ___2_otherKnot;
+		int32_t L_23 = L_22.___Spline;
+		RuntimeObject* L_24 = ___0_container;
+		NullCheck(L_24);
+		RuntimeObject* L_25;
+		L_25 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_24);
+		NullCheck(L_25);
+		int32_t L_26;
+		L_26 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var, L_25);
+		if ((((int32_t)L_23) <= ((int32_t)L_26)))
+		{
+			goto IL_00b7;
+		}
+	}
+
+IL_008c:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_27 = ___2_otherKnot;
+		int32_t L_28 = L_27.___Spline;
+		int32_t L_29 = L_28;
+		RuntimeObject* L_30 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_29);
+		String_t* L_31;
+		L_31 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral489397DAD948FDB4B0A4E4F468E7E2C6845A621A, L_30, NULL);
+		RuntimeObject* L_32 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_31, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_32, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_33 = V_10;
+		return L_33;
+	}
+
+IL_00b7:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_34 = ___1_mainKnot;
+		int32_t L_35 = L_34.___Knot;
+		if ((((int32_t)L_35) < ((int32_t)0)))
+		{
+			goto IL_00de;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_36 = ___1_mainKnot;
+		int32_t L_37 = L_36.___Knot;
+		RuntimeObject* L_38 = ___0_container;
+		NullCheck(L_38);
+		RuntimeObject* L_39;
+		L_39 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_38);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_40 = ___1_mainKnot;
+		int32_t L_41 = L_40.___Spline;
+		NullCheck(L_39);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_42;
+		L_42 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_39, L_41);
+		NullCheck(L_42);
+		int32_t L_43;
+		L_43 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_42, NULL);
+		if ((((int32_t)L_37) <= ((int32_t)L_43)))
+		{
+			goto IL_0114;
+		}
+	}
+
+IL_00de:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_44 = ___1_mainKnot;
+		int32_t L_45 = L_44.___Knot;
+		int32_t L_46 = L_45;
+		RuntimeObject* L_47 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_46);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_48 = ___1_mainKnot;
+		int32_t L_49 = L_48.___Spline;
+		int32_t L_50 = L_49;
+		RuntimeObject* L_51 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_50);
+		String_t* L_52;
+		L_52 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral90863A27891D32438ECC6F17E03FAEC058225808, L_47, L_51, NULL);
+		RuntimeObject* L_53 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_52, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_53, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_54 = V_10;
+		return L_54;
+	}
+
+IL_0114:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_55 = ___2_otherKnot;
+		int32_t L_56 = L_55.___Knot;
+		if ((((int32_t)L_56) < ((int32_t)0)))
+		{
+			goto IL_013b;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_57 = ___2_otherKnot;
+		int32_t L_58 = L_57.___Knot;
+		RuntimeObject* L_59 = ___0_container;
+		NullCheck(L_59);
+		RuntimeObject* L_60;
+		L_60 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_59);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_61 = ___2_otherKnot;
+		int32_t L_62 = L_61.___Spline;
+		NullCheck(L_60);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_63;
+		L_63 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_60, L_62);
+		NullCheck(L_63);
+		int32_t L_64;
+		L_64 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_63, NULL);
+		if ((((int32_t)L_58) <= ((int32_t)L_64)))
+		{
+			goto IL_0171;
+		}
+	}
+
+IL_013b:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_65 = ___2_otherKnot;
+		int32_t L_66 = L_65.___Knot;
+		int32_t L_67 = L_66;
+		RuntimeObject* L_68 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_67);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_69 = ___2_otherKnot;
+		int32_t L_70 = L_69.___Spline;
+		int32_t L_71 = L_70;
+		RuntimeObject* L_72 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_71);
+		String_t* L_73;
+		L_73 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral90863A27891D32438ECC6F17E03FAEC058225808, L_68, L_72, NULL);
+		RuntimeObject* L_74 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_73, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_74, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_75 = V_10;
+		return L_75;
+	}
+
+IL_0171:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_76 = ___1_mainKnot;
+		int32_t L_77 = L_76.___Knot;
+		if (!L_77)
+		{
+			goto IL_01d9;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_78 = ___1_mainKnot;
+		int32_t L_79 = L_78.___Knot;
+		RuntimeObject* L_80 = ___0_container;
+		NullCheck(L_80);
+		RuntimeObject* L_81;
+		L_81 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_80);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_82 = ___1_mainKnot;
+		int32_t L_83 = L_82.___Spline;
+		NullCheck(L_81);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_84;
+		L_84 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_81, L_83);
+		NullCheck(L_84);
+		int32_t L_85;
+		L_85 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_84, NULL);
+		if ((((int32_t)L_79) == ((int32_t)((int32_t)il2cpp_codegen_subtract(L_85, 1)))))
+		{
+			goto IL_01d9;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_86 = ___1_mainKnot;
+		int32_t L_87 = L_86.___Knot;
+		int32_t L_88 = L_87;
+		RuntimeObject* L_89 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_88);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_90 = ___1_mainKnot;
+		int32_t L_91 = L_90.___Spline;
+		int32_t L_92 = L_91;
+		RuntimeObject* L_93 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_92);
+		String_t* L_94;
+		L_94 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralFCDC5B7EF318C0BE16EAA8ED288842248BC69F2C, L_89, L_93, NULL);
+		String_t* L_95;
+		L_95 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_94, _stringLiteral62603C3FA236E185A6784AC751690255D59B718B, NULL);
+		RuntimeObject* L_96 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_95, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_96, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_97 = V_10;
+		return L_97;
+	}
+
+IL_01d9:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_98 = ___2_otherKnot;
+		int32_t L_99 = L_98.___Knot;
+		if (!L_99)
+		{
+			goto IL_0241;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_100 = ___2_otherKnot;
+		int32_t L_101 = L_100.___Knot;
+		RuntimeObject* L_102 = ___0_container;
+		NullCheck(L_102);
+		RuntimeObject* L_103;
+		L_103 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_102);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_104 = ___2_otherKnot;
+		int32_t L_105 = L_104.___Spline;
+		NullCheck(L_103);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_106;
+		L_106 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_103, L_105);
+		NullCheck(L_106);
+		int32_t L_107;
+		L_107 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_106, NULL);
+		if ((((int32_t)L_101) == ((int32_t)((int32_t)il2cpp_codegen_subtract(L_107, 1)))))
+		{
+			goto IL_0241;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_108 = ___2_otherKnot;
+		int32_t L_109 = L_108.___Knot;
+		int32_t L_110 = L_109;
+		RuntimeObject* L_111 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_110);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_112 = ___2_otherKnot;
+		int32_t L_113 = L_112.___Spline;
+		int32_t L_114 = L_113;
+		RuntimeObject* L_115 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_114);
+		String_t* L_116;
+		L_116 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralFCDC5B7EF318C0BE16EAA8ED288842248BC69F2C, L_111, L_115, NULL);
+		String_t* L_117;
+		L_117 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_116, _stringLiteral62603C3FA236E185A6784AC751690255D59B718B, NULL);
+		RuntimeObject* L_118 = ___0_container;
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_117, ((SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A*)IsInstSealed((RuntimeObject*)L_118, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A_il2cpp_TypeInfo_var)), NULL);
+		il2cpp_codegen_initobj((&V_10), sizeof(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F));
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_119 = V_10;
+		return L_119;
+	}
+
+IL_0241:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_120 = ___1_mainKnot;
+		int32_t L_121 = L_120.___Knot;
+		V_0 = (bool)((((int32_t)L_121) == ((int32_t)0))? 1 : 0);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_122 = ___2_otherKnot;
+		int32_t L_123 = L_122.___Knot;
+		V_1 = (bool)((((int32_t)L_123) == ((int32_t)0))? 1 : 0);
+		bool L_124 = V_0;
+		bool L_125 = V_1;
+		if ((!(((uint32_t)L_124) == ((uint32_t)L_125))))
+		{
+			goto IL_0265;
+		}
+	}
+	{
+		RuntimeObject* L_126 = ___0_container;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_127 = ___2_otherKnot;
+		int32_t L_128 = L_127.___Spline;
+		SplineUtility_ReverseFlow_m0CA35F44F489A99E8C1FF7B5CEC197E6F33CB5B6(L_126, L_128, NULL);
+	}
+
+IL_0265:
+	{
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_129 = (List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF*)il2cpp_codegen_object_new(List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF_il2cpp_TypeInfo_var);
+		List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A(L_129, List_1__ctor_m0533B4942A0F9E2B791BC3115E8A6E09C7E87F5A_RuntimeMethod_var);
+		V_2 = L_129;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_130 = ___1_mainKnot;
+		int32_t L_131 = L_130.___Spline;
+		V_3 = L_131;
+		RuntimeObject* L_132 = ___0_container;
+		NullCheck(L_132);
+		RuntimeObject* L_133;
+		L_133 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_132);
+		int32_t L_134 = V_3;
+		NullCheck(L_133);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_135;
+		L_135 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_133, L_134);
+		V_4 = L_135;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_136 = V_4;
+		NullCheck(L_136);
+		int32_t L_137;
+		L_137 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_136, NULL);
+		V_5 = L_137;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_138 = ___2_otherKnot;
+		int32_t L_139 = L_138.___Spline;
+		V_6 = L_139;
+		RuntimeObject* L_140 = ___0_container;
+		NullCheck(L_140);
+		RuntimeObject* L_141;
+		L_141 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_140);
+		int32_t L_142 = V_6;
+		NullCheck(L_141);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_143;
+		L_143 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_141, L_142);
+		V_7 = L_143;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_144 = V_7;
+		NullCheck(L_144);
+		int32_t L_145;
+		L_145 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_144, NULL);
+		V_8 = L_145;
+		V_11 = 0;
+		goto IL_02db;
+	}
+
+IL_02ae:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_146 = ___1_mainKnot;
+		int32_t L_147 = L_146.___Spline;
+		int32_t L_148 = V_11;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&V_12), L_147, L_148, NULL);
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_149 = V_2;
+		RuntimeObject* L_150 = ___0_container;
+		NullCheck(L_150);
+		KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* L_151;
+		L_151 = InterfaceFuncInvoker0< KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* >::Invoke(2, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_150);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_152 = V_12;
+		NullCheck(L_151);
+		RuntimeObject* L_153;
+		L_153 = KnotLinkCollection_GetKnotLinks_m99CC07F0F56E5B06AA43E1D2F277B4295E32AC63(L_151, L_152, NULL);
+		List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_154;
+		L_154 = Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1(L_153, Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1_RuntimeMethod_var);
+		NullCheck(L_149);
+		List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_inline(L_149, L_154, List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_RuntimeMethod_var);
+		int32_t L_155 = V_11;
+		V_11 = ((int32_t)il2cpp_codegen_add(L_155, 1));
+	}
+
+IL_02db:
+	{
+		int32_t L_156 = V_11;
+		int32_t L_157 = V_5;
+		if ((((int32_t)L_156) < ((int32_t)L_157)))
+		{
+			goto IL_02ae;
+		}
+	}
+	{
+		V_13 = 0;
+		goto IL_0313;
+	}
+
+IL_02e6:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_158 = ___2_otherKnot;
+		int32_t L_159 = L_158.___Spline;
+		int32_t L_160 = V_13;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&V_14), L_159, L_160, NULL);
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_161 = V_2;
+		RuntimeObject* L_162 = ___0_container;
+		NullCheck(L_162);
+		KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* L_163;
+		L_163 = InterfaceFuncInvoker0< KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* >::Invoke(2, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_162);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_164 = V_14;
+		NullCheck(L_163);
+		RuntimeObject* L_165;
+		L_165 = KnotLinkCollection_GetKnotLinks_m99CC07F0F56E5B06AA43E1D2F277B4295E32AC63(L_163, L_164, NULL);
+		List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_166;
+		L_166 = Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1(L_165, Enumerable_ToList_TisSplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_m576B0906C50FBF3634B78E74C51985B67BD4EBB1_RuntimeMethod_var);
+		NullCheck(L_161);
+		List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_inline(L_161, L_166, List_1_Add_m70FFC52C2D2D193DDF8B5138BDC5E69BFBD40CF2_RuntimeMethod_var);
+		int32_t L_167 = V_13;
+		V_13 = ((int32_t)il2cpp_codegen_add(L_167, 1));
+	}
+
+IL_0313:
+	{
+		int32_t L_168 = V_13;
+		int32_t L_169 = V_8;
+		if ((((int32_t)L_168) < ((int32_t)L_169)))
+		{
+			goto IL_02e6;
+		}
+	}
+	{
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_170 = V_2;
+		NullCheck(L_170);
+		Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 L_171;
+		L_171 = List_1_GetEnumerator_mFE4EE193F45B84B10C2FD99BCEC5EF809E13D5AA(L_170, NULL);
+		V_15 = L_171;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_033f:
+			{
+				Enumerator_Dispose_m8B038C68DE92B8DD2F4F0EAFA7F16BEAC635DB93((&V_15), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0334_1;
+			}
+
+IL_0323_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_172;
+				L_172 = Enumerator_get_Current_m7DA6647598BF7826B5C87B907D2D52023D1E8FE1_inline((&V_15), NULL);
+				V_16 = L_172;
+				RuntimeObject* L_173 = ___0_container;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_174 = V_16;
+				SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC(L_173, L_174, SplineUtility_UnlinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m9D335515C824E30865B5046809FB0449C99B8EBC_RuntimeMethod_var);
+			}
+
+IL_0334_1:
+			{
+				bool L_175;
+				L_175 = Enumerator_MoveNext_mC746B086DA24CA14F54B4F645C571565CD53DA91((&V_15), NULL);
+				if (L_175)
+				{
+					goto IL_0323_1;
+				}
+			}
+			{
+				goto IL_034d;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_034d:
+	{
+		int32_t L_176 = V_8;
+		if ((((int32_t)L_176) <= ((int32_t)1)))
+		{
+			goto IL_03ae;
+		}
+	}
+	{
+		bool L_177 = V_0;
+		if (!L_177)
+		{
+			goto IL_0384;
+		}
+	}
+	{
+		int32_t L_178 = V_8;
+		V_17 = ((int32_t)il2cpp_codegen_subtract(L_178, 2));
+		goto IL_037d;
+	}
+
+IL_035d:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_179 = V_4;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_180 = V_7;
+		int32_t L_181 = V_17;
+		NullCheck(L_180);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_182;
+		L_182 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_180, L_181, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_183 = V_7;
+		int32_t L_184 = V_17;
+		NullCheck(L_183);
+		int32_t L_185;
+		L_185 = Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6(L_183, L_184, NULL);
+		NullCheck(L_179);
+		Spline_Insert_m8B3FA5B3E7285F75CA447A9D5D1ED3B655A52BA7(L_179, 0, L_182, L_185, NULL);
+		int32_t L_186 = V_17;
+		V_17 = ((int32_t)il2cpp_codegen_subtract(L_186, 1));
+	}
+
+IL_037d:
+	{
+		int32_t L_187 = V_17;
+		if ((((int32_t)L_187) >= ((int32_t)0)))
+		{
+			goto IL_035d;
+		}
+	}
+	{
+		goto IL_03ae;
+	}
+
+IL_0384:
+	{
+		V_18 = 1;
+		goto IL_03a8;
+	}
+
+IL_0389:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_188 = V_4;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_189 = V_7;
+		int32_t L_190 = V_18;
+		NullCheck(L_189);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_191;
+		L_191 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_189, L_190, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_192 = V_7;
+		int32_t L_193 = V_18;
+		NullCheck(L_192);
+		int32_t L_194;
+		L_194 = Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6(L_192, L_193, NULL);
+		NullCheck(L_188);
+		Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23(L_188, L_191, L_194, NULL);
+		int32_t L_195 = V_18;
+		V_18 = ((int32_t)il2cpp_codegen_add(L_195, 1));
+	}
+
+IL_03a8:
+	{
+		int32_t L_196 = V_18;
+		int32_t L_197 = V_8;
+		if ((((int32_t)L_196) < ((int32_t)L_197)))
+		{
+			goto IL_0389;
+		}
+	}
+
+IL_03ae:
+	{
+		RuntimeObject* L_198 = ___0_container;
+		int32_t L_199 = V_6;
+		bool L_200;
+		L_200 = SplineUtility_RemoveSplineAt_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m8C4A651824831B9930EB2CBAE36A54A98D247529(L_198, L_199, SplineUtility_RemoveSplineAt_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m8C4A651824831B9930EB2CBAE36A54A98D247529_RuntimeMethod_var);
+		int32_t L_201 = V_6;
+		int32_t L_202 = V_3;
+		if ((((int32_t)L_201) > ((int32_t)L_202)))
+		{
+			goto IL_03c6;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_203 = ___1_mainKnot;
+		int32_t L_204 = L_203.___Spline;
+		G_B46_0 = ((int32_t)il2cpp_codegen_subtract(L_204, 1));
+		goto IL_03c7;
+	}
+
+IL_03c6:
+	{
+		int32_t L_205 = V_3;
+		G_B46_0 = L_205;
+	}
+
+IL_03c7:
+	{
+		V_9 = G_B46_0;
+		List_1_t2CAA03C772769A2E421609C8E6CF4652641C83CF* L_206 = V_2;
+		NullCheck(L_206);
+		Enumerator_t50DFC138B91849446C8C7EC861774BF5B2395F04 L_207;
+		L_207 = List_1_GetEnumerator_mFE4EE193F45B84B10C2FD99BCEC5EF809E13D5AA(L_206, NULL);
+		V_15 = L_207;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_04db:
+			{
+				Enumerator_Dispose_m8B038C68DE92B8DD2F4F0EAFA7F16BEAC635DB93((&V_15), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_04cd_1;
+			}
+
+IL_03d6_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_208;
+				L_208 = Enumerator_get_Current_m7DA6647598BF7826B5C87B907D2D52023D1E8FE1_inline((&V_15), NULL);
+				V_19 = L_208;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_209 = V_19;
+				NullCheck(L_209);
+				int32_t L_210;
+				L_210 = List_1_get_Count_mE6A8F12587FEB3AFD9D8299A9A2912C0E5AA73AE_inline(L_209, NULL);
+				if ((((int32_t)L_210) == ((int32_t)1)))
+				{
+					goto IL_04cd_1;
+				}
+			}
+			{
+				V_21 = 0;
+				goto IL_048e_1;
+			}
+
+IL_03f4_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_211 = V_19;
+				int32_t L_212 = V_21;
+				NullCheck(L_211);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_213;
+				L_213 = List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E(L_211, L_212, NULL);
+				V_22 = L_213;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_214 = V_22;
+				int32_t L_215 = L_214.___Spline;
+				int32_t L_216 = V_3;
+				if ((((int32_t)L_215) == ((int32_t)L_216)))
+				{
+					goto IL_0414_1;
+				}
+			}
+			{
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_217 = V_22;
+				int32_t L_218 = L_217.___Spline;
+				int32_t L_219 = V_6;
+				if ((!(((uint32_t)L_218) == ((uint32_t)L_219))))
+				{
+					goto IL_045f_1;
+				}
+			}
+
+IL_0414_1:
+			{
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_220 = V_22;
+				int32_t L_221 = L_220.___Knot;
+				V_23 = L_221;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_222 = V_22;
+				int32_t L_223 = L_222.___Spline;
+				int32_t L_224 = V_3;
+				bool L_225 = V_0;
+				if (!((int32_t)(((((int32_t)L_223) == ((int32_t)L_224))? 1 : 0)&(int32_t)L_225)))
+				{
+					goto IL_0434_1;
+				}
+			}
+			{
+				int32_t L_226 = V_23;
+				int32_t L_227 = V_8;
+				V_23 = ((int32_t)il2cpp_codegen_add(L_226, ((int32_t)il2cpp_codegen_subtract(L_227, 1))));
+			}
+
+IL_0434_1:
+			{
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_228 = V_22;
+				int32_t L_229 = L_228.___Spline;
+				int32_t L_230 = V_6;
+				if ((!(((uint32_t)L_229) == ((uint32_t)L_230))))
+				{
+					goto IL_044b_1;
+				}
+			}
+			{
+				bool L_231 = V_0;
+				if (L_231)
+				{
+					goto IL_044b_1;
+				}
+			}
+			{
+				int32_t L_232 = V_23;
+				int32_t L_233 = V_5;
+				V_23 = ((int32_t)il2cpp_codegen_add(L_232, ((int32_t)il2cpp_codegen_subtract(L_233, 1))));
+			}
+
+IL_044b_1:
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_234 = V_19;
+				int32_t L_235 = V_21;
+				int32_t L_236 = V_9;
+				int32_t L_237 = V_23;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_238;
+				memset((&L_238), 0, sizeof(L_238));
+				SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_238), L_236, L_237, NULL);
+				NullCheck(L_234);
+				List_1_set_Item_mA63CF9E8B5E2EF01FDD916F20047025D34064ABA(L_234, L_235, L_238, NULL);
+				goto IL_0488_1;
+			}
+
+IL_045f_1:
+			{
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_239 = V_22;
+				int32_t L_240 = L_239.___Spline;
+				int32_t L_241 = V_6;
+				if ((((int32_t)L_240) <= ((int32_t)L_241)))
+				{
+					goto IL_0488_1;
+				}
+			}
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_242 = V_19;
+				int32_t L_243 = V_21;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_244 = V_22;
+				int32_t L_245 = L_244.___Spline;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_246 = V_22;
+				int32_t L_247 = L_246.___Knot;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_248;
+				memset((&L_248), 0, sizeof(L_248));
+				SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_248), ((int32_t)il2cpp_codegen_subtract(L_245, 1)), L_247, NULL);
+				NullCheck(L_242);
+				List_1_set_Item_mA63CF9E8B5E2EF01FDD916F20047025D34064ABA(L_242, L_243, L_248, NULL);
+			}
+
+IL_0488_1:
+			{
+				int32_t L_249 = V_21;
+				V_21 = ((int32_t)il2cpp_codegen_add(L_249, 1));
+			}
+
+IL_048e_1:
+			{
+				int32_t L_250 = V_21;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_251 = V_19;
+				NullCheck(L_251);
+				int32_t L_252;
+				L_252 = List_1_get_Count_mE6A8F12587FEB3AFD9D8299A9A2912C0E5AA73AE_inline(L_251, NULL);
+				if ((((int32_t)L_250) < ((int32_t)L_252)))
+				{
+					goto IL_03f4_1;
+				}
+			}
+			{
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_253 = V_19;
+				NullCheck(L_253);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_254;
+				L_254 = List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E(L_253, 0, NULL);
+				V_20 = L_254;
+				V_24 = 1;
+				goto IL_04c2_1;
+			}
+
+IL_04ab_1:
+			{
+				RuntimeObject* L_255 = ___0_container;
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_256 = V_20;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_257 = V_19;
+				int32_t L_258 = V_24;
+				NullCheck(L_257);
+				SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_259;
+				L_259 = List_1_get_Item_m93CE9F8E2487EC42C500A132F455C0CFBB9D8C5E(L_257, L_258, NULL);
+				SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795(L_255, L_256, L_259, SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var);
+				int32_t L_260 = V_24;
+				V_24 = ((int32_t)il2cpp_codegen_add(L_260, 1));
+			}
+
+IL_04c2_1:
+			{
+				int32_t L_261 = V_24;
+				List_1_tDAE0FE35425CA41F38BC087208D35924CB854040* L_262 = V_19;
+				NullCheck(L_262);
+				int32_t L_263;
+				L_263 = List_1_get_Count_mE6A8F12587FEB3AFD9D8299A9A2912C0E5AA73AE_inline(L_262, NULL);
+				if ((((int32_t)L_261) < ((int32_t)L_263)))
+				{
+					goto IL_04ab_1;
+				}
+			}
+
+IL_04cd_1:
+			{
+				bool L_264;
+				L_264 = Enumerator_MoveNext_mC746B086DA24CA14F54B4F645C571565CD53DA91((&V_15), NULL);
+				if (L_264)
+				{
+					goto IL_03d6_1;
+				}
+			}
+			{
+				goto IL_04e9;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_04e9:
+	{
+		int32_t L_265 = V_9;
+		bool L_266 = V_0;
+		if (L_266)
+		{
+			G_B70_0 = L_265;
+			goto IL_04f6;
+		}
+		G_B69_0 = L_265;
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_267 = ___1_mainKnot;
+		int32_t L_268 = L_267.___Knot;
+		G_B71_0 = L_268;
+		G_B71_1 = G_B69_0;
+		goto IL_04fa;
+	}
+
+IL_04f6:
+	{
+		int32_t L_269 = V_8;
+		G_B71_0 = ((int32_t)il2cpp_codegen_subtract(L_269, 1));
+		G_B71_1 = G_B70_0;
+	}
+
+IL_04fa:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_270;
+		memset((&L_270), 0, sizeof(L_270));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_270), G_B71_1, G_B71_0, NULL);
+		return L_270;
+	}
+}
+// Method Definition Index: 88397
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F SplineUtility_DuplicateKnot_mB41751DD45F7BA7D33F021984532EB626538072E (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_originalKnot, int32_t ___2_targetIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_0 = NULL;
+	BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		RuntimeObject* L_0 = ___0_container;
+		NullCheck(L_0);
+		RuntimeObject* L_1;
+		L_1 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_0);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_2 = ___1_originalKnot;
+		int32_t L_3 = L_2.___Spline;
+		NullCheck(L_1);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_4;
+		L_4 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_1, L_3);
+		V_0 = L_4;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_5 = V_0;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_6 = ___1_originalKnot;
+		int32_t L_7 = L_6.___Knot;
+		NullCheck(L_5);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_8;
+		L_8 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_5, L_7, NULL);
+		V_1 = L_8;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_9 = V_0;
+		int32_t L_10 = ___2_targetIndex;
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_11 = V_1;
+		NullCheck(L_9);
+		Spline_Insert_mCD9F4A9B4C656167F7DC2C2D7C22FD01A671D0F1(L_9, L_10, L_11, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_12 = V_0;
+		int32_t L_13 = ___2_targetIndex;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_14 = V_0;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_15 = ___1_originalKnot;
+		int32_t L_16 = L_15.___Knot;
+		NullCheck(L_14);
+		int32_t L_17;
+		L_17 = Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6(L_14, L_16, NULL);
+		NullCheck(L_12);
+		Spline_SetTangentMode_mA5E280D4663CB87BD2BD26837AC7AFC07DC06B25(L_12, L_13, L_17, 1, NULL);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_18 = ___1_originalKnot;
+		int32_t L_19 = L_18.___Spline;
+		int32_t L_20 = ___2_targetIndex;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_21;
+		memset((&L_21), 0, sizeof(L_21));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_21), L_19, L_20, NULL);
+		return L_21;
+	}
+}
+// Method Definition Index: 88398
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineUtility_DuplicateSpline_m7CCE8113080EB6862B7313E74F68765EDF18D290 (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_fromKnot, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___2_toKnot, int32_t* ___3_newSplineIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_AddSpline_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m638B45BFAF9BA7B6EC1EB5A99F01DADAC5C21AF0_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_4 = NULL;
+	int32_t V_5 = 0;
+	RuntimeObject* V_6 = NULL;
+	{
+		int32_t* L_0 = ___3_newSplineIndex;
+		il2cpp_codegen_stind<int32_t>((int32_t*)L_0, (int32_t)(-1));
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = SplineKnotIndex_IsValid_mA84D202E2031DC11F51F9BA2E2935EEFFE6194D1((&___1_fromKnot), NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = SplineKnotIndex_IsValid_mA84D202E2031DC11F51F9BA2E2935EEFFE6194D1((&___2_toKnot), NULL);
+		if (L_2)
+		{
+			goto IL_0020;
+		}
+	}
+
+IL_0015:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_3 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC495867B14F1B5A70656C0C1B4869302CB4F528C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SplineUtility_DuplicateSpline_m7CCE8113080EB6862B7313E74F68765EDF18D290_RuntimeMethod_var)));
+	}
+
+IL_0020:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_4 = ___1_fromKnot;
+		int32_t L_5 = L_4.___Spline;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_6 = ___2_toKnot;
+		int32_t L_7 = L_6.___Spline;
+		if ((((int32_t)L_5) == ((int32_t)L_7)))
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF24ACA43D665B13729AD4D82E2B6ECB10500BA5E)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SplineUtility_DuplicateSpline_m7CCE8113080EB6862B7313E74F68765EDF18D290_RuntimeMethod_var)));
+	}
+
+IL_0039:
+	{
+		RuntimeObject* L_9 = ___0_container;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_10;
+		L_10 = SplineUtility_AddSpline_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m638B45BFAF9BA7B6EC1EB5A99F01DADAC5C21AF0(L_9, SplineUtility_AddSpline_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m638B45BFAF9BA7B6EC1EB5A99F01DADAC5C21AF0_RuntimeMethod_var);
+		V_0 = L_10;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_11 = ___1_fromKnot;
+		int32_t L_12 = L_11.___Knot;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_13 = ___2_toKnot;
+		int32_t L_14 = L_13.___Knot;
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_15;
+		L_15 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_12, L_14, NULL);
+		V_1 = L_15;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_16 = ___1_fromKnot;
+		int32_t L_17 = L_16.___Knot;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_18 = ___2_toKnot;
+		int32_t L_19 = L_18.___Knot;
+		int32_t L_20;
+		L_20 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_17, L_19, NULL);
+		V_2 = L_20;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_21 = ___1_fromKnot;
+		int32_t L_22 = L_21.___Spline;
+		V_3 = L_22;
+		RuntimeObject* L_23 = ___0_container;
+		NullCheck(L_23);
+		RuntimeObject* L_24;
+		L_24 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_23);
+		int32_t L_25 = V_3;
+		NullCheck(L_24);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_26;
+		L_26 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_24, L_25);
+		V_4 = L_26;
+		int32_t* L_27 = ___3_newSplineIndex;
+		RuntimeObject* L_28 = ___0_container;
+		NullCheck(L_28);
+		RuntimeObject* L_29;
+		L_29 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_28);
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var, L_29);
+		il2cpp_codegen_stind<int32_t>((int32_t*)L_27, (int32_t)((int32_t)il2cpp_codegen_subtract(L_30, 1)));
+		int32_t L_31 = V_1;
+		V_5 = L_31;
+		goto IL_00e0;
+	}
+
+IL_008d:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_32 = V_0;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_33 = V_4;
+		int32_t L_34 = V_5;
+		NullCheck(L_33);
+		BezierKnot_t528BE6DD984DC35E0953B14AF9DEAF7EEB692CD3 L_35;
+		L_35 = Spline_get_Item_mA0C0C35EC12F200181EC88C838B86CF79379774F(L_33, L_34, NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_36 = V_4;
+		int32_t L_37 = V_5;
+		NullCheck(L_36);
+		int32_t L_38;
+		L_38 = Spline_GetTangentMode_mDD3E69D7599CF42518E844AFD7B565BD597238A6(L_36, L_37, NULL);
+		NullCheck(L_32);
+		Spline_Add_mE9447E2111379DCF6BAF6A8343F13B2B1643AC23(L_32, L_35, L_38, NULL);
+		RuntimeObject* L_39 = ___0_container;
+		NullCheck(L_39);
+		KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* L_40;
+		L_40 = InterfaceFuncInvoker0< KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* >::Invoke(2, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_39);
+		int32_t L_41 = V_3;
+		int32_t L_42 = V_5;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_43;
+		memset((&L_43), 0, sizeof(L_43));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_43), L_41, L_42, NULL);
+		NullCheck(L_40);
+		bool L_44;
+		L_44 = KnotLinkCollection_TryGetKnotLinks_m3BB720E3EF49A6BF83E61B6058AF558D19929353(L_40, L_43, (&V_6), NULL);
+		if (!L_44)
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		RuntimeObject* L_45 = ___0_container;
+		NullCheck(L_45);
+		KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* L_46;
+		L_46 = InterfaceFuncInvoker0< KnotLinkCollection_t0B1102E401A9F014A6B8C0BF055C00083C9CB6B3* >::Invoke(2, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_45);
+		int32_t L_47 = V_3;
+		int32_t L_48 = V_5;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_49;
+		memset((&L_49), 0, sizeof(L_49));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_49), L_47, L_48, NULL);
+		int32_t* L_50 = ___3_newSplineIndex;
+		int32_t L_51 = il2cpp_codegen_ldind<int32_t, int32_t>(L_50);
+		int32_t L_52 = V_5;
+		int32_t L_53 = V_1;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_54;
+		memset((&L_54), 0, sizeof(L_54));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_54), L_51, ((int32_t)il2cpp_codegen_subtract(L_52, L_53)), NULL);
+		NullCheck(L_46);
+		KnotLinkCollection_Link_m0778DC1C651ADF32E6E087A9CE23C5AC416E4230(L_46, L_49, L_54, NULL);
+	}
+
+IL_00da:
+	{
+		int32_t L_55 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_55, 1));
+	}
+
+IL_00e0:
+	{
+		int32_t L_56 = V_5;
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_56) <= ((int32_t)L_57)))
+		{
+			goto IL_008d;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 88399
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F SplineUtility_SplitSplineOnKnot_m4355B04CDA84DDFD352158B98E9D7570FA6FEDD6 (RuntimeObject* ___0_container, SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F ___1_knotInfo, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit);
+	//<source_info:<no-source>:1>
+	Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* V_0 = NULL;
+	int32_t V_1 = 0;
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_0 = ___1_knotInfo;
+		int32_t L_1 = L_0.___Spline;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_2 = ___1_knotInfo;
+		int32_t L_3 = L_2.___Spline;
+		RuntimeObject* L_4 = ___0_container;
+		NullCheck(L_4);
+		RuntimeObject* L_5;
+		L_5 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_4);
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var, L_5);
+		if ((((int32_t)L_3) <= ((int32_t)L_6)))
+		{
+			goto IL_0037;
+		}
+	}
+
+IL_001c:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_7 = ___1_knotInfo;
+		int32_t L_8 = L_7.___Spline;
+		int32_t L_9 = L_8;
+		RuntimeObject* L_10 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_9);
+		String_t* L_11;
+		L_11 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral489397DAD948FDB4B0A4E4F468E7E2C6845A621A)), L_10, NULL);
+		IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* L_12 = (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var)));
+		IndexOutOfRangeException__ctor_mFD06819F05B815BE2D6E826D4E04F4C449D0A425(L_12, L_11, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SplineUtility_SplitSplineOnKnot_m4355B04CDA84DDFD352158B98E9D7570FA6FEDD6_RuntimeMethod_var)));
+	}
+
+IL_0037:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_13 = ___1_knotInfo;
+		int32_t L_14 = L_13.___Knot;
+		if ((((int32_t)L_14) < ((int32_t)0)))
+		{
+			goto IL_005e;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_15 = ___1_knotInfo;
+		int32_t L_16 = L_15.___Knot;
+		RuntimeObject* L_17 = ___0_container;
+		NullCheck(L_17);
+		RuntimeObject* L_18;
+		L_18 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_17);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_19 = ___1_knotInfo;
+		int32_t L_20 = L_19.___Spline;
+		NullCheck(L_18);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_21;
+		L_21 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_18, L_20);
+		NullCheck(L_21);
+		int32_t L_22;
+		L_22 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_21, NULL);
+		if ((((int32_t)L_16) <= ((int32_t)L_22)))
+		{
+			goto IL_0084;
+		}
+	}
+
+IL_005e:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_23 = ___1_knotInfo;
+		int32_t L_24 = L_23.___Knot;
+		int32_t L_25 = L_24;
+		RuntimeObject* L_26 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_25);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_27 = ___1_knotInfo;
+		int32_t L_28 = L_27.___Spline;
+		int32_t L_29 = L_28;
+		RuntimeObject* L_30 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_29);
+		String_t* L_31;
+		L_31 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral90863A27891D32438ECC6F17E03FAEC058225808)), L_26, L_30, NULL);
+		IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* L_32 = (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var)));
+		IndexOutOfRangeException__ctor_mFD06819F05B815BE2D6E826D4E04F4C449D0A425(L_32, L_31, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_32, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SplineUtility_SplitSplineOnKnot_m4355B04CDA84DDFD352158B98E9D7570FA6FEDD6_RuntimeMethod_var)));
+	}
+
+IL_0084:
+	{
+		RuntimeObject* L_33 = ___0_container;
+		NullCheck(L_33);
+		RuntimeObject* L_34;
+		L_34 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, ISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_il2cpp_TypeInfo_var, L_33);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_35 = ___1_knotInfo;
+		int32_t L_36 = L_35.___Spline;
+		NullCheck(L_34);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_37;
+		L_37 = InterfaceFuncInvoker1< Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*, int32_t >::Invoke(0, IReadOnlyList_1_tF8FC147ABE31658C80E40D8F91D3CBE564012A82_il2cpp_TypeInfo_var, L_34, L_36);
+		V_0 = L_37;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_38 = V_0;
+		NullCheck(L_38);
+		bool L_39;
+		L_39 = Spline_get_Closed_m7017D6D64D461D2AFAA4984D4266184FF8D8CD1A_inline(L_38, NULL);
+		if (!L_39)
+		{
+			goto IL_00d5;
+		}
+	}
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_40 = V_0;
+		NullCheck(L_40);
+		Spline_set_Closed_m0020DC57C5CCA06C08FE3E75B16291B1D970CBB3(L_40, (bool)0, NULL);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_41 = ___1_knotInfo;
+		int32_t L_42 = L_41.___Spline;
+		CHECKED_LOCAL_INIT(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_StaticInit,(SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&V_2), L_42, 0, NULL);
+		RuntimeObject* L_43 = ___0_container;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_44 = V_2;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_45 = V_0;
+		NullCheck(L_45);
+		int32_t L_46;
+		L_46 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_45, NULL);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_47;
+		L_47 = SplineUtility_DuplicateKnot_mB41751DD45F7BA7D33F021984532EB626538072E(L_43, L_44, L_46, NULL);
+		V_3 = L_47;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_48 = ___1_knotInfo;
+		int32_t L_49 = L_48.___Knot;
+		if (L_49)
+		{
+			goto IL_00cb;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_50 = V_2;
+		return L_50;
+	}
+
+IL_00cb:
+	{
+		RuntimeObject* L_51 = ___0_container;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_52 = V_2;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_53 = V_3;
+		SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795(L_51, L_52, L_53, SplineUtility_LinkKnots_TisISplineContainer_t91043E08DD454D77B12391B4AC07538B65C46F5D_m7B49CDF9FF604D83999C3CF0421ECE7EA6F15795_RuntimeMethod_var);
+		goto IL_00ef;
+	}
+
+IL_00d5:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_54 = ___1_knotInfo;
+		int32_t L_55 = L_54.___Knot;
+		if (!L_55)
+		{
+			goto IL_00ed;
+		}
+	}
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_56 = ___1_knotInfo;
+		int32_t L_57 = L_56.___Knot;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_58 = V_0;
+		NullCheck(L_58);
+		int32_t L_59;
+		L_59 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_58, NULL);
+		if ((!(((uint32_t)L_57) == ((uint32_t)((int32_t)il2cpp_codegen_subtract(L_59, 1))))))
+		{
+			goto IL_00ef;
+		}
+	}
+
+IL_00ed:
+	{
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_60 = ___1_knotInfo;
+		return L_60;
+	}
+
+IL_00ef:
+	{
+		RuntimeObject* L_61 = ___0_container;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_62 = ___1_knotInfo;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_63 = ___1_knotInfo;
+		int32_t L_64 = L_63.___Spline;
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_65 = V_0;
+		NullCheck(L_65);
+		int32_t L_66;
+		L_66 = Spline_get_Count_mFE728C6E6C081A89BB9286F36FA22DD728CA1AC5(L_65, NULL);
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_67;
+		memset((&L_67), 0, sizeof(L_67));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_67), L_64, ((int32_t)il2cpp_codegen_subtract(L_66, 1)), NULL);
+		SplineUtility_DuplicateSpline_m7CCE8113080EB6862B7313E74F68765EDF18D290(L_61, L_62, L_67, (&V_1), NULL);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_68 = V_0;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_69 = ___1_knotInfo;
+		int32_t L_70 = L_69.___Knot;
+		NullCheck(L_68);
+		Spline_Resize_m7ABFDA7B2A0B377777F10AC34E05FC729B0B2E0A(L_68, ((int32_t)il2cpp_codegen_add(L_70, 1)), NULL);
+		int32_t L_71 = V_1;
+		SplineKnotIndex_t534896C5AC577CB9B0E1D694808A2491D2EEE38F L_72;
+		memset((&L_72), 0, sizeof(L_72));
+		SplineKnotIndex__ctor_m5285C9FF855A849F46154817A5603BCA5AEEA89E((&L_72), L_71, 0, NULL);
+		return L_72;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88400
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Segment__ctor_m4C11441126261ECF07E724888C6CDBF9910BA73E (Segment_tF81BBE33BC27980C74F0C932FDEF867AAAB0A9BA* __this, float ___0_start, float ___1_length, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_start;
+		__this->___start = L_0;
+		float L_1 = ___1_length;
+		__this->___length = L_1;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88401
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LerpFloat_Interpolate_mC2250AFD96D606365D75EFCB2C7DBD1AD3316D12 (LerpFloat_t36E66F5EFB56E6BB70C522D3B8A32683E830EB97* __this, float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float L_3;
+		L_3 = math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  float LerpFloat_Interpolate_mC2250AFD96D606365D75EFCB2C7DBD1AD3316D12_AdjustorThunk (RuntimeObject* __this, float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	LerpFloat_t36E66F5EFB56E6BB70C522D3B8A32683E830EB97* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<LerpFloat_t36E66F5EFB56E6BB70C522D3B8A32683E830EB97>(__this);
+	float _returnValue;
+	_returnValue = LerpFloat_Interpolate_mC2250AFD96D606365D75EFCB2C7DBD1AD3316D12(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88402
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 LerpFloat2_Interpolate_m55250BBC2B984D7F337DFB5064DE1EDF528959B7 (LerpFloat2_t221FBE12E370358AFC1B0FC55B1918CC153A2411* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_a;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3;
+		L_3 = math_lerp_mE1C04E52FE6B635A83114ADB5B139E78CE21AB8A_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 LerpFloat2_Interpolate_m55250BBC2B984D7F337DFB5064DE1EDF528959B7_AdjustorThunk (RuntimeObject* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	LerpFloat2_t221FBE12E370358AFC1B0FC55B1918CC153A2411* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<LerpFloat2_t221FBE12E370358AFC1B0FC55B1918CC153A2411>(__this);
+	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 _returnValue;
+	_returnValue = LerpFloat2_Interpolate_m55250BBC2B984D7F337DFB5064DE1EDF528959B7(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88403
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E LerpFloat3_Interpolate_m3A01FB6713F3F1BD2DE6270154E2D81BCBB7F842 (LerpFloat3_tCCA43E34B7F39C2AB192C65F097082025E37BEDC* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = math_lerp_mC44143852AACD99C79CE0F74CCAA482818913B67_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  float3_t7600B73F092B37F484B12910A5269F30C778D31E LerpFloat3_Interpolate_m3A01FB6713F3F1BD2DE6270154E2D81BCBB7F842_AdjustorThunk (RuntimeObject* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	LerpFloat3_tCCA43E34B7F39C2AB192C65F097082025E37BEDC* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<LerpFloat3_tCCA43E34B7F39C2AB192C65F097082025E37BEDC>(__this);
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E _returnValue;
+	_returnValue = LerpFloat3_Interpolate_m3A01FB6713F3F1BD2DE6270154E2D81BCBB7F842(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88404
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 LerpFloat4_Interpolate_mEEFD64E1996294E38096A11A004B2F1F9346FD5A (LerpFloat4_t61DBD58E4B00CD8F74E8A4A98E520D2B98D570D1* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_a;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3;
+		L_3 = math_lerp_mBC69C2BA9C26F6D403D71F9BEA8525B85E3F488F_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  float4_t545A994996126766890C1F28B43EA823F2410190 LerpFloat4_Interpolate_mEEFD64E1996294E38096A11A004B2F1F9346FD5A_AdjustorThunk (RuntimeObject* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	LerpFloat4_t61DBD58E4B00CD8F74E8A4A98E520D2B98D570D1* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<LerpFloat4_t61DBD58E4B00CD8F74E8A4A98E520D2B98D570D1>(__this);
+	float4_t545A994996126766890C1F28B43EA823F2410190 _returnValue;
+	_returnValue = LerpFloat4_Interpolate_mEEFD64E1996294E38096A11A004B2F1F9346FD5A(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88405
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SlerpFloat2_Interpolate_mE95216BBDD026050B471EA28F1A0874DDFCE7C03 (SlerpFloat2_tD850DFF059890E64012F2EA55C6BB2F4DAD82A59* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_a;
+		float L_3 = L_2.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_4), L_1, L_3, (0.0f), NULL);
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_5 = ___1_b;
+		float L_6 = L_5.___x;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7 = ___1_b;
+		float L_8 = L_7.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), L_6, L_8, (0.0f), NULL);
+		float L_10 = ___2_t;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline(L_4, L_9, L_10, NULL);
+		V_0 = L_11;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		float L_13 = L_12.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_0;
+		float L_15 = L_14.___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_16), L_13, L_15, NULL);
+		return L_16;
+	}
+}
+IL2CPP_EXTERN_C  float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SlerpFloat2_Interpolate_mE95216BBDD026050B471EA28F1A0874DDFCE7C03_AdjustorThunk (RuntimeObject* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SlerpFloat2_tD850DFF059890E64012F2EA55C6BB2F4DAD82A59* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SlerpFloat2_tD850DFF059890E64012F2EA55C6BB2F4DAD82A59>(__this);
+	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 _returnValue;
+	_returnValue = SlerpFloat2_Interpolate_mE95216BBDD026050B471EA28F1A0874DDFCE7C03(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88406
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SlerpFloat3_Interpolate_mB13949FAD0B7548D3484CEABFC842A74B64280C3 (SlerpFloat3_t0A16796B1CE2E9262461FFA7A583C946A6889768* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_a;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline(L_0, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_b;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline(L_2, NULL);
+		float L_4 = ___2_t;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline(L_1, L_3, L_4, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		L_6 = Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline(L_5, NULL);
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  float3_t7600B73F092B37F484B12910A5269F30C778D31E SlerpFloat3_Interpolate_mB13949FAD0B7548D3484CEABFC842A74B64280C3_AdjustorThunk (RuntimeObject* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SlerpFloat3_t0A16796B1CE2E9262461FFA7A583C946A6889768* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SlerpFloat3_t0A16796B1CE2E9262461FFA7A583C946A6889768>(__this);
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E _returnValue;
+	_returnValue = SlerpFloat3_Interpolate_mB13949FAD0B7548D3484CEABFC842A74B64280C3(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88407
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA LerpQuaternion_Interpolate_mAFA296C78A74732829C68516AF5EBC232AF6F9FB (LerpQuaternion_t7834B2B3E83499952DC596CABDCCD205CC3F8332* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_a;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1 = ___1_b;
+		float L_2 = ___2_t;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_3;
+		L_3 = math_nlerp_m3C889F024BF2243BBA5BD5E9F55F74D1E8B25BB9_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA LerpQuaternion_Interpolate_mAFA296C78A74732829C68516AF5EBC232AF6F9FB_AdjustorThunk (RuntimeObject* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	LerpQuaternion_t7834B2B3E83499952DC596CABDCCD205CC3F8332* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<LerpQuaternion_t7834B2B3E83499952DC596CABDCCD205CC3F8332>(__this);
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA _returnValue;
+	_returnValue = LerpQuaternion_Interpolate_mAFA296C78A74732829C68516AF5EBC232AF6F9FB(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88408
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F LerpColor_Interpolate_mFC4EBE7D430EBD12B25E1B31C3AE20C0C21B45C2 (LerpColor_t0DEF8745A41AF4B9E732EBD61C647B45DAF5C9C5* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = ___0_a;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___1_b;
+		float L_2 = ___2_t;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_3;
+		L_3 = Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  Color_tD001788D726C3A7F1379BEED0260B9591F440C1F LerpColor_Interpolate_mFC4EBE7D430EBD12B25E1B31C3AE20C0C21B45C2_AdjustorThunk (RuntimeObject* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	LerpColor_t0DEF8745A41AF4B9E732EBD61C647B45DAF5C9C5* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<LerpColor_t0DEF8745A41AF4B9E732EBD61C647B45DAF5C9C5>(__this);
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F _returnValue;
+	_returnValue = LerpColor_Interpolate_mFC4EBE7D430EBD12B25E1B31C3AE20C0C21B45C2(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88409
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SmoothStepFloat_Interpolate_m6FFF88FAB79A8A4C40E23A8F88E92236370558D0 (SmoothStepFloat_t7E2FE9AA34EEB25A266F6577DC3C975C7D9F46BE* __this, float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float L_3;
+		L_3 = math_smoothstep_m41BDC7C43EF4C9936E8BFDF663EE13588DD2BC09_inline((0.0f), (1.0f), L_2, NULL);
+		float L_4;
+		L_4 = math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE_inline(L_0, L_1, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C  float SmoothStepFloat_Interpolate_m6FFF88FAB79A8A4C40E23A8F88E92236370558D0_AdjustorThunk (RuntimeObject* __this, float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SmoothStepFloat_t7E2FE9AA34EEB25A266F6577DC3C975C7D9F46BE* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SmoothStepFloat_t7E2FE9AA34EEB25A266F6577DC3C975C7D9F46BE>(__this);
+	float _returnValue;
+	_returnValue = SmoothStepFloat_Interpolate_m6FFF88FAB79A8A4C40E23A8F88E92236370558D0(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88410
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SmoothStepFloat2_Interpolate_mC38DACD28F22459593A3EC358B705AE3205365A7 (SmoothStepFloat2_tF75BFC95A725BABAF6896BFE9B2B37D235DAB50F* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_a;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float L_3;
+		L_3 = math_smoothstep_m41BDC7C43EF4C9936E8BFDF663EE13588DD2BC09_inline((0.0f), (1.0f), L_2, NULL);
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4;
+		L_4 = math_lerp_mE1C04E52FE6B635A83114ADB5B139E78CE21AB8A_inline(L_0, L_1, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C  float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SmoothStepFloat2_Interpolate_mC38DACD28F22459593A3EC358B705AE3205365A7_AdjustorThunk (RuntimeObject* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SmoothStepFloat2_tF75BFC95A725BABAF6896BFE9B2B37D235DAB50F* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SmoothStepFloat2_tF75BFC95A725BABAF6896BFE9B2B37D235DAB50F>(__this);
+	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 _returnValue;
+	_returnValue = SmoothStepFloat2_Interpolate_mC38DACD28F22459593A3EC358B705AE3205365A7(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88411
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E SmoothStepFloat3_Interpolate_mACBA790B08005BB1104BFB6846293C0E7918C66C (SmoothStepFloat3_t31D8E995A00507A076FB6E44D6A2FD8FF39FCED8* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_a;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float L_3;
+		L_3 = math_smoothstep_m41BDC7C43EF4C9936E8BFDF663EE13588DD2BC09_inline((0.0f), (1.0f), L_2, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = math_lerp_mC44143852AACD99C79CE0F74CCAA482818913B67_inline(L_0, L_1, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C  float3_t7600B73F092B37F484B12910A5269F30C778D31E SmoothStepFloat3_Interpolate_mACBA790B08005BB1104BFB6846293C0E7918C66C_AdjustorThunk (RuntimeObject* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SmoothStepFloat3_t31D8E995A00507A076FB6E44D6A2FD8FF39FCED8* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SmoothStepFloat3_t31D8E995A00507A076FB6E44D6A2FD8FF39FCED8>(__this);
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E _returnValue;
+	_returnValue = SmoothStepFloat3_Interpolate_mACBA790B08005BB1104BFB6846293C0E7918C66C(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88412
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 SmoothStepFloat4_Interpolate_mFF86E473FA9CA39624330F95FB6D91FE26313B1B (SmoothStepFloat4_t2EBE4A996AEAA9283C348DC659DF14DE6AF239A1* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_a;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_b;
+		float L_2 = ___2_t;
+		float L_3;
+		L_3 = math_smoothstep_m41BDC7C43EF4C9936E8BFDF663EE13588DD2BC09_inline((0.0f), (1.0f), L_2, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		L_4 = math_lerp_mBC69C2BA9C26F6D403D71F9BEA8525B85E3F488F_inline(L_0, L_1, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C  float4_t545A994996126766890C1F28B43EA823F2410190 SmoothStepFloat4_Interpolate_mFF86E473FA9CA39624330F95FB6D91FE26313B1B_AdjustorThunk (RuntimeObject* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SmoothStepFloat4_t2EBE4A996AEAA9283C348DC659DF14DE6AF239A1* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SmoothStepFloat4_t2EBE4A996AEAA9283C348DC659DF14DE6AF239A1>(__this);
+	float4_t545A994996126766890C1F28B43EA823F2410190 _returnValue;
+	_returnValue = SmoothStepFloat4_Interpolate_mFF86E473FA9CA39624330F95FB6D91FE26313B1B(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88413
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA SlerpQuaternion_Interpolate_m698A01EC6CFEB35A9887D6CB3F30332807CC9141 (SlerpQuaternion_tB7CE0D1A2196A0FB4628B7F031041CF711268E71* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_a;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1 = ___1_b;
+		float L_2 = ___2_t;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_3;
+		L_3 = math_slerp_mFD223CD2E759A62F90EDFBDC2DE58884F4FF225D_inline(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA SlerpQuaternion_Interpolate_m698A01EC6CFEB35A9887D6CB3F30332807CC9141_AdjustorThunk (RuntimeObject* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, float ___2_t, const RuntimeMethod* method)
+{
+	SlerpQuaternion_tB7CE0D1A2196A0FB4628B7F031041CF711268E71* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<SlerpQuaternion_tB7CE0D1A2196A0FB4628B7F031041CF711268E71>(__this);
+	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA _returnValue;
+	_returnValue = SlerpQuaternion_Interpolate_m698A01EC6CFEB35A9887D6CB3F30332807CC9141(_thisAdjusted, ___0_a, ___1_b, ___2_t, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88414
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ShapeTypeUtility_GetShapeType_m03A8CD174922FF775E14CBB1C59808201643FC21 (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		if (((Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F*)IsInstSealed((RuntimeObject*)L_0, Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		RuntimeObject* L_1 = ___0_obj;
+		if (((Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B*)IsInstSealed((RuntimeObject*)L_1, Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		RuntimeObject* L_2 = ___0_obj;
+		if (((Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023*)IsInstSealed((RuntimeObject*)L_2, Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var)))
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		RuntimeObject* L_3 = ___0_obj;
+		if (((SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14*)IsInstClass((RuntimeObject*)L_3, SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14_il2cpp_TypeInfo_var)))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		goto IL_0032;
+	}
+
+IL_0022:
+	{
+		V_0 = 0;
+		goto IL_0042;
+	}
+
+IL_0026:
+	{
+		V_0 = 1;
+		goto IL_0042;
+	}
+
+IL_002a:
+	{
+		V_0 = 2;
+		goto IL_0042;
+	}
+
+IL_002e:
+	{
+		V_0 = 3;
+		goto IL_0042;
+	}
+
+IL_0032:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral754EE5E30B26C96FDE86BAAFF7C58E0A974C96E6)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral690BF02630AC0BD6AA6BD08D2C36A28E1FC54F3E)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ShapeTypeUtility_GetShapeType_m03A8CD174922FF775E14CBB1C59808201643FC21_RuntimeMethod_var)));
+	}
+
+IL_0042:
+	{
+		int32_t L_5 = V_0;
+		return L_5;
+	}
+}
+// Method Definition Index: 88415
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ShapeTypeUtility_CreateShape_mAD9E4488CB4C12677763A23646AD4BFD0E038299 (int32_t ___0_type, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	RuntimeObject* V_0 = NULL;
+	{
+		int32_t L_0 = ___0_type;
+		switch (L_0)
+		{
+			case 0:
+			{
+				goto IL_0030;
+			}
+			case 1:
+			{
+				goto IL_0018;
+			}
+			case 2:
+			{
+				goto IL_0020;
+			}
+			case 3:
+			{
+				goto IL_0028;
+			}
+		}
+	}
+	{
+		goto IL_0038;
+	}
+
+IL_0018:
+	{
+		Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B* L_1 = (Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B*)il2cpp_codegen_object_new(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var);
+		Square__ctor_m6EF9B5E789460A037B5210DD2FECDA837F128252(L_1, NULL);
+		V_0 = L_1;
+		goto IL_0043;
+	}
+
+IL_0020:
+	{
+		Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023* L_2 = (Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023*)il2cpp_codegen_object_new(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var);
+		Road__ctor_mF275AE081F20F6654BF0FA9FA70C0F849015D828(L_2, NULL);
+		V_0 = L_2;
+		goto IL_0043;
+	}
+
+IL_0028:
+	{
+		SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* L_3 = (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14*)il2cpp_codegen_object_new(SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14_il2cpp_TypeInfo_var);
+		SplineShape__ctor_mA8464A28AC3451B22C99F65A9FF4F54EAD51F02B(L_3, NULL);
+		V_0 = L_3;
+		goto IL_0043;
+	}
+
+IL_0030:
+	{
+		Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* L_4 = (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F*)il2cpp_codegen_object_new(Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F_il2cpp_TypeInfo_var);
+		Circle__ctor_mAFEBAFCF3FD4424A2C457ED7A88D8D8F77D8EAAE(L_4, NULL);
+		V_0 = L_4;
+		goto IL_0043;
+	}
+
+IL_0038:
+	{
+		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_5 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
+		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ShapeTypeUtility_CreateShape_mAD9E4488CB4C12677763A23646AD4BFD0E038299_RuntimeMethod_var)));
+	}
+
+IL_0043:
+	{
+		RuntimeObject* L_6 = V_0;
+		return L_6;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88416
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Circle_Setup_m8C9C5898AF81B791BFEC2A2E5B9DF22EE4717F99 (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, RuntimeObject* ___0_path, int32_t ___1_segmentCount, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0;
+		L_0 = Circle_get_SideCount_m1B188AA8B4C84C094F4790BA715F6A7F533E3267_inline(__this, NULL);
+		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
+		float L_2;
+		L_2 = math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline(((float)((360.0f)/L_1)), NULL);
+		__this->___m_Rads = L_2;
+		return;
+	}
+}
+// Method Definition Index: 88417
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 Circle_GetPosition_mD871852E4F818A3FFDD232FC04395EF02A2C3038 (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, float ___0_t, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___1_index;
+		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
+		float L_2 = __this->___m_Rads;
+		float L_3;
+		L_3 = math_cos_m1C1646929703A1117C6F16968FFD9C180BDCE977_inline(((float)il2cpp_codegen_multiply(L_1, L_2)), NULL);
+		int32_t L_4 = ___1_index;
+		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
+		float L_6 = __this->___m_Rads;
+		float L_7;
+		L_7 = math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline(((float)il2cpp_codegen_multiply(L_5, L_6)), NULL);
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_8), L_3, L_7, NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 88418
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Circle_get_SideCount_m1B188AA8B4C84C094F4790BA715F6A7F533E3267 (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Sides;
+		return L_0;
+	}
+}
+// Method Definition Index: 88419
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Circle_set_SideCount_m3214FD7CCCC03A0F1F3AF5BD3F34622D2F44B7F7 (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_value;
+		__this->___m_Sides = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88420
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Circle__ctor_mAFEBAFCF3FD4424A2C457ED7A88D8D8F77D8EAAE (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		__this->___m_Sides = 8;
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88421
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Square_get_SideCount_m94455ACC00F502ABAA36398767C4A9786CAF9729 (Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return 4;
+	}
+}
+// Method Definition Index: 88422
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 Square_GetPosition_m87254B902727E2D40EBE7548FCE8730DDEBF9362 (Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B* __this, float ___0_t, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		CHECKED_LOCAL_INIT(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_StaticInit,(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_0 = ((Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_StaticFields*)il2cpp_codegen_static_fields_for(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var))->___k_Sides;
+		int32_t L_1 = ___1_index;
+		NullCheck(L_0);
+		int32_t L_2 = L_1;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		return L_3;
+	}
+}
+// Method Definition Index: 88423
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Square__ctor_m6EF9B5E789460A037B5210DD2FECDA837F128252 (Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88424
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Square__cctor_m5F37110D420B0DACE45AC1F92E5FD59F1659C038 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_0 = (float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350*)(float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350*)SZArrayNew(float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350_il2cpp_TypeInfo_var, (uint32_t)4);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_1 = L_0;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), (-0.5f), (-0.5f), NULL);
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_2);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_3 = L_1;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_4), (0.5f), (-0.5f), NULL);
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_4);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_5 = L_3;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_6), (0.5f), (0.5f), NULL);
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(2), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_6);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_7 = L_5;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_8), (-0.5f), (0.5f), NULL);
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(3), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_8);
+		((Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_StaticFields*)il2cpp_codegen_static_fields_for(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var))->___k_Sides = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&((Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_StaticFields*)il2cpp_codegen_static_fields_for(Square_t98DAE902E2D4E375913A9897B36B282B6AED3E0B_il2cpp_TypeInfo_var))->___k_Sides), (void*)L_7);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88425
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Road_get_SideCount_m11D73AFFF602D2964053C946EDCFC89AC270BC3A (Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		return 3;
+	}
+}
+// Method Definition Index: 88426
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 Road_GetPosition_mFE2E867FB537EBAEECAAB3945FFAEF6CCDBD3502 (Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023* __this, float ___0_t, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		CHECKED_LOCAL_INIT(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_StaticInit,(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_0 = ((Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_StaticFields*)il2cpp_codegen_static_fields_for(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var))->___k_Sides;
+		int32_t L_1 = ___1_index;
+		NullCheck(L_0);
+		int32_t L_2 = ((int32_t)il2cpp_codegen_subtract(3, L_1));
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		return L_3;
+	}
+}
+// Method Definition Index: 88427
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Road__ctor_mF275AE081F20F6654BF0FA9FA70C0F849015D828 (Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 88428
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Road__cctor_mB00F46ACD2430932D577237AE212FAFD9C87C79F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_0 = (float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350*)(float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350*)SZArrayNew(float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350_il2cpp_TypeInfo_var, (uint32_t)4);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_1 = L_0;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), (-0.600000024f), (-0.100000001f), NULL);
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_2);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_3 = L_1;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_4), (-0.5f), (0.0f), NULL);
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_4);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_5 = L_3;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_6), (0.5f), (0.0f), NULL);
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(2), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_6);
+		float2U5BU5D_t7F04848FC796653244477DC40830B0A39D67D350* L_7 = L_5;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_8), (0.600000024f), (-0.100000001f), NULL);
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(3), (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5)L_8);
+		((Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_StaticFields*)il2cpp_codegen_static_fields_for(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var))->___k_Sides = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&((Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_StaticFields*)il2cpp_codegen_static_fields_for(Road_t13EC8F092068BCBB8228DC8D5B90B0E11FEDC023_il2cpp_TypeInfo_var))->___k_Sides), (void*)L_7);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88429
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineShape_get_SideCount_m326D8B3CB3547CB2747CEA62775C43A91427DC25 (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_SideCount;
+		return L_0;
+	}
+}
+// Method Definition Index: 88430
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineShape_set_SideCount_mE72011B7AEBF952132889DD52D0E6335BA36ED5F (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_value;
+		__this->___m_SideCount = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88431
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* SplineShape_get_SplineContainer_m2F9F4E00AB1DAEA059E3DCEB8AF25264096006BB (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_0 = __this->___m_Template;
+		return L_0;
+	}
+}
+// Method Definition Index: 88432
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineShape_set_SplineContainer_mC961B4ECADE6261C7E64A3D5F4648EBA422EA9C3 (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_0 = ___0_value;
+		__this->___m_Template = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Template), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 88433
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SplineShape_get_SplineIndex_m2AB8A4BA64176697CB42E9BC016DE8648B180A81 (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_SplineIndex;
+		return L_0;
+	}
+}
+// Method Definition Index: 88434
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineShape_set_SplineIndex_m46055C644FE378BB2BD20705572EEEB7AB936B9B (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_value;
+		int32_t L_1;
+		L_1 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(0, L_0, NULL);
+		__this->___m_SplineIndex = L_1;
+		return;
+	}
+}
+// Method Definition Index: 88435
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* SplineShape_get_Spline_m0771F2A75FC03C27A0A4BD91774574ED36BEB2B2 (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_0 = __this->___m_Template;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		return (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76*)NULL;
+	}
+
+IL_0010:
+	{
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_2 = __this->___m_Template;
+		int32_t L_3 = __this->___m_SplineIndex;
+		SplineContainer_tAECC806D113206A324BE2A88A3ADC06F19E9140A* L_4 = __this->___m_Template;
+		NullCheck(L_4);
+		RuntimeObject* L_5;
+		L_5 = SplineContainer_get_Splines_m436AE59D526EC597F3EC8F0B0454F9A64EEF7F77(L_4, NULL);
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t53687EAEC758FB155F62834C430F3BD53157217B_il2cpp_TypeInfo_var, L_5);
+		NullCheck(L_2);
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_7;
+		L_7 = SplineContainer_get_Item_m18C3254B90E943F8ED7FEFA4DB78679AFC51FB9F(L_2, ((int32_t)(L_3%L_6)), NULL);
+		return L_7;
+	}
+}
+// Method Definition Index: 88436
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 SplineShape_GetPosition_m8336660BFCB013AC9E8A526DACCE0FAFF95A9004 (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, float ___0_t, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_1 = 0;
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_0;
+		L_0 = SplineShape_get_Spline_m0771F2A75FC03C27A0A4BD91774574ED36BEB2B2(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1;
+		L_1 = float2_op_Implicit_mC812973B019A310C9A90BAC0C4A7992A62C97D8D_inline((0.0f), NULL);
+		return L_1;
+	}
+
+IL_0013:
+	{
+		float L_2 = ___0_t;
+		if ((!(((float)L_2) == ((float)(1.0f)))))
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		___0_t = (0.999899983f);
+		goto IL_0033;
+	}
+
+IL_0024:
+	{
+		float L_3 = ___0_t;
+		if ((!(((float)L_3) == ((float)(0.0f)))))
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		___0_t = (9.99999975E-05f);
+	}
+
+IL_0033:
+	{
+		int32_t L_4 = __this->___m_Axis;
+		V_1 = L_4;
+		int32_t L_5 = V_1;
+		switch (L_5)
+		{
+			case 0:
+			{
+				goto IL_004e;
+			}
+			case 1:
+			{
+				goto IL_006b;
+			}
+			case 2:
+			{
+				goto IL_0088;
+			}
+		}
+	}
+	{
+		goto IL_00a5;
+	}
+
+IL_004e:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_6;
+		L_6 = SplineShape_get_Spline_m0771F2A75FC03C27A0A4BD91774574ED36BEB2B2(__this, NULL);
+		float L_7 = ___0_t;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
+		L_8 = SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054(L_6, ((float)il2cpp_codegen_subtract((1.0f), L_7)), SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		V_2 = L_8;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9;
+		L_9 = float3_get_zy_m72FF45B774E95B5AF4B1470F2112DCA75D40DAEB_inline((&V_2), NULL);
+		V_0 = L_9;
+		goto IL_00ab;
+	}
+
+IL_006b:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_10;
+		L_10 = SplineShape_get_Spline_m0771F2A75FC03C27A0A4BD91774574ED36BEB2B2(__this, NULL);
+		float L_11 = ___0_t;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		L_12 = SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054(L_10, ((float)il2cpp_codegen_subtract((1.0f), L_11)), SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		V_2 = L_12;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_13;
+		L_13 = float3_get_xz_m9B656C9FCF618A2B09E3F862806217B1FD49322D_inline((&V_2), NULL);
+		V_0 = L_13;
+		goto IL_00ab;
+	}
+
+IL_0088:
+	{
+		Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* L_14;
+		L_14 = SplineShape_get_Spline_m0771F2A75FC03C27A0A4BD91774574ED36BEB2B2(__this, NULL);
+		float L_15 = ___0_t;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16;
+		L_16 = SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054(L_14, ((float)il2cpp_codegen_subtract((1.0f), L_15)), SplineUtility_EvaluatePosition_TisSpline_tD349F2899F32C08E5590738A6C7A7C17FADFED76_m0B7805D2240A0D6CA9324AC24D4791AFD5F1B054_RuntimeMethod_var);
+		V_2 = L_16;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_17;
+		L_17 = float3_get_xy_m7CA762E4D0DDBD1E1B95DD701DAAFDE04DC4A905_inline((&V_2), NULL);
+		V_0 = L_17;
+		goto IL_00ab;
+	}
+
+IL_00a5:
+	{
+		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_18 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
+		ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9(L_18, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_18, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SplineShape_GetPosition_m8336660BFCB013AC9E8A526DACCE0FAFF95A9004_RuntimeMethod_var)));
+	}
+
+IL_00ab:
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_19 = V_0;
+		return L_19;
+	}
+}
+// Method Definition Index: 88437
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SplineShape__ctor_mA8464A28AC3451B22C99F65A9FF4F54EAD51F02B (SplineShape_t973414BCCBC520AB52C597367EA21E46C7D53F14* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		__this->___m_SideCount = ((int32_t)12);
+		__this->___m_Axis = 1;
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 43398
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 43427
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 43523
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 43420
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		double L_6 = (il2cpp_codegen_conv<double,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5)))),NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_7;
+		L_7 = sqrt(L_6);
+		float L_8 = (il2cpp_codegen_conv<float,double,double,false,false>(L_7,NULL));
+		return L_8;
+	}
+}
+// Method Definition Index: 96118
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_12), ((float)il2cpp_codegen_subtract(L_1, L_3)), ((float)il2cpp_codegen_subtract(L_5, L_7)), ((float)il2cpp_codegen_subtract(L_9, L_11)), NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 95962
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
+		L_1 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&___1_y), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
+		L_2 = float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline(L_0, L_1, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&___0_x), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___1_y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline(L_3, L_4, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		L_6 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_2, L_5, NULL);
+		V_0 = L_6;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7;
+		L_7 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&V_0), NULL);
+		return L_7;
+	}
+}
+// Method Definition Index: 95919
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
+		float L_1 = L_0.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
+		float L_3 = L_2.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_x;
+		float L_5 = L_4.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___1_y;
+		float L_7 = L_6.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = ___0_x;
+		float L_9 = L_8.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___1_y;
+		float L_11 = L_10.___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
+	}
+}
+// Method Definition Index: 95912
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_saturate_m1F6367213DC93C866B8B2244B17F23968FF1AED6_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1;
+		L_1 = math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline(L_0, (0.0f), (1.0f), NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 96115
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_rhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___0_lhs;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_rhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___0_lhs;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_rhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_9), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 96117
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_12), ((float)il2cpp_codegen_add(L_1, L_3)), ((float)il2cpp_codegen_add(L_5, L_7)), ((float)il2cpp_codegen_add(L_9, L_11)), NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 95950
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
+		float L_2;
+		L_2 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_0, L_1, NULL);
+		float L_3;
+		L_3 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 96112
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Implicit_m040FCA97192E8ACF8DC585AE73FAD82D9685F066_inline (float ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_v;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		float3__ctor_m9346B33351E0DE85999821E4873657FAB6A4CC5D_inline((&L_1), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 95974
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_select_mEF61E83E746E30CB99DEE447C8CE6604F3F0A924_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_falseValue, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_trueValue, bool ___2_test, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = ___2_test;
+		if (L_0)
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_falseValue;
+		return L_1;
+	}
+
+IL_0005:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_trueValue;
+		return L_2;
+	}
+}
+// Method Definition Index: 95908
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline (float ___0_valueToClamp, float ___1_lowerBound, float ___2_upperBound, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___1_lowerBound;
+		float L_1 = ___2_upperBound;
+		float L_2 = ___0_valueToClamp;
+		float L_3;
+		L_3 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_1, L_2, NULL);
+		float L_4;
+		L_4 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_0, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 95942
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
+		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_3;
+		L_3 = sqrt(L_2);
+		float L_4 = (il2cpp_codegen_conv<float,double,double,false,false>(L_3,NULL));
+		return L_4;
+	}
+}
+// Method Definition Index: 88241
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_position_mC88BF60A3235848A2F5014D8F0D0E87202440DAE_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___U3CpositionU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88242
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VertexData_set_position_mF2A410115F8D57AB53DEA3C75685BF88CD96089D_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___U3CpositionU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88243
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 VertexData_get_normal_m7694BE344AEDDC46B2766CFC02C1F506466A5EB5_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___U3CnormalU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88244
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VertexData_set_normal_m71EC0858D9FD213A6619C6F969C03F293EA23187_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___U3CnormalU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88245
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 VertexData_get_texture_mE696CCAD7AD2A7F4A94448A4DA0780EEB75BC700_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CtextureU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88246
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VertexData_set_texture_m40C9D62DEC80DA23C7092789CA3F8864E11F6D29_inline (VertexData_t9609CD4061F91BDB6ADF04CA0AB8994396247B23* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
+		__this->___U3CtextureU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88280
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Count_m71E1A150F7E1896F91C2CE285E2CB86473D675A4_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Count;
+		return L_0;
+	}
+}
+// Method Definition Index: 95892
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_x;
+		int32_t L_1 = ___1_y;
+		if ((((int32_t)L_0) > ((int32_t)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		int32_t L_2 = ___1_y;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		int32_t L_3 = ___0_x;
+		return L_3;
+	}
+}
+// Method Definition Index: 95913
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_abs_m60792D8BFB76DDDECDF8445E2DA227F0A9F5FD51_inline (int32_t ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_x;
+		int32_t L_1 = ___0_x;
+		int32_t L_2;
+		L_2 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(((-L_0)), L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 88282
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Direction_mB267FF0827A7AB70131F2C98301A4DBD6E8D0A1C_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Direction;
+		return L_0;
+	}
+}
+// Method Definition Index: 88277
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineRange_get_Start_m85D0F4480493D66E109CFDC0DC2867B796DA23B3_inline (SplineRange_tCB51EBCFA5858BB48FEC33EF009AA4E0B75772B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Start;
+		return L_0;
+	}
+}
+// Method Definition Index: 95883
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = ___0_x;
+		int32_t L_1 = ___1_y;
+		if ((((int32_t)L_0) < ((int32_t)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		int32_t L_2 = ___1_y;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		int32_t L_3 = ___0_x;
+		return L_3;
+	}
+}
+// Method Definition Index: 96116
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline (float ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_lhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_rhs;
+		float L_2 = L_1.___x;
+		float L_3 = ___0_lhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___1_rhs;
+		float L_5 = L_4.___y;
+		float L_6 = ___0_lhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = ___1_rhs;
+		float L_8 = L_7.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_9), ((float)il2cpp_codegen_multiply(L_0, L_2)), ((float)il2cpp_codegen_multiply(L_3, L_5)), ((float)il2cpp_codegen_multiply(L_6, L_8)), NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 95886
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___1_y;
+		bool L_1;
+		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		float L_2 = ___0_x;
+		float L_3 = ___1_y;
+		if ((((float)L_2) < ((float)L_3)))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		float L_4 = ___1_y;
+		return L_4;
+	}
+
+IL_000e:
+	{
+		float L_5 = ___0_x;
+		return L_5;
+	}
+}
+// Method Definition Index: 95897
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___1_y;
+		bool L_1;
+		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		float L_2 = ___0_x;
+		float L_3 = ___1_y;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		float L_4 = ___1_y;
+		return L_4;
+	}
+
+IL_000e:
+	{
+		float L_5 = ___0_x;
+		return L_5;
+	}
+}
+// Method Definition Index: 95930
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_floor_mA14E7C30508D82A8766C2C6EC71948DA38E20EC4_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
+		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_3;
+		L_3 = floor(L_2);
+		float L_4 = (il2cpp_codegen_conv<float,double,double,false,false>(L_3,NULL));
+		return L_4;
+	}
+}
+// Method Definition Index: 96119
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_rhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___0_lhs;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_rhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___0_lhs;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_rhs;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_9), ((float)(L_1/L_2)), ((float)(L_4/L_5)), ((float)(L_7/L_8)), NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 96018
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_inverse_m8305E4E7E64CA25699FB81534CA2CFFE4E760B81_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
+		V_0 = L_1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = V_0;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = V_0;
+		float L_4;
+		L_4 = math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline(L_2, L_3, NULL);
+		float L_5;
+		L_5 = math_rcp_mEDAEAE3019FB351196D7C4E1ABA72FABC16845ED_inline(L_4, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = V_0;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_7;
+		L_7 = float4_op_Multiply_m1A0D100F27E496EFFC4CC4E056C031FB319BE000_inline(L_5, L_6, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8;
+		L_8 = math_float4_m44A0A01625A8A85F3AB810F54AE81A3EAB3D00CF_inline((-1.0f), (-1.0f), (-1.0f), (1.0f), NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_9;
+		L_9 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_7, L_8, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_10;
+		L_10 = math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline(L_9, NULL);
+		return L_10;
+	}
+}
+// Method Definition Index: 96023
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_mul_m4540C50F543A18949B785DE65D8F3E18ED6C9F20_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_q)->___value);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
+		L_1 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_0, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_v;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_1, L_2, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline((2.0f), L_3, NULL);
+		V_0 = L_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___1_v;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_6 = ___0_q;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = L_6.___value;
+		float L_8 = L_7.___w;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10;
+		L_10 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_8, L_9, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11;
+		L_11 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_5, L_10, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_12 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_q)->___value);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13;
+		L_13 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_12, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15;
+		L_15 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_13, L_14, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16;
+		L_16 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_11, L_15, NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 96141
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_rhs;
+		float L_2 = L_1.___x;
+		if ((!(((float)L_0) == ((float)L_2))))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		float L_3 = __this->___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_rhs;
+		float L_5 = L_4.___y;
+		if ((!(((float)L_3) == ((float)L_5))))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		float L_6 = __this->___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = ___0_rhs;
+		float L_8 = L_7.___z;
+		return (bool)((((float)L_6) == ((float)L_8))? 1 : 0);
+	}
+
+IL_002b:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 95939
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
+		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
+		float L_3 = ___1_y;
+		float L_4 = (il2cpp_codegen_conv<float,float,float,false,false>(L_3,NULL));
+		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_6;
+		L_6 = Math_Pow_mEAE651F0858203FBE12B72B6A53951BBD0FB5265(L_2, L_5, NULL);
+		float L_7 = (il2cpp_codegen_conv<float,double,double,false,false>(L_6,NULL));
+		return L_7;
+	}
+}
+// Method Definition Index: 96002
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_up_m76F6F702DB3911E3091DC43A9DDA7710C54E0A4D_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_0), (0.0f), (1.0f), (0.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 96106
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 96122
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_val, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_val;
+		float L_1 = L_0.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_val;
+		float L_3 = L_2.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_val;
+		float L_5 = L_4.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_6), ((-L_1)), ((-L_3)), ((-L_5)), NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 95955
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
+		float L_2;
+		L_2 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 43445
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_v;
+		float L_5 = L_4.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_6), L_1, L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 43450
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_toDirection, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
+		L_0 = Quaternion_Internal_FromToRotation_m4A801EE9080CD4CBCB9319FF12EB7934E885932F((&___0_fromDirection), (&___1_toDirection), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 43495
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA Quaternion_op_Implicit_m3B5888709B4687392B98248D087D839919DF62AF_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_q, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ___0_q;
+		float L_1 = L_0.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2 = ___0_q;
+		float L_3 = L_2.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = ___0_q;
+		float L_5 = L_4.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6 = ___0_q;
+		float L_7 = L_6.___w;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		quaternion__ctor_m3BF689C68443D2AC85FC6DC0F5AA125D34D3F6DC_inline((&L_8), L_1, L_3, L_5, L_7, NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 96004
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_forward_m47650C87CA1ED22F33A1D7791213461F261594A1_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_0), (0.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 96024
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_q)->___value);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
+		L_1 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_0, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_v;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_1, L_2, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline((2.0f), L_3, NULL);
+		V_0 = L_4;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___1_v;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_6 = ___0_q;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = L_6.___value;
+		float L_8 = L_7.___w;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10;
+		L_10 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_8, L_9, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11;
+		L_11 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_5, L_10, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_12 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_q)->___value);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13;
+		L_13 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_12, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_15;
+		L_15 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_13, L_14, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16;
+		L_16 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_11, L_15, NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 95948
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_normalizesafe_m69FC93C20E46BCC9B93BE281D145A9E82E07C0D2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_defaultvalue, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
+		float L_2;
+		L_2 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___1_defaultvalue;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_x;
+		float L_5 = V_0;
+		float L_6;
+		L_6 = math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline(L_5, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7;
+		L_7 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_4, L_6, NULL);
+		float L_8 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9;
+		L_9 = math_select_mEF61E83E746E30CB99DEE447C8CE6604F3F0A924_inline(L_3, L_7, (bool)((((float)L_8) > ((float)(1.17549435E-38f)))? 1 : 0), NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 95914
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		uint32_t L_1;
+		L_1 = math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline(L_0, NULL);
+		float L_2;
+		L_2 = math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline(((int32_t)((int32_t)L_1&((int32_t)2147483647LL))), NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 43546
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___1_b;
+		float L_1 = ___0_a;
+		float L_2;
+		L_2 = fabsf(((float)il2cpp_codegen_subtract(L_0, L_1)));
+		float L_3 = ___0_a;
+		float L_4;
+		L_4 = fabsf(L_3);
+		float L_5 = ___1_b;
+		float L_6;
+		L_6 = fabsf(L_5);
+		float L_7;
+		L_7 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_4, L_6, NULL);
+		float L_8 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___ApproxEpsilon;
+		float L_9;
+		L_9 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)il2cpp_codegen_multiply((9.99999997E-07f), L_7)), L_8, NULL);
+		return (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
+	}
+}
+// Method Definition Index: 43414
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_planeNormal, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		float L_0;
+		L_0 = Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline((&___1_planeNormal), (&___1_planeNormal), NULL);
+		V_0 = L_0;
+		float L_1 = V_0;
+		float L_2 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
+		if ((!(((float)L_1) < ((float)L_2))))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_vector;
+		return L_3;
+	}
+
+IL_0014:
+	{
+		float L_4;
+		L_4 = Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline((&___0_vector), (&___1_planeNormal), NULL);
+		float L_5 = V_0;
+		V_1 = ((float)(L_4/L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_vector;
+		float L_7 = L_6.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___1_planeNormal;
+		float L_9 = L_8.___x;
+		float L_10 = V_1;
+		(&V_2)->___x = ((float)il2cpp_codegen_subtract(L_7, ((float)il2cpp_codegen_multiply(L_9, L_10))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___0_vector;
+		float L_12 = L_11.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___1_planeNormal;
+		float L_14 = L_13.___y;
+		float L_15 = V_1;
+		(&V_2)->___y = ((float)il2cpp_codegen_subtract(L_12, ((float)il2cpp_codegen_multiply(L_14, L_15))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___0_vector;
+		float L_17 = L_16.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___1_planeNormal;
+		float L_19 = L_18.___z;
+		float L_20 = V_1;
+		(&V_2)->___z = ((float)il2cpp_codegen_subtract(L_17, ((float)il2cpp_codegen_multiply(L_19, L_20))));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_2;
+		return L_21;
+	}
+}
+// Method Definition Index: 43410
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 43446
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_v;
+		float L_5 = L_4.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_6), L_1, L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 96007
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_right_mC65DC395C2545A859F63C60699EF47B84A3D0AD1_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_0), (1.0f), (0.0f), (0.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 43436
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 95946
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_normalize_m4D1B19FBF19DA53FD9183A7AA8B014EA44535D61_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
+		float L_2;
+		L_2 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_0, L_1, NULL);
+		float L_3;
+		L_3 = math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline(L_2, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_3, L_4, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 43469
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
+		return L_0;
+	}
+}
+// Method Definition Index: 87757
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Spline_get_Knots_mE5D749DA585ABE6D3D475E42143119FC414812C5_inline (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		List_1_tBA346C76E3EC6E6A77BD38886FBBFD6245243529* L_0 = __this->___m_Knots;
+		return L_0;
+	}
+}
+// Method Definition Index: 88081
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SplineInfo_get_Index_mBE6EBFD07ECB8527D1EA0FB464BA7063A674A415_inline (SplineInfo_t3B27D08D55AD5859FBC5DF1B5756FCDF8DB5FD7D* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_SplineIndex;
+		return L_0;
+	}
+}
+// Method Definition Index: 95994
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		return ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
+	}
+}
+// Method Definition Index: 96269
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_AxisAngle_m7128DCF3F8BB27DA565E838EF8B066047D7F34EE_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_axis, float ___1_angle, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		float L_0 = ___1_angle;
+		math_sincos_m75AFFDB4173E317BA1E3954BBED8074C23F2CB91_inline(((float)il2cpp_codegen_multiply((0.5f), L_0)), (&V_0), (&V_1), NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_axis;
+		float L_2 = V_0;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		L_3 = float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline(L_1, L_2, NULL);
+		float L_4 = V_1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_5;
+		L_5 = math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline(L_3, L_4, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_6;
+		L_6 = math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline(L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 96021
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_normalizesafe_m2DC5460F1FFF1E5C217C0AD73F0CE6B0BF5D4433_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
+		V_0 = L_1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = V_0;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = V_0;
+		float L_4;
+		L_4 = math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline(L_2, L_3, NULL);
+		V_1 = L_4;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_5 = (&((quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_StaticFields*)il2cpp_codegen_static_fields_for(quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_il2cpp_TypeInfo_var))->___identity)->___value;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = V_0;
+		float L_7 = V_1;
+		float L_8;
+		L_8 = math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline(L_7, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_9;
+		L_9 = float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B_inline(L_6, L_8, NULL);
+		float L_10 = V_1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_11;
+		L_11 = math_select_mDD6B38C8B09631F4960A9A714CB85E4525DBC3B6_inline(L_5, L_9, (bool)((((float)L_10) > ((float)(1.17549435E-38f)))? 1 : 0), NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_12;
+		L_12 = math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline(L_11, NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 96022
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_mul_m6A4CC556E38C7230745BB7637AF34A8867A4335C_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_a)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
+		L_1 = float4_get_wwww_mA40F84D6B6DF45F05298BC3D63ED696D0DA64D5C_inline(L_0, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_2 = ___1_b;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = L_2.___value;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		L_4 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_1, L_3, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_5 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_a)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6;
+		L_6 = float4_get_xyzx_m9EB69E286C917FC47F6CF3576FC8FCB882296C95_inline(L_5, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_7 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___1_b)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8;
+		L_8 = float4_get_wwwx_mB742DAA776D6AEB294105BDA03F6F8ADF411A3FF_inline(L_7, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_9;
+		L_9 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_6, L_8, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_10 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_a)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_11;
+		L_11 = float4_get_yzxy_m92DD96E3E2E5E7D4552F851A41FCE18FB5060DDE_inline(L_10, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_12 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___1_b)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_13;
+		L_13 = float4_get_zxyy_m1DE7F31E56B8ED4C1CA289AD7E8842683651DCEF_inline(L_12, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_14;
+		L_14 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_11, L_13, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_15;
+		L_15 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_9, L_14, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_16;
+		L_16 = math_float4_m44A0A01625A8A85F3AB810F54AE81A3EAB3D00CF_inline((1.0f), (1.0f), (1.0f), (-1.0f), NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_17;
+		L_17 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_15, L_16, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_18;
+		L_18 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_4, L_17, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_19 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_a)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_20;
+		L_20 = float4_get_zxyz_m81D9961812BA1F3340117CD09AD9BA833E0B622F_inline(L_19, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_21 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___1_b)->___value);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_22;
+		L_22 = float4_get_yzxz_m5F535060CD0153991DDDB62C37AA915E55A72E4E_inline(L_21, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_23;
+		L_23 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_20, L_22, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_24;
+		L_24 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_18, L_23, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_25;
+		L_25 = math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline(L_24, NULL);
+		return L_25;
+	}
+}
+// Method Definition Index: 87759
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Spline_get_Closed_m7017D6D64D461D2AFAA4984D4266184FF8D8CD1A_inline (Spline_tD349F2899F32C08E5590738A6C7A7C17FADFED76* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = __this->___m_Closed;
+		return L_0;
+	}
+}
+// Method Definition Index: 95902
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE_inline (float ___0_start, float ___1_end, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_start;
+		float L_1 = ___2_t;
+		float L_2 = ___1_end;
+		float L_3 = ___0_start;
+		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(L_1, ((float)il2cpp_codegen_subtract(L_2, L_3))))));
+	}
+}
+// Method Definition Index: 95903
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_lerp_mE1C04E52FE6B635A83114ADB5B139E78CE21AB8A_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_start, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_end, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_start;
+		float L_1 = ___2_t;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_end;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___0_start;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4;
+		L_4 = float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2_inline(L_2, L_3, NULL);
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_5;
+		L_5 = float2_op_Multiply_m0D5759DD1EB5A83DEFE04FE7033DFED6ACE24965_inline(L_1, L_4, NULL);
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6;
+		L_6 = float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E_inline(L_0, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 95904
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_lerp_mC44143852AACD99C79CE0F74CCAA482818913B67_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_start, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_end, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_start;
+		float L_1 = ___2_t;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_end;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = ___0_start;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
+		L_4 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_2, L_3, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
+		L_5 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline(L_1, L_4, NULL);
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6;
+		L_6 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_0, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 95905
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_lerp_mBC69C2BA9C26F6D403D71F9BEA8525B85E3F488F_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_start, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_end, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_start;
+		float L_1 = ___2_t;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_end;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___0_start;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		L_4 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_2, L_3, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_5;
+		L_5 = float4_op_Multiply_m1A0D100F27E496EFFC4CC4E056C031FB319BE000_inline(L_1, L_4, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6;
+		L_6 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_0, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 43390
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Slerp_m6CA14E5B6F6217802BAA0ADD2C9D086C741BA09C_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___2_t;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_Internal_Slerp_m35A70ECE16468E7E543C14B7396B8183709C8464((&___0_a), (&___1_b), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 96074
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		return;
+	}
+}
+// Method Definition Index: 96025
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_nlerp_m3C889F024BF2243BBA5BD5E9F55F74D1E8B25BB9_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q1, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_q2, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
+		float L_2 = ___2_t;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_3 = ___1_q2;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = L_3.___value;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_5 = ___0_q1;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_6 = ___1_q2;
+		float L_7;
+		L_7 = math_dot_mAE15820E738CFE8734B2DB6EFACE4160F5A70599_inline(L_5, L_6, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8;
+		L_8 = float4_op_Implicit_m745C7C14D51DB492FBC9AD15446AEB54CF64BB00_inline(L_7, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_9;
+		L_9 = math_chgsign_mB9CAA055CC9EEC68AE3BCF0B0809EB4000E72134_inline(L_4, L_8, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_10 = ___0_q1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_11 = L_10.___value;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12;
+		L_12 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_9, L_11, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_13;
+		L_13 = float4_op_Multiply_m1A0D100F27E496EFFC4CC4E056C031FB319BE000_inline(L_2, L_12, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_14;
+		L_14 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_1, L_13, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_15;
+		L_15 = math_normalize_mECCF3CD31F8073DA9699E884D61C29CB38C4762A_inline(L_14, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_16;
+		L_16 = quaternion_op_Implicit_mC01E447D9B515F66056D8BAEB491371B6A416E7B_inline(L_15, NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 43256
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		float L_0 = ___2_t;
+		float L_1;
+		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
+		___2_t = L_1;
+		il2cpp_codegen_initobj((&V_0), sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2 = ___0_a;
+		float L_3 = L_2.___r;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_4 = ___1_b;
+		float L_5 = L_4.___r;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6 = ___0_a;
+		float L_7 = L_6.___r;
+		float L_8 = ___2_t;
+		(&V_0)->___r = ((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_5, L_7)), L_8))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_9 = ___0_a;
+		float L_10 = L_9.___g;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11 = ___1_b;
+		float L_12 = L_11.___g;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13 = ___0_a;
+		float L_14 = L_13.___g;
+		float L_15 = ___2_t;
+		(&V_0)->___g = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_12, L_14)), L_15))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_16 = ___0_a;
+		float L_17 = L_16.___b;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18 = ___1_b;
+		float L_19 = L_18.___b;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20 = ___0_a;
+		float L_21 = L_20.___b;
+		float L_22 = ___2_t;
+		(&V_0)->___b = ((float)il2cpp_codegen_add(L_17, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_19, L_21)), L_22))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_23 = ___0_a;
+		float L_24 = L_23.___a;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_25 = ___1_b;
+		float L_26 = L_25.___a;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_27 = ___0_a;
+		float L_28 = L_27.___a;
+		float L_29 = ___2_t;
+		(&V_0)->___a = ((float)il2cpp_codegen_add(L_24, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_26, L_28)), L_29))));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_30 = V_0;
+		return L_30;
+	}
+}
+// Method Definition Index: 95963
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_smoothstep_m41BDC7C43EF4C9936E8BFDF663EE13588DD2BC09_inline (float ___0_xMin, float ___1_xMax, float ___2_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___2_x;
+		float L_1 = ___0_xMin;
+		float L_2 = ___1_xMax;
+		float L_3 = ___0_xMin;
+		float L_4;
+		L_4 = math_saturate_m1F6367213DC93C866B8B2244B17F23968FF1AED6_inline(((float)(((float)il2cpp_codegen_subtract(L_0, L_1))/((float)il2cpp_codegen_subtract(L_2, L_3)))), NULL);
+		V_0 = L_4;
+		float L_5 = V_0;
+		float L_6 = V_0;
+		float L_7 = V_0;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_5, L_6)), ((float)il2cpp_codegen_subtract((3.0f), ((float)il2cpp_codegen_multiply((2.0f), L_7))))));
+	}
+}
+// Method Definition Index: 96026
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_slerp_mFD223CD2E759A62F90EDFBDC2DE58884F4FF225D_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q1, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_q2, float ___2_t, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q1;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1 = ___1_q2;
+		float L_2;
+		L_2 = math_dot_mAE15820E738CFE8734B2DB6EFACE4160F5A70599_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		float L_3 = V_0;
+		if ((!(((float)L_3) < ((float)(0.0f)))))
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		float L_4 = V_0;
+		V_0 = ((-L_4));
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_5 = ___1_q2;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = L_5.___value;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_7;
+		L_7 = float4_op_UnaryNegation_m1AC439D2658B8215FFDFD14037D285C27FF156A4_inline(L_6, NULL);
+		(&___1_q2)->___value = L_7;
+	}
+
+IL_0025:
+	{
+		float L_8 = V_0;
+		if ((!(((float)L_8) < ((float)(0.999499977f)))))
+		{
+			goto IL_0080;
+		}
+	}
+	{
+		float L_9 = V_0;
+		float L_10;
+		L_10 = math_acos_m1107667E019AFEB38E6FEE2369091274862D1BCC_inline(L_9, NULL);
+		float L_11 = V_0;
+		float L_12 = V_0;
+		float L_13;
+		L_13 = math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline(((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(L_11, L_12)))), NULL);
+		V_1 = L_13;
+		float L_14 = L_10;
+		float L_15 = ___2_t;
+		float L_16;
+		L_16 = math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline(((float)il2cpp_codegen_multiply(L_14, ((float)il2cpp_codegen_subtract((1.0f), L_15)))), NULL);
+		float L_17 = V_1;
+		V_2 = ((float)il2cpp_codegen_multiply(L_16, L_17));
+		float L_18 = ___2_t;
+		float L_19;
+		L_19 = math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline(((float)il2cpp_codegen_multiply(L_14, L_18)), NULL);
+		float L_20 = V_1;
+		V_3 = ((float)il2cpp_codegen_multiply(L_19, L_20));
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_21 = ___0_q1;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_22 = L_21.___value;
+		float L_23 = V_2;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_24;
+		L_24 = float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B_inline(L_22, L_23, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_25 = ___1_q2;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_26 = L_25.___value;
+		float L_27 = V_3;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_28;
+		L_28 = float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B_inline(L_26, L_27, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_29;
+		L_29 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_24, L_28, NULL);
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_30;
+		L_30 = math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline(L_29, NULL);
+		return L_30;
+	}
+
+IL_0080:
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_31 = ___0_q1;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_32 = ___1_q2;
+		float L_33 = ___2_t;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_34;
+		L_34 = math_nlerp_m3C889F024BF2243BBA5BD5E9F55F74D1E8B25BB9_inline(L_31, L_32, L_33, NULL);
+		return L_34;
+	}
+}
+// Method Definition Index: 88418
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Circle_get_SideCount_m1B188AA8B4C84C094F4790BA715F6A7F533E3267_inline (Circle_t1D92F1BAB845F320CBDDF721C8149514BE3E743F* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->___m_Sides;
+		return L_0;
+	}
+}
+// Method Definition Index: 95925
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117C6F16968FFD9C180BDCE977_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_2;
+		L_2 = cos(L_1);
+		float L_3 = (il2cpp_codegen_conv<float,double,double,false,false>(L_2,NULL));
+		return L_3;
+	}
+}
+// Method Definition Index: 95928
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
+		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_3;
+		L_3 = sin(L_2);
+		float L_4 = (il2cpp_codegen_conv<float,double,double,false,false>(L_3,NULL));
+		return L_4;
+	}
+}
+// Method Definition Index: 96078
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Implicit_mC812973B019A310C9A90BAC0C4A7992A62C97D8D_inline (float ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_v;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		float2__ctor_m57D9937F4E9D6120696E1FFB2EF8B3FF799E900B_inline((&L_1), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 96138
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_zy_m72FF45B774E95B5AF4B1470F2112DCA75D40DAEB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___z;
+		float L_1 = __this->___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 96136
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xz_m9B656C9FCF618A2B09E3F862806217B1FD49322D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___z;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 96134
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xy_m7CA762E4D0DDBD1E1B95DD701DAAFDE04DC4A905_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 11313
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 11324
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m641521748E28764A6131ED25D555ABC4FF9793D6_inline (List_1_tE5F26F978E0CC0A731A4FA2B7B4F7D620D6250E6* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		float3U5BU5D_tD4EB6079482A23C25E32ADEEB6D23996502A6251* L_7 = V_0;
+		int32_t L_8 = V_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (float3_t7600B73F092B37F484B12910A5269F30C778D31E)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___0_item;
+		List_1_AddWithResize_m5228B46F845892F0F239CC9D7314DF4BA90F6DDE(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 11324
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = V_0;
+		int32_t L_8 = V_1;
+		Il2CppSharedGenericObject* L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Il2CppSharedGenericObject*)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		Il2CppSharedGenericObject* L_10 = ___0_item;
+		List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 11375
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Il2CppSharedGenericObject* L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 96132
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___y;
+		float L_1 = __this->___z;
+		float L_2 = __this->___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_3), L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 96114
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_12), ((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)), ((float)il2cpp_codegen_multiply(L_9, L_11)), NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 96109
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m9346B33351E0DE85999821E4873657FAB6A4CC5D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_v;
+		__this->___x = L_0;
+		float L_1 = ___0_v;
+		__this->___y = L_1;
+		float L_2 = ___0_v;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 2429
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline (float ___0_f, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_f;
+		int32_t L_1;
+		L_1 = BitConverter_SingleToInt32Bits_mC760C7CFC89725E3CF68DC45BE3A9A42A7E7DA73_inline(L_0, NULL);
+		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) > ((int32_t)((int32_t)2139095040)))? 1 : 0);
+	}
+}
+// Method Definition Index: 95920
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
+		float L_1 = L_0.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
+		float L_3 = L_2.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___0_x;
+		float L_5 = L_4.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___1_y;
+		float L_7 = L_6.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = ___0_x;
+		float L_9 = L_8.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_10 = ___1_y;
+		float L_11 = L_10.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12 = ___0_x;
+		float L_13 = L_12.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_14 = ___1_y;
+		float L_15 = L_14.___w;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
+	}
+}
+// Method Definition Index: 95936
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_rcp_mEDAEAE3019FB351196D7C4E1ABA72FABC16845ED_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		return ((float)((1.0f)/L_0));
+	}
+}
+// Method Definition Index: 96176
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m1A0D100F27E496EFFC4CC4E056C031FB319BE000_inline (float ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_lhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_rhs;
+		float L_2 = L_1.___x;
+		float L_3 = ___0_lhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___1_rhs;
+		float L_5 = L_4.___y;
+		float L_6 = ___0_lhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = ___1_rhs;
+		float L_8 = L_7.___z;
+		float L_9 = ___0_lhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_10 = ___1_rhs;
+		float L_11 = L_10.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_12), ((float)il2cpp_codegen_multiply(L_0, L_2)), ((float)il2cpp_codegen_multiply(L_3, L_5)), ((float)il2cpp_codegen_multiply(L_6, L_8)), ((float)il2cpp_codegen_multiply(L_9, L_11)), NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 95852
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m44A0A01625A8A85F3AB810F54AE81A3EAB3D00CF_inline (float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1 = ___1_y;
+		float L_2 = ___2_z;
+		float L_3 = ___3_w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96174
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12 = ___0_lhs;
+		float L_13 = L_12.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_14 = ___1_rhs;
+		float L_15 = L_14.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_16), ((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)), ((float)il2cpp_codegen_multiply(L_9, L_11)), ((float)il2cpp_codegen_multiply(L_13, L_15)), NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 96016
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_value;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		quaternion__ctor_m83A4AD6960040C90D6911B0F3AD54CE54DC5AF90_inline((&L_1), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 96192
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___y;
+		float L_2 = __this->___z;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_3), L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 96264
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void quaternion__ctor_m3BF689C68443D2AC85FC6DC0F5AA125D34D3F6DC_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
+		float L_1 = ___0_x;
+		L_0->___x = L_1;
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
+		float L_3 = ___1_y;
+		L_2->___y = L_3;
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_4 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
+		float L_5 = ___2_z;
+		L_4->___z = L_5;
+		float4_t545A994996126766890C1F28B43EA823F2410190* L_6 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
+		float L_7 = ___3_w;
+		L_6->___w = L_7;
+		return;
+	}
+}
+// Method Definition Index: 95944
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1;
+		L_1 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_0, NULL);
+		return ((float)((1.0f)/L_1));
+	}
+}
+// Method Definition Index: 95870
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>((&___0_x),NULL));
+		int32_t L_1 = il2cpp_codegen_ldind<int32_t, uint32_t>(((uint32_t*)L_0));
+		return L_1;
+	}
+}
+// Method Definition Index: 95875
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline (uint32_t ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>((&___0_x),NULL));
+		float L_1 = il2cpp_codegen_ldind<float, float>(((float*)L_0));
+		return L_1;
+	}
+}
+// Method Definition Index: 43412
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_lhs;
+		float L_1 = L_0->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = ___1_rhs;
+		float L_3 = L_2->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_lhs;
+		float L_5 = L_4->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = ___1_rhs;
+		float L_7 = L_6->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = ___0_lhs;
+		float L_9 = L_8->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___1_rhs;
+		float L_11 = L_10->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
+	}
+}
+// Method Definition Index: 43408
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		V_0 = L_1;
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_3;
+	}
+
+IL_0015:
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		return L_13;
+	}
+}
+// Method Definition Index: 95976
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void math_sincos_m75AFFDB4173E317BA1E3954BBED8074C23F2CB91_inline (float ___0_x, float* ___1_s, float* ___2_c, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float* L_0 = ___1_s;
+		float L_1 = ___0_x;
+		float L_2;
+		L_2 = math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline(L_1, NULL);
+		il2cpp_codegen_stind<float>((float*)L_0, (float)L_2);
+		float* L_3 = ___2_c;
+		float L_4 = ___0_x;
+		float L_5;
+		L_5 = math_cos_m1C1646929703A1117C6F16968FFD9C180BDCE977_inline(L_4, NULL);
+		il2cpp_codegen_stind<float>((float*)L_3, (float)L_5);
+		return;
+	}
+}
+// Method Definition Index: 95855
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
+		float L_1 = ___1_w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline((&L_2), L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 96175
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_rhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___0_lhs;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_rhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___0_lhs;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_rhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_9 = ___0_lhs;
+		float L_10 = L_9.___w;
+		float L_11 = ___1_rhs;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_12), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), ((float)il2cpp_codegen_multiply(L_7, L_8)), ((float)il2cpp_codegen_multiply(L_10, L_11)), NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 95975
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_select_mDD6B38C8B09631F4960A9A714CB85E4525DBC3B6_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_falseValue, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_trueValue, bool ___2_test, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = ___2_test;
+		if (L_0)
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_falseValue;
+		return L_1;
+	}
+
+IL_0005:
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_trueValue;
+		return L_2;
+	}
+}
+// Method Definition Index: 96191
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwww_mA40F84D6B6DF45F05298BC3D63ED696D0DA64D5C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___w;
+		float L_1 = __this->___w;
+		float L_2 = __this->___w;
+		float L_3 = __this->___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96183
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_xyzx_m9EB69E286C917FC47F6CF3576FC8FCB882296C95_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___y;
+		float L_2 = __this->___z;
+		float L_3 = __this->___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96190
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwwx_mB742DAA776D6AEB294105BDA03F6F8ADF411A3FF_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___w;
+		float L_1 = __this->___w;
+		float L_2 = __this->___w;
+		float L_3 = __this->___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96184
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxy_m92DD96E3E2E5E7D4552F851A41FCE18FB5060DDE_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___y;
+		float L_1 = __this->___z;
+		float L_2 = __this->___x;
+		float L_3 = __this->___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96186
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyy_m1DE7F31E56B8ED4C1CA289AD7E8842683651DCEF_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___z;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96177
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12 = ___0_lhs;
+		float L_13 = L_12.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_14 = ___1_rhs;
+		float L_15 = L_14.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_16), ((float)il2cpp_codegen_add(L_1, L_3)), ((float)il2cpp_codegen_add(L_5, L_7)), ((float)il2cpp_codegen_add(L_9, L_11)), ((float)il2cpp_codegen_add(L_13, L_15)), NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 96187
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyz_m81D9961812BA1F3340117CD09AD9BA833E0B622F_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___z;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96185
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxz_m5F535060CD0153991DDDB62C37AA915E55A72E4E_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___y;
+		float L_1 = __this->___z;
+		float L_2 = __this->___x;
+		float L_3 = __this->___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96178
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_12 = ___0_lhs;
+		float L_13 = L_12.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_14 = ___1_rhs;
+		float L_15 = L_14.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_16), ((float)il2cpp_codegen_subtract(L_1, L_3)), ((float)il2cpp_codegen_subtract(L_5, L_7)), ((float)il2cpp_codegen_subtract(L_9, L_11)), ((float)il2cpp_codegen_subtract(L_13, L_15)), NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 96087
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_8), ((float)il2cpp_codegen_subtract(L_1, L_3)), ((float)il2cpp_codegen_subtract(L_5, L_7)), NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 96083
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m0D5759DD1EB5A83DEFE04FE7033DFED6ACE24965_inline (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_lhs;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_rhs;
+		float L_2 = L_1.___x;
+		float L_3 = ___0_lhs;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___1_rhs;
+		float L_5 = L_4.___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_6), ((float)il2cpp_codegen_multiply(L_0, L_2)), ((float)il2cpp_codegen_multiply(L_3, L_5)), NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 96084
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_8), ((float)il2cpp_codegen_add(L_1, L_3)), ((float)il2cpp_codegen_add(L_5, L_7)), NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 96019
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mAE15820E738CFE8734B2DB6EFACE4160F5A70599_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_a;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_2 = ___1_b;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = L_2.___value;
+		float L_4;
+		L_4 = math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline(L_1, L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 96172
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Implicit_m745C7C14D51DB492FBC9AD15446AEB54CF64BB00_inline (float ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_v;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		float4__ctor_mB47AC969301DDDCD2166857FD7D41CFC3EDF4DC6_inline((&L_1), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 96001
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_chgsign_mB9CAA055CC9EEC68AE3BCF0B0809EB4000E72134_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
+		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_3;
+		L_3 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_2, NULL);
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_4;
+		L_4 = uint4_op_BitwiseAnd_m13405D90074B9FAB0E20CF1150C15562084B4FFF_inline(L_3, ((int32_t)-2147483648LL), NULL);
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_5;
+		L_5 = uint4_op_ExclusiveOr_m3A85F60635A9EE6E9ACC4100A9510BDACE611E32_inline(L_1, L_4, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6;
+		L_6 = math_asfloat_m65A8720A69935E39C377CA66853DB03CBCE99BF5_inline(L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 95947
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_normalize_mECCF3CD31F8073DA9699E884D61C29CB38C4762A_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_x;
+		float L_2;
+		L_2 = math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline(L_0, L_1, NULL);
+		float L_3;
+		L_3 = math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline(L_2, NULL);
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___0_x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_5;
+		L_5 = float4_op_Multiply_m1A0D100F27E496EFFC4CC4E056C031FB319BE000_inline(L_3, L_4, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 96266
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_op_Implicit_mC01E447D9B515F66056D8BAEB491371B6A416E7B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_v;
+		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		quaternion__ctor_m83A4AD6960040C90D6911B0F3AD54CE54DC5AF90_inline((&L_1), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 43540
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_value;
+		if ((((float)L_0) < ((float)(0.0f))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		float L_1 = ___0_value;
+		if ((((float)L_1) > ((float)(1.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		return L_2;
+	}
+
+IL_0012:
+	{
+		return (1.0f);
+	}
+
+IL_0018:
+	{
+		return (0.0f);
+	}
+}
+// Method Definition Index: 96181
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_UnaryNegation_m1AC439D2658B8215FFDFD14037D285C27FF156A4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_val, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_val;
+		float L_1 = L_0.___x;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___0_val;
+		float L_3 = L_2.___y;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_4 = ___0_val;
+		float L_5 = L_4.___z;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___0_val;
+		float L_7 = L_6.___w;
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_8), ((-L_1)), ((-L_3)), ((-L_5)), ((-L_7)), NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 95927
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_acos_m1107667E019AFEB38E6FEE2369091274862D1BCC_inline (float ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
+		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_3;
+		L_3 = acos(L_2);
+		float L_4 = (il2cpp_codegen_conv<float,double,double,false,false>(L_3,NULL));
+		return L_4;
+	}
+}
+// Method Definition Index: 96075
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m57D9937F4E9D6120696E1FFB2EF8B3FF799E900B_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_v;
+		__this->___x = L_0;
+		float L_1 = ___0_v;
+		__this->___y = L_1;
+		return;
+	}
+}
+// Method Definition Index: 1030
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt32Bits_mC760C7CFC89725E3CF68DC45BE3A9A42A7E7DA73_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>((&___0_value),NULL));
+		int32_t L_1 = il2cpp_codegen_ldind<int32_t, int32_t>(((int32_t*)L_0));
+		return L_1;
+	}
+}
+// Method Definition Index: 96166
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		float L_3 = ___3_w;
+		__this->___w = L_3;
+		return;
+	}
+}
+// Method Definition Index: 96265
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void quaternion__ctor_m83A4AD6960040C90D6911B0F3AD54CE54DC5AF90_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_value;
+		__this->___value = L_0;
+		return;
+	}
+}
+// Method Definition Index: 96169
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
+		float L_1 = L_0.___x;
+		__this->___x = L_1;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_xyz;
+		float L_3 = L_2.___y;
+		__this->___y = L_3;
+		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_xyz;
+		float L_5 = L_4.___z;
+		__this->___z = L_5;
+		float L_6 = ___1_w;
+		__this->___w = L_6;
+		return;
+	}
+}
+// Method Definition Index: 96170
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mB47AC969301DDDCD2166857FD7D41CFC3EDF4DC6_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_v, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = ___0_v;
+		__this->___x = L_0;
+		float L_1 = ___0_v;
+		__this->___y = L_1;
+		float L_2 = ___0_v;
+		__this->___z = L_2;
+		float L_3 = ___0_v;
+		__this->___w = L_3;
+		return;
+	}
+}
+// Method Definition Index: 95873
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float4_t545A994996126766890C1F28B43EA823F2410190*,intptr_t,false,false>((&___0_x),NULL));
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 96309
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseAnd_m13405D90074B9FAB0E20CF1150C15562084B4FFF_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
+		uint32_t L_1 = L_0.___x;
+		uint32_t L_2 = ___1_rhs;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_3 = ___0_lhs;
+		uint32_t L_4 = L_3.___y;
+		uint32_t L_5 = ___1_rhs;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_6 = ___0_lhs;
+		uint32_t L_7 = L_6.___z;
+		uint32_t L_8 = ___1_rhs;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_9 = ___0_lhs;
+		uint32_t L_10 = L_9.___w;
+		uint32_t L_11 = ___1_rhs;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline((&L_12), ((int32_t)((int32_t)L_1&(int32_t)L_2)), ((int32_t)((int32_t)L_4&(int32_t)L_5)), ((int32_t)((int32_t)L_7&(int32_t)L_8)), ((int32_t)((int32_t)L_10&(int32_t)L_11)), NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 96311
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_ExclusiveOr_m3A85F60635A9EE6E9ACC4100A9510BDACE611E32_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
+		uint32_t L_1 = L_0.___x;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
+		uint32_t L_3 = L_2.___x;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_4 = ___0_lhs;
+		uint32_t L_5 = L_4.___y;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_6 = ___1_rhs;
+		uint32_t L_7 = L_6.___y;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_8 = ___0_lhs;
+		uint32_t L_9 = L_8.___z;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_10 = ___1_rhs;
+		uint32_t L_11 = L_10.___z;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_12 = ___0_lhs;
+		uint32_t L_13 = L_12.___w;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_14 = ___1_rhs;
+		uint32_t L_15 = L_14.___w;
+		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline((&L_16), ((int32_t)((int32_t)L_1^(int32_t)L_3)), ((int32_t)((int32_t)L_5^(int32_t)L_7)), ((int32_t)((int32_t)L_9^(int32_t)L_11)), ((int32_t)((int32_t)L_13^(int32_t)L_15)), NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 95877
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_asfloat_m65A8720A69935E39C377CA66853DB03CBCE99BF5_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*,intptr_t,false,false>((&___0_x),NULL));
+		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = (*(float4_t545A994996126766890C1F28B43EA823F2410190*)L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 96300
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		uint32_t L_0 = ___0_x;
+		__this->___x = L_0;
+		uint32_t L_1 = ___1_y;
+		__this->___y = L_1;
+		uint32_t L_2 = ___2_z;
+		__this->___z = L_2;
+		uint32_t L_3 = ___3_w;
+		__this->___w = L_3;
+		return;
+	}
+}

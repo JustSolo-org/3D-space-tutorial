@@ -12,7 +12,7 @@ public class DesktopWeaponControls : WeaponControlsBase
     private InputAction _secondaryFireAction;
 
     public override bool PrimaryFired => _primaryFireAction != null && _primaryFireAction.IsPressed();
-    public override bool SecondaryFired => _secondaryFireAction != null && _secondaryFireAction.IsPressed();
+    public override bool SecondaryFired => _secondaryFireAction != null && _secondaryFireAction.WasPressedThisFrame();
 
     private void Awake()
     {

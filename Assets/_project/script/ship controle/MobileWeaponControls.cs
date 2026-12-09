@@ -12,7 +12,6 @@ public class MobileWeaponControls : WeaponControlsBase
     {
         get
         {
-            if (_secondaryHeld) return true;
             if (_secondaryPulse)
             {
                 _secondaryPulse = false;

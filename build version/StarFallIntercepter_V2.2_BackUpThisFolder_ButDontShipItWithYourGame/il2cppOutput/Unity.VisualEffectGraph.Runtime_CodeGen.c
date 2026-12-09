@@ -1,0 +1,43 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void VFXRuntimeResources_get_sdfRayMapCS_m43E786271B4E4CF84FC9ECEA228F7BF930E682E6 (void);
+extern void VFXRuntimeResources_set_sdfRayMapCS_mCBD5CA21B07EBD35FB7A6ACFAD090CCFE5F5952F (void);
+extern void VFXRuntimeResources_get_sdfNormalsCS_m81CB5B4AB07311A120C846EF7EEF4AF40B5F1646 (void);
+extern void VFXRuntimeResources_set_sdfNormalsCS_m60625AD04277C6E36C13D19763CD75588BDEBF70 (void);
+extern void VFXRuntimeResources_get_sdfRayMapShader_mD3063E53C627E4648861A7A290BE4896FAA053EE (void);
+extern void VFXRuntimeResources_set_sdfRayMapShader_mF54C5E9F9539D34A35C866DB13CA8B183A6446AE (void);
+extern void VFXRuntimeResources_get_runtimeResources_mF3D34F7B1B8525C819200E600B1916E7F8AB8A31 (void);
+extern void VFXRuntimeResources__ctor_m12274CA3BDCC9014C4AE5B0DF58CD716C800BE9D (void);
+static Il2CppMethodPointer s_methodPointers[8] = 
+{
+	VFXRuntimeResources_get_sdfRayMapCS_m43E786271B4E4CF84FC9ECEA228F7BF930E682E6,
+	VFXRuntimeResources_set_sdfRayMapCS_mCBD5CA21B07EBD35FB7A6ACFAD090CCFE5F5952F,
+	VFXRuntimeResources_get_sdfNormalsCS_m81CB5B4AB07311A120C846EF7EEF4AF40B5F1646,
+	VFXRuntimeResources_set_sdfNormalsCS_m60625AD04277C6E36C13D19763CD75588BDEBF70,
+	VFXRuntimeResources_get_sdfRayMapShader_mD3063E53C627E4648861A7A290BE4896FAA053EE,
+	VFXRuntimeResources_set_sdfRayMapShader_mF54C5E9F9539D34A35C866DB13CA8B183A6446AE,
+	VFXRuntimeResources_get_runtimeResources_mF3D34F7B1B8525C819200E600B1916E7F8AB8A31,
+	VFXRuntimeResources__ctor_m12274CA3BDCC9014C4AE5B0DF58CD716C800BE9D,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_VisualEffectGraph_Runtime_CodeGenModule;
+const Il2CppCodeGenModule g_Unity_VisualEffectGraph_Runtime_CodeGenModule = 
+{
+	"Unity.VisualEffectGraph.Runtime.dll",
+	8,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

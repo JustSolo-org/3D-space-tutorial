@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -24,11 +25,18 @@ public class MissileLauncher : MonoBehaviour
     private Transform _transform, _target, _ownerRoot;
     private Collider[] _ownerColliders;
     private RadarScreen _radarScreen;
+    private ShipVisualProfile _visualProfile;
     private bool _isPlayerWeapon;
     private int _missilesRemaining, _reloadsRemaining;
     private float _fireDelay, _reloadDelay;
     private AudioSource _audioSource;
     private IWeaponControls _weaponInput;
+
+    // Coordinates multiple launchers on the same ship so 1 trigger fires 1 alternating missile
+    private static readonly Dictionary<Transform, List<MissileLauncher>> OwnerLaunchers = new Dictionary<Transform, List<MissileLauncher>>();
+    private static readonly Dictionary<Transform, int> OwnerNextIndex = new Dictionary<Transform, int>();
+    private static readonly Dictionary<Transform, float> OwnerLastFireTime = new Dictionary<Transform, float>();
+    private const float SharedLaunchMinInterval = 0.25f;
 
     private bool CanFire
     {
@@ -65,6 +73,76 @@ public class MissileLauncher : MonoBehaviour
         _reloadsRemaining = _reloads;
         _fireDelay = 0f;
         _reloadDelay = _reloadTime;
+        RegisterOwnerLauncher();
+    }
+
+    private void OnDisable()
+    {
+        UnregisterOwnerLauncher();
+    }
+
+    private Transform ResolveOwnerKey()
+    {
+        return _ownerRoot != null ? _ownerRoot : EntityRootUtility.ResolveShipTransform(this);
+    }
+
+    private void RegisterOwnerLauncher()
+    {
+        Transform owner = ResolveOwnerKey();
+        if (owner == null) return;
+        if (!OwnerLaunchers.TryGetValue(owner, out var list))
+        {
+            list = new List<MissileLauncher>(2);
+            OwnerLaunchers[owner] = list;
+        }
+        if (!list.Contains(this)) list.Add(this);
+    }
+
+    private void UnregisterOwnerLauncher()
+    {
+        Transform owner = ResolveOwnerKey();
+        if (owner == null || !OwnerLaunchers.TryGetValue(owner, out var list)) return;
+        list.Remove(this);
+        if (list.Count == 0)
+        {
+            OwnerLaunchers.Remove(owner);
+            OwnerNextIndex.Remove(owner);
+            OwnerLastFireTime.Remove(owner);
+        }
+    }
+
+    private bool CanOwnerLauncherFireNow()
+    {
+        Transform owner = ResolveOwnerKey();
+        if (owner == null || !OwnerLaunchers.TryGetValue(owner, out var list) || list.Count <= 1)
+            return true;
+
+        if (OwnerLastFireTime.TryGetValue(owner, out float lastTime) && Time.time - lastTime < SharedLaunchMinInterval)
+            return false;
+
+        int startIdx = OwnerNextIndex.TryGetValue(owner, out int idx) ? idx % list.Count : 0;
+        for (int offset = 0; offset < list.Count; offset++)
+        {
+            int candidateIdx = (startIdx + offset) % list.Count;
+            MissileLauncher candidate = list[candidateIdx];
+            if (candidate != null && candidate.isActiveAndEnabled && candidate._missilesRemaining > 0 && candidate._fireDelay <= 0f)
+            {
+                return candidate == this;
+            }
+        }
+        return false;
+    }
+
+    private void AdvanceOwnerTurn()
+    {
+        Transform owner = ResolveOwnerKey();
+        if (owner == null) return;
+        OwnerLastFireTime[owner] = Time.time;
+        if (OwnerLaunchers.TryGetValue(owner, out var list) && list.Count > 1)
+        {
+            int myIdx = list.IndexOf(this);
+            OwnerNextIndex[owner] = (myIdx + 1) % list.Count;
+        }
     }
 
     private void Update()
@@ -74,7 +152,7 @@ public class MissileLauncher : MonoBehaviour
             ReloadMissiles();
         }
 
-        if (CanFire && _weaponInput is { SecondaryFired: true })
+        if (CanFire && CanOwnerLauncherFireNow() && _weaponInput is { SecondaryFired: true })
         {
             FireMissile();
         }
@@ -87,7 +165,9 @@ public class MissileLauncher : MonoBehaviour
         Transform target = _target;
         if (target == null && _radarScreen != null)
         {
-            target = _radarScreen.LockedOnTarget;
+            // Use LockedOnTarget if fully locked, otherwise fall back to LockCandidate
+            // to match HUD behavior (shows "locked" during lock-on progress)
+            target = _radarScreen.LockedOnTarget ?? _radarScreen.LockCandidate;
             if (_requireLockToFire && target == null)
             {
                 _fireDelay = 0.2f;
@@ -104,13 +184,15 @@ public class MissileLauncher : MonoBehaviour
         Missile missile = missileObj.GetComponent<Missile>();
         if (missile != null)
         {
-            GameObject ownerGo = _ownerRoot != null ? _ownerRoot.gameObject : transform.root.gameObject;
-            missile.Init(target, ownerGo, _ownerColliders, _isPlayerWeapon);
+            Transform owner = ResolveOwnerKey();
+            GameObject ownerGo = owner != null ? owner.gameObject : null;
+            missile.Init(target, ownerGo, _ownerColliders, _isPlayerWeapon, _visualProfile);
         }
 
         missileObj.SetActive(true);
         _missilesRemaining--;
         _fireDelay = _coolDown;
+        AdvanceOwnerTurn();
         MissileFired?.Invoke();
     }
 
@@ -123,13 +205,26 @@ public class MissileLauncher : MonoBehaviour
         MissilesReloaded?.Invoke();
     }
 
-    public void Init(IWeaponControls weaponInput, Transform ownerRoot = null)
+    public void Init(IWeaponControls weaponInput, Transform ownerRoot = null, ShipVisualProfile visualProfile = null, RadarScreen radarScreen = null)
     {
+        UnregisterOwnerLauncher();
         _weaponInput = weaponInput;
-        _ownerRoot = ownerRoot != null ? ownerRoot : transform.root;
+        _ownerRoot = ownerRoot != null ? ownerRoot : EntityRootUtility.ResolveShipTransform(this);
+        RegisterOwnerLauncher();
+        _visualProfile = visualProfile;
+        if (_visualProfile == null && _ownerRoot != null && _ownerRoot.TryGetComponent<ShipControl>(out var sc))
+        {
+            _visualProfile = sc.VisualProfile;
+        }
         _isPlayerWeapon = _ownerRoot != null && _ownerRoot.CompareTag("Player");
         _ownerColliders = _ownerRoot != null ? _ownerRoot.GetComponentsInChildren<Collider>(true) : null;
-        if (_isPlayerWeapon && _ownerRoot != null)
+
+        // Use provided radar (from ShipControl) or find local one as fallback
+        if (radarScreen != null)
+        {
+            _radarScreen = radarScreen;
+        }
+        else if (_isPlayerWeapon && _ownerRoot != null)
         {
             RadarScreen[] localRadars = _ownerRoot.GetComponentsInChildren<RadarScreen>(true);
             for (int i = 0; i < localRadars.Length; i++)

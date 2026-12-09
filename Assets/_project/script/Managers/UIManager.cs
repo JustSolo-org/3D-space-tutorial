@@ -61,12 +61,27 @@ public class UIManager : MonoBehaviour
 
     private void OnEnable()
     {
+        PlayerShipRegistry.OnShipSwapped += OnActiveShipSwapped;
         SubscribeToEvents();
     }
 
     private void OnDisable()
     {
+        PlayerShipRegistry.OnShipSwapped -= OnActiveShipSwapped;
         UnsubscribeFromEvents();
+    }
+
+    private void OnActiveShipSwapped()
+    {
+        if (PlayerShipRegistry.ActiveTelemetry is ShipControl sc)
+        {
+            _playerTransform = sc.transform;
+            _playerShipControl = sc;
+            _combatReticleUI?.Initialize(_mainCanvas, _playerTransform);
+            _radarHUDUI?.Initialize(_playerTransform);
+            _playerStatusHUDUI?.Initialize(_playerTransform);
+            _mobileHUDUI?.Initialize(_playerTransform);
+        }
     }
 
     private void Start()
@@ -237,8 +252,11 @@ public class UIManager : MonoBehaviour
         }
         if (_startMenuUI == null)
         {
-            GameObject menuHost = new GameObject("StartMenuHost", typeof(RectTransform), typeof(StartMenuUI));
+            GameObject menuHost = new GameObject("StartMenuHost", typeof(RectTransform), typeof(Canvas), typeof(UnityEngine.UI.GraphicRaycaster), typeof(StartMenuUI));
             menuHost.transform.SetParent(_mainCanvas.transform, false);
+            Canvas menuCanvas = menuHost.GetComponent<Canvas>();
+            menuCanvas.overrideSorting = true;
+            menuCanvas.sortingOrder = 100;
             RectTransform rect = menuHost.GetComponent<RectTransform>();
             rect.anchorMin = Vector2.zero;
             rect.anchorMax = Vector2.one;
@@ -261,11 +279,10 @@ public class UIManager : MonoBehaviour
 
         if (_playerTransform == null)
         {
-            GameObject player = GameObject.FindWithTag("Player");
-            if (player != null)
+            _playerTransform = PlayerShipRegistry.PlayerTransform;
+            if (_playerTransform != null)
             {
-                _playerTransform = player.transform;
-                _playerShipControl = player.GetComponent<ShipControl>();
+                _playerShipControl = _playerTransform.GetComponent<ShipControl>();
             }
         }
 
@@ -315,8 +332,22 @@ public class UIManager : MonoBehaviour
                 continue;
             }
 
-            bool inRange = !hideAll && targets != null && targets.Any(target => target != null && target.GetEntityId() == targetIndicator.Key);
-            targetIndicator.gameObject.SetActive(inRange);
+            bool isMissionTarget = MissionManager.Instance != null && MissionManager.Instance.IsMissionTarget(targetIndicator.Key);
+            bool inRadarRange = false;
+            if (!hideAll && !isMissionTarget && targets != null)
+            {
+                for (int t = 0; t < targets.Count; t++)
+                {
+                    Transform candidate = targets[t];
+                    if (candidate != null && candidate.GetEntityId() == targetIndicator.Key)
+                    {
+                        inRadarRange = true;
+                        break;
+                    }
+                }
+            }
+            bool showIndicator = !hideAll && (isMissionTarget || inRadarRange);
+            targetIndicator.gameObject.SetActive(showIndicator);
             bool isLocked = targetIndicator.Key == lockedOnTarget && lockedOnTarget != EntityId.None;
             bool isLocking = !isLocked && targetIndicator.Key == lockCandidate && lockCandidate != EntityId.None && lockProgress > 0f;
             targetIndicator.LockedOn = isLocked;
@@ -356,12 +387,26 @@ public class UIManager : MonoBehaviour
     private void OnScoreChanged(int score)
     {
         ResolveScoreTextReferences();
-        if (_scoreText != null) _scoreText.text = score.ToString();
+        if (_scoreText != null) _scoreText.text = $"SCORE {score}";
     }
 
     private void OnHighScoreChanged(int highScore)
     {
         ResolveScoreTextReferences();
-        if (_highScoreText != null) _highScoreText.text = highScore.ToString();
+        if (_highScoreText != null) _highScoreText.text = $"BEST {highScore}";
+    }
+
+    private void LateUpdate()
+    {
+        if (_scoreText != null && _scoreText.transform.parent != null)
+        {
+            bool hideScore = GameManager.Instance != null &&
+                             (GameManager.Instance.IsInStartMenu || GameManager.Instance.IsMissionEnded);
+            GameObject scoreContainer = _scoreText.transform.parent.gameObject;
+            if (scoreContainer.activeSelf == hideScore)
+            {
+                scoreContainer.SetActive(!hideScore);
+            }
+        }
     }
 }

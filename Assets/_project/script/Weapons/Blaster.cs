@@ -35,15 +35,23 @@ public class Blaster : MonoBehaviour
     [SerializeField] private float _coolRateFiring = 0.14f;
     [BoxGroup("Barrel Heat & Jam")]
     [SerializeField] [Range(0.1f, 0.8f)] private float _unjamThreshold = 0.35f;
+    [BoxGroup("Barrel Heat & Jam")]
+    [SerializeField] private Renderer _barrelHeatRenderer;
+
+    [BoxGroup("VFX & Pooling")]
+    [SerializeField] private GameObject _muzzleFlashOverride;
+    [SerializeField] private bool _usePooling = true;
 
     [BoxGroup("Assist & Auto-Fire")]
     [SerializeField] private bool _enableGimbalAssist = true;
     [BoxGroup("Assist & Auto-Fire")]
-    [SerializeField] [Range(0f, 8f)] private float _gimbalAssistAngle = 3.2f;
+    [SerializeField] [Range(0f, 15f)] private float _gimbalAssistAngle = 9.5f;
+    [BoxGroup("Assist & Auto-Fire")]
+    [SerializeField] [Range(0f, 15f)] private float _pointerGimbalAngle = 12f;
     [BoxGroup("Assist & Auto-Fire")]
     [SerializeField] private bool _autoFireEnabled;
     [BoxGroup("Assist & Auto-Fire")]
-    [SerializeField] [Range(0.5f, 10f)] private float _autoFireAngle = 4f;
+    [SerializeField] [Range(0.5f, 15f)] private float _autoFireAngle = 10f;
 
     public static bool GlobalAutoFire { get; set; }
 
@@ -84,12 +92,19 @@ public class Blaster : MonoBehaviour
     private Transform _ownerRoot;
     private Collider[] _ownerColliders;
     private RadarScreen _radarScreen;
+    private ShipVisualProfile _visualProfile;
+    private SC_CameraJuice _cameraJuice;
+    private MobileMovementControls _mobileControls;
+    private Camera _cachedMainCam;
     private bool _isPlayerWeapon;
     private float _heat;
     private bool _isJammed;
     private int _shotCounter;
     private float _staggerDelay;
     private bool _wasTriggerHeld;
+    private MaterialPropertyBlock _barrelMpb;
+
+    private static readonly int PropEmissionColor = Shader.PropertyToID("_EmissionColor");
 
     private bool CanFire
     {
@@ -103,6 +118,7 @@ public class Blaster : MonoBehaviour
     private void Awake()
     {
         _audioSource = SoundManager.Configure3DAudioSource(GetComponent<AudioSource>());
+        _barrelMpb = new MaterialPropertyBlock();
     }
 
     private void Update()
@@ -132,6 +148,8 @@ public class Blaster : MonoBehaviour
             _isJammed = false;
         }
 
+        UpdateBarrelHeatGlow();
+
         if (_weaponInput == null) return;
         if (CanFire && wantsFire)
         {
@@ -149,7 +167,8 @@ public class Blaster : MonoBehaviour
         float maxCapacitor = 1000f,
         float costPerShot = 50f,
         float rechargeRate = 20f,
-        Transform ownerRoot = null)
+        Transform ownerRoot = null,
+        ShipVisualProfile visualProfile = null)
     {
         _weaponInput = weaponInput;
         _coolDownTime = coolDown;
@@ -160,13 +179,32 @@ public class Blaster : MonoBehaviour
         _capacitor = _maxCapacitor = maxCapacitor;
         _costPerShot = costPerShot;
         _rechargeRate = rechargeRate;
+        _visualProfile = visualProfile;
 
-        _ownerRoot = ownerRoot != null ? ownerRoot : (rigidBody != null ? rigidBody.transform : transform.root);
+        _ownerRoot = ownerRoot != null ? ownerRoot : EntityRootUtility.ResolveShipTransform(this, rigidBody);
         _isPlayerWeapon = _ownerRoot != null && _ownerRoot.CompareTag("Player");
         _ownerColliders = _ownerRoot != null ? _ownerRoot.GetComponentsInChildren<Collider>(true) : null;
         if (_isPlayerWeapon && _radarScreen == null)
         {
             _radarScreen = ResolveActiveRadarScreen(_ownerRoot);
+        }
+        else if (!_isPlayerWeapon && _radarScreen == null)
+        {
+            // AI weapons use their own ship's radar, not player's
+            _radarScreen = _ownerRoot != null ? _ownerRoot.GetComponentInChildren<RadarScreen>(true) : null;
+            if (_radarScreen != null && !_radarScreen.IsConfigured) _radarScreen = null;
+        }
+        if (_isPlayerWeapon && _cameraJuice == null)
+        {
+            _cameraJuice = FindAnyObjectByType<SC_CameraJuice>();
+        }
+        if (_isPlayerWeapon && _mobileControls == null)
+        {
+            _mobileControls = FindAnyObjectByType<MobileMovementControls>();
+        }
+        if (_visualProfile == null && _ownerRoot != null && _ownerRoot.TryGetComponent<ShipControl>(out var sc))
+        {
+            _visualProfile = sc.VisualProfile;
         }
     }
 
@@ -184,9 +222,6 @@ public class Blaster : MonoBehaviour
         return FindAnyObjectByType<RadarScreen>();
     }
 
-    /// <summary>
-    /// Staggers multi-barrel fire so dual cannons alternate naturally rather than firing identically.
-    /// </summary>
     public void SetFiringStagger(int barrelIndex, int totalBarrels)
     {
         if (totalBarrels <= 1)
@@ -201,7 +236,7 @@ public class Blaster : MonoBehaviour
 
     public Vector3 GetCurrentConvergencePoint()
     {
-        Transform ship = _ownerRoot != null ? _ownerRoot : transform.root;
+        Transform ship = _ownerRoot != null ? _ownerRoot : EntityRootUtility.ResolveShipTransform(this, _rigidBody);
         float dist = _convergenceDistance;
         if (_isPlayerWeapon && _autoConvergeOnTarget && _radarScreen != null)
         {
@@ -216,15 +251,24 @@ public class Blaster : MonoBehaviour
             }
         }
 
-        return ship.position + (ship.forward * dist);
+        Vector3 aimDir = ship.forward;
+        if (_isPlayerWeapon && _enableGimbalAssist && _mobileControls != null && _mobileControls.isActiveAndEnabled && MobileControlSettings.IsMobileInputActive)
+        {
+            if (_cachedMainCam == null) _cachedMainCam = Camera.main;
+            if (_cachedMainCam != null)
+            {
+                Ray aimRay = _cachedMainCam.ScreenPointToRay(_mobileControls.AimScreenPosition);
+                Vector3 clampedDir = Vector3.RotateTowards(ship.forward, aimRay.direction, _pointerGimbalAngle * Mathf.Deg2Rad, 0f);
+                if (clampedDir.sqrMagnitude > 0.001f) aimDir = clampedDir.normalized;
+            }
+        }
+
+        return ship.position + (aimDir * dist);
     }
 
-    /// <summary>
-    /// Fixed-distance ship bore point used by the 3rd-person HUD bore pipper so it never jumps when target distance changes.
-    /// </summary>
     public Vector3 GetFixedBorePoint()
     {
-        Transform ship = _ownerRoot != null ? _ownerRoot : transform.root;
+        Transform ship = _ownerRoot != null ? _ownerRoot : EntityRootUtility.ResolveShipTransform(this, _rigidBody);
         return ship.position + (ship.forward * _convergenceDistance);
     }
 
@@ -233,16 +277,26 @@ public class Blaster : MonoBehaviour
         hasAssistedTarget = false;
         angleToIntercept = float.MaxValue;
 
-        Transform ship = _ownerRoot != null ? _ownerRoot : transform.root;
+        Transform ship = _ownerRoot != null ? _ownerRoot : EntityRootUtility.ResolveShipTransform(this, _rigidBody);
         Vector3 convergencePoint = GetCurrentConvergencePoint();
 
-        if (!_isPlayerWeapon || _radarScreen == null)
+        if (!_isPlayerWeapon)
+        {
+            return ResolveAIAimPoint(ship, convergencePoint);
+        }
+
+        if (_radarScreen == null)
         {
             return convergencePoint;
         }
 
+        // Prefer locked/candidate target, or fall back to closest hostile near the aim ray
         Transform target = _radarScreen.LockedOnTarget != null ? _radarScreen.LockedOnTarget : _radarScreen.LockCandidate;
-        if (target == null || !target.gameObject.activeInHierarchy)
+        if (target == null || !target.gameObject.activeInHierarchy || IsFriendlyTarget(target))
+        {
+            target = FindClosestHostileInCone(ship, (convergencePoint - ship.position).normalized, _gimbalAssistAngle * 1.6f);
+        }
+        if (target == null || !target.gameObject.activeInHierarchy || IsFriendlyTarget(target))
         {
             return convergencePoint;
         }
@@ -268,7 +322,9 @@ public class Blaster : MonoBehaviour
             return convergencePoint;
         }
 
-        angleToIntercept = Vector3.Angle(ship.forward, toIntercept);
+        Vector3 aimForward = (convergencePoint - ship.position).normalized;
+        if (aimForward.sqrMagnitude < 0.001f) aimForward = ship.forward;
+        angleToIntercept = Vector3.Angle(aimForward, toIntercept);
         hasAssistedTarget = true;
 
         if (_enableGimbalAssist && angleToIntercept <= _gimbalAssistAngle)
@@ -279,9 +335,64 @@ public class Blaster : MonoBehaviour
         return convergencePoint;
     }
 
+    private Vector3 ResolveAIAimPoint(Transform ship, Vector3 convergencePoint)
+    {
+        if (!(_weaponInput is AIShipWeaponControls aiWeapon) || aiWeapon.CurrentTarget == null || !aiWeapon.CurrentTarget.gameObject.activeInHierarchy)
+        {
+            return convergencePoint;
+        }
+
+        Transform target = aiWeapon.CurrentTarget;
+        Vector3 shooterVel = _rigidBody != null ? _rigidBody.linearVelocity : Vector3.zero;
+        Rigidbody targetRb = target.GetComponent<Rigidbody>();
+        Vector3 targetVel = targetRb != null ? targetRb.linearVelocity : Vector3.zero;
+
+        if (!TargetIndicator.TryCalculateInterceptPosition(
+                ship.position,
+                shooterVel,
+                target.position,
+                targetVel,
+                ProjectileSpeed,
+                out Vector3 interceptPos))
+        {
+            interceptPos = target.position;
+        }
+
+        Vector3 toIntercept = interceptPos - ship.position;
+        if (toIntercept.sqrMagnitude < 1f) return convergencePoint;
+
+        // Keep AI muzzle gimbal strictly inside a tight forward nose cone (never sideways/backwards)
+        const float maxAiGimbalDeg = 7.5f;
+        Vector3 clampedDir = Vector3.RotateTowards(ship.forward, toIntercept.normalized, maxAiGimbalDeg * Mathf.Deg2Rad, 0f);
+        float targetDist = Mathf.Clamp(toIntercept.magnitude, _minDynamicConvergence, _maxDynamicConvergence);
+        return ship.position + (clampedDir.normalized * targetDist);
+    }
+
+    private Transform FindClosestHostileInCone(Transform ship, Vector3 aimDir, float maxAngleDeg)
+    {
+        if (_radarScreen == null || _radarScreen.TargetsInRangeList == null) return null;
+        Transform best = null;
+        float bestAngle = maxAngleDeg;
+        var list = _radarScreen.TargetsInRangeList;
+        for (int i = 0; i < list.Count; i++)
+        {
+            Transform t = list[i];
+            if (t == null || !t.gameObject.activeInHierarchy || IsFriendlyTarget(t)) continue;
+            Vector3 dir = t.position - ship.position;
+            if (dir.sqrMagnitude < 1f) continue;
+            float ang = Vector3.Angle(aimDir, dir);
+            if (ang < bestAngle)
+            {
+                bestAngle = ang;
+                best = t;
+            }
+        }
+        return best;
+    }
+
     private void FireProjectile(Vector3 aimPoint)
     {
-        Transform ship = _ownerRoot != null ? _ownerRoot : transform.root;
+        Transform ship = _ownerRoot != null ? _ownerRoot : EntityRootUtility.ResolveShipTransform(this, _rigidBody);
         Transform muzzle = _muzzle != null ? _muzzle : transform;
 
         Vector3 aimDirection = (aimPoint - muzzle.position);
@@ -301,11 +412,8 @@ public class Blaster : MonoBehaviour
         Vector3 fireDirection = baseRotation * Vector3.forward;
         Vector3 spawnPosition = muzzle.position + (fireDirection * _muzzleForwardOffset);
 
-        if (_fireSound != null && _audioSource != null)
-        {
-            _audioSource.pitch = Random.Range(0.94f, 1.06f);
-            _audioSource.PlayOneShot(_fireSound);
-        }
+        PlayFireAudio(muzzle.position);
+        SpawnMuzzleEffects(muzzle.position, baseRotation, fireDirection);
 
         float jitter = Random.Range(0.94f, 1.06f);
         _coolDown = _coolDownTime * jitter;
@@ -314,6 +422,10 @@ public class Blaster : MonoBehaviour
         if (_heat >= 1f)
         {
             _isJammed = true;
+            if (_visualProfile != null && _visualProfile.blasterOverheatSFX != null)
+            {
+                AudioPoolManager.Instance.PlayOneShot(muzzle.position, _visualProfile.blasterOverheatSFX, 0.9f, 1f, 0.02f, 0.02f);
+            }
         }
 
         bool fullCharge = _capacitor >= _costPerShot;
@@ -325,13 +437,102 @@ public class Blaster : MonoBehaviour
         Projectile prefab = (fullCharge || _weakProjectilePrefab == null) ? _projectilePrefab : _weakProjectilePrefab;
         if (prefab == null) return;
 
-        Projectile projectile = Instantiate(prefab, spawnPosition, baseRotation);
-        projectile.gameObject.SetActive(false);
+        string poolKey = null;
+        Projectile projectile;
+        if (_usePooling)
+        {
+            poolKey = $"Proj_{prefab.name}";
+            GameObject pooledGo = VfxPoolManager.Instance.Get(poolKey, prefab.gameObject, spawnPosition, baseRotation);
+            pooledGo.SetActive(false);
+            projectile = pooledGo.GetComponent<Projectile>();
+        }
+        else
+        {
+            projectile = Instantiate(prefab, spawnPosition, baseRotation);
+            projectile.gameObject.SetActive(false);
+        }
+
+        if (projectile == null) return;
 
         Vector3 shipVelocity = _rigidBody != null ? _rigidBody.linearVelocity : Vector3.zero;
         int shotDamage = fullCharge ? _damage : Mathf.Max(1, (int)(_damage * 0.1f));
         GameObject ownerGo = ship != null ? ship.gameObject : null;
-        projectile.Init(_launchForce, shotDamage, _duration, shipVelocity, Vector3.zero, ownerGo, _isPlayerWeapon, isTracer, _ownerColliders);
+        projectile.Init(_launchForce, shotDamage, _duration, shipVelocity, Vector3.zero, ownerGo, _isPlayerWeapon, isTracer, _ownerColliders, poolKey, _visualProfile);
         projectile.gameObject.SetActive(true);
+    }
+
+    private void PlayFireAudio(Vector3 pos)
+    {
+        bool playedLayered = false;
+        if (_visualProfile != null)
+        {
+            if (_visualProfile.blasterFireTransient != null)
+            {
+                AudioPoolManager.Instance.PlayOneShot(pos, _visualProfile.blasterFireTransient, 0.72f, 1f, 0.06f, 0.06f);
+                playedLayered = true;
+            }
+            if (_visualProfile.blasterFireSub != null)
+            {
+                AudioPoolManager.Instance.PlayOneShot(pos, _visualProfile.blasterFireSub, 0.55f, 1f, 0.05f, 0.05f);
+                playedLayered = true;
+            }
+            if (_visualProfile.blasterFireTail != null)
+            {
+                AudioPoolManager.Instance.PlayOneShot(pos, _visualProfile.blasterFireTail, 0.4f, 1f, 0.04f, 0.05f);
+            }
+        }
+
+        if (!playedLayered && _fireSound != null && _audioSource != null && _audioSource.isActiveAndEnabled)
+        {
+            _audioSource.pitch = Random.Range(0.94f, 1.06f);
+            _audioSource.PlayOneShot(_fireSound);
+        }
+    }
+
+    private void SpawnMuzzleEffects(Vector3 muzzlePos, Quaternion rot, Vector3 dir)
+    {
+        GameObject muzzleVfx = _muzzleFlashOverride != null
+            ? _muzzleFlashOverride
+            : (_visualProfile != null ? _visualProfile.blasterMuzzleVFX : null);
+
+        if (muzzleVfx != null)
+        {
+            VfxPoolManager.Instance.SpawnTimed($"Muzzle_{muzzleVfx.name}", muzzleVfx, muzzlePos, rot, 0.35f, _muzzle);
+        }
+
+        Color flashCol = _visualProfile != null
+            ? _visualProfile.blasterColor
+            : (_isPlayerWeapon ? new Color(0.25f, 0.85f, 1f, 1f) : new Color(1f, 0.38f, 0.1f, 1f));
+        DynamicCombatLighting.Instance.MuzzleFlash(muzzlePos, flashCol, _isPlayerWeapon ? 1.15f : 0.75f);
+
+        if (_isPlayerWeapon && _cameraJuice != null)
+        {
+            _cameraJuice.TriggerMuzzleFlashImpulse(-dir);
+        }
+    }
+
+    private void UpdateBarrelHeatGlow()
+    {
+        if (_barrelHeatRenderer == null) return;
+        if (_barrelMpb == null) _barrelMpb = new MaterialPropertyBlock();
+        _barrelHeatRenderer.GetPropertyBlock(_barrelMpb);
+        Color glow = Color.Lerp(Color.black, new Color(3.2f, 0.55f, 0.1f, 1f), _heat * _heat);
+        _barrelMpb.SetColor(PropEmissionColor, glow);
+        _barrelHeatRenderer.SetPropertyBlock(_barrelMpb);
+    }
+
+    private bool IsFriendlyTarget(Transform target)
+    {
+        if (target == null) return true;
+        int playerLayer = LayerMask.NameToLayer("Player");
+        int playerShieldLayer = LayerMask.NameToLayer("PlayerShield");
+        int enemyLayer = LayerMask.NameToLayer("Enemy");
+        int enemyShieldLayer = LayerMask.NameToLayer("EnemyShield");
+        int layer = target.gameObject.layer;
+        // Player weapon: don't target player/friendly layers
+        if (_isPlayerWeapon)
+            return layer == playerLayer || layer == playerShieldLayer;
+        // AI weapon: don't target enemy layers
+        return layer == enemyLayer || layer == enemyShieldLayer;
     }
 }

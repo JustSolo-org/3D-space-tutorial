@@ -1,9 +1,12 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Orchestrates the active 10-mission campaign run: waves, survival timer, target asteroids, victory/defeat, and star ratings.
+/// Orchestrates the 12-mission campaign: additive mission scene loading, waves, survival timer,
+/// target asteroids, VIP defend/escort setup, victory/defeat, and star ratings.
 /// </summary>
 public class MissionManager : MonoBehaviour
 {
@@ -16,6 +19,7 @@ public class MissionManager : MonoBehaviour
 
     public MissionDefinition CurrentMission { get; private set; }
     public bool IsMissionActive { get; private set; }
+    public bool IsTransitioningMission { get; private set; }
     public int CurrentWaveIndex { get; private set; }
     public int TotalKills { get; private set; }
     public int WaveKills { get; private set; }
@@ -25,9 +29,21 @@ public class MissionManager : MonoBehaviour
 
     private EnemyShipManager _enemyManager;
     private DamageHandler _playerHull;
-    private readonly List<DamageHandler> _targetAsteroids = new List<DamageHandler>();
+    private readonly List<Asteroid> _targetAsteroids = new List<Asteroid>();
+    private readonly HashSet<EntityId> _targetAsteroidIds = new HashSet<EntityId>();
     private float _spawnCooldown;
     private bool _finished;
+    private SpaceStationController _activeStation;
+    private EscortShipController _activeEscort;
+    private Coroutine _missionLoadCoroutine;
+
+    public Transform ActiveVipTarget { get; private set; }
+    public string ActiveVipRoleLabel { get; private set; }
+
+    public bool IsMissionTarget(EntityId id)
+    {
+        return id != EntityId.None && _targetAsteroidIds.Contains(id);
+    }
 
     private void Awake()
     {
@@ -37,21 +53,61 @@ public class MissionManager : MonoBehaviour
             return;
         }
         Instance = this;
+        
+        // Subscribe to player spawn events to handle race conditions
+        PlayerShipRegistry.OnPlayerRegistered += OnPlayerRegistered;
     }
 
     private void OnDestroy()
     {
         if (Instance == this) Instance = null;
+        if (_missionLoadCoroutine != null)
+        {
+            StopCoroutine(_missionLoadCoroutine);
+            _missionLoadCoroutine = null;
+        }
         UnsubscribePlayer();
+        UnsubscribeVip();
+        ClearMissionAsteroids();
+        PlayerShipRegistry.OnPlayerRegistered -= OnPlayerRegistered;
+    }
+
+    private void OnPlayerRegistered(ShipControl player)
+    {
+        // If mission is active and player wasn't bound yet, bind now
+        if ((IsMissionActive || IsTransitioningMission) && _playerHull == null)
+        {
+            BindPlayer();
+            if (CurrentMission != null && ActiveVipTarget != null)
+            {
+                Vector3 vipPos = ActiveVipTarget.position;
+                if (CurrentMission.ObjectiveType == MissionObjectiveType.DefendStructure)
+                {
+                    PositionPlayerNear(vipPos + new Vector3(0f, 90f, -460f), vipPos);
+                }
+                else if (CurrentMission.ObjectiveType == MissionObjectiveType.EscortConvoy && _activeEscort != null)
+                {
+                    PositionPlayerNear(vipPos + new Vector3(-75f, 30f, -90f), vipPos + _activeEscort.transform.forward * 300f);
+                }
+            }
+        }
     }
 
     public void StartMission(int missionNumber)
     {
+        if (_missionLoadCoroutine != null)
+        {
+            StopCoroutine(_missionLoadCoroutine);
+            _missionLoadCoroutine = null;
+        }
+
         UnsubscribePlayer();
+        UnsubscribeVip();
         ClearMissionAsteroids();
 
         CurrentMission = MissionCatalog.Get(missionNumber);
-        IsMissionActive = true;
+        IsMissionActive = false;
+        IsTransitioningMission = true;
         _finished = false;
         CurrentWaveIndex = 0;
         TotalKills = 0;
@@ -64,11 +120,73 @@ public class MissionManager : MonoBehaviour
         _enemyManager = FindAnyObjectByType<EnemyShipManager>();
         if (_enemyManager != null)
         {
+            _enemyManager.ClearAllEnemies();
             _enemyManager.SetMissionControlled(true, OnMissionEnemyDestroyed);
         }
 
+        _missionLoadCoroutine = StartCoroutine(LoadEnvironmentAndBeginMission(CurrentMission));
+    }
+
+    private IEnumerator LoadEnvironmentAndBeginMission(MissionDefinition mission)
+    {
+        string targetSceneName = mission != null ? mission.SceneName : string.Empty;
+        Scene loadedEnvScene = default;
+
+        if (!string.IsNullOrEmpty(targetSceneName))
+        {
+            // Unload any previously loaded additive mission environment scenes that don't match the requested mission.
+            for (int i = SceneManager.sceneCount - 1; i >= 0; i--)
+            {
+                Scene openScene = SceneManager.GetSceneAt(i);
+                if (!openScene.IsValid() || !openScene.isLoaded) continue;
+                if (openScene.name.StartsWith("Mission_", StringComparison.OrdinalIgnoreCase) &&
+                    !string.Equals(openScene.name, targetSceneName, StringComparison.OrdinalIgnoreCase))
+                {
+                    AsyncOperation unloadOp = SceneManager.UnloadSceneAsync(openScene);
+                    if (unloadOp != null)
+                    {
+                        while (!unloadOp.isDone) yield return null;
+                    }
+                }
+            }
+
+            Scene existing = SceneManager.GetSceneByName(targetSceneName);
+            if (existing.IsValid() && existing.isLoaded)
+            {
+                loadedEnvScene = existing;
+            }
+            else if (Application.CanStreamedLevelBeLoaded(targetSceneName))
+            {
+                AsyncOperation loadOp = SceneManager.LoadSceneAsync(targetSceneName, LoadSceneMode.Additive);
+                if (loadOp != null)
+                {
+                    while (!loadOp.isDone) yield return null;
+                }
+                loadedEnvScene = SceneManager.GetSceneByName(targetSceneName);
+            }
+            else
+            {
+                Debug.LogWarning($"[MissionManager] Environment scene '{targetSceneName}' is not in Build Settings; falling back to active scene.");
+            }
+        }
+
+        if (loadedEnvScene.IsValid() && loadedEnvScene.isLoaded)
+        {
+            SceneManager.SetActiveScene(loadedEnvScene);
+        }
+
+        SkyboxSetter skyboxSetter = FindAnyObjectByType<SkyboxSetter>();
+        if (skyboxSetter != null)
+        {
+            skyboxSetter.SyncFromActiveScene(mission != null ? mission.MissionNumber : 1);
+        }
+
         BindPlayer();
-        SetupMissionEnvironment();
+        SetupMissionEnvironment(loadedEnvScene);
+
+        IsTransitioningMission = false;
+        IsMissionActive = true;
+        _missionLoadCoroutine = null;
 
         MissionStarted?.Invoke(CurrentMission);
         AnyMissionStarted?.Invoke(CurrentMission);
@@ -77,9 +195,19 @@ public class MissionManager : MonoBehaviour
 
     private void BindPlayer()
     {
-        GameObject player = GameObject.FindWithTag("Player");
-        if (player == null) return;
-        _playerHull = player.GetComponent<DamageHandler>();
+        // Try PlayerShipRegistry first (no FindWithTag)
+        if (PlayerShipRegistry.ActiveTelemetry is ShipControl shipControl)
+        {
+            _playerHull = shipControl.HullDamageHandler;
+        }
+        else
+        {
+            // Fallback to FindWithTag if registry not ready
+            GameObject player = GameObject.FindWithTag("Player");
+            if (player == null) return;
+            _playerHull = player.GetComponent<DamageHandler>();
+        }
+        
         if (_playerHull != null)
         {
             _playerHull.ObjectDestroyed.AddListener(OnPlayerDestroyed);
@@ -95,43 +223,89 @@ public class MissionManager : MonoBehaviour
         }
     }
 
-    private void SetupMissionEnvironment()
+    private void SetupMissionEnvironment(Scene envScene)
     {
         if (CurrentMission == null) return;
 
-        // Spawn extra asteroid hazards if requested (Missions 3 & 6)
-        if (CurrentMission.ExtraAsteroidsToSpawn > 0 || CurrentMission.TargetAsteroidsCount > 0)
+        ActiveVipTarget = null;
+        ActiveVipRoleLabel = string.Empty;
+
+        // Apply default mission spawn point from environment scene when not overridden by VIP missions.
+        if (CurrentMission.ObjectiveType != MissionObjectiveType.DefendStructure &&
+            CurrentMission.ObjectiveType != MissionObjectiveType.EscortConvoy)
         {
-            var existingHandlers = FindObjectsByType<DamageHandler>();
-            List<DamageHandler> candidateAsteroids = new List<DamageHandler>();
-            for (int i = 0; i < existingHandlers.Length; i++)
+            Transform spawnPoint = FindSpawnPointInScene(envScene);
+            if (spawnPoint != null)
             {
-                var h = existingHandlers[i];
-                if (h == null) continue;
-                if (h.GetComponent<ShipControl>() != null || h.GetComponent<Shield>() != null) continue;
-                if (h.gameObject.layer == LayerMask.NameToLayer("Asteroid") || h.name.Contains("Rock", StringComparison.OrdinalIgnoreCase))
-                {
-                    candidateAsteroids.Add(h);
-                }
+                PositionPlayerNear(spawnPoint.position, spawnPoint.position + (spawnPoint.forward * 300f));
+            }
+        }
+
+        var station = FindAnyObjectByType<SpaceStationController>(FindObjectsInactive.Include);
+        var escort = FindAnyObjectByType<EscortShipController>(FindObjectsInactive.Include);
+
+        if (CurrentMission.ObjectiveType == MissionObjectiveType.DefendStructure && station != null)
+        {
+            _activeStation = station;
+            _activeStation.ResetForMission(enableActiveDefense: true);
+            _activeStation.OnStationDestroyed += OnVipDestroyed;
+            ActiveVipTarget = _activeStation.transform;
+            ActiveVipRoleLabel = "DEFEND";
+            PositionPlayerNear(_activeStation.transform.position + new Vector3(0f, 90f, -460f), _activeStation.transform.position);
+        }
+        else if (station != null)
+        {
+            station.ResetForMission(enableActiveDefense: false);
+        }
+
+        if (CurrentMission.ObjectiveType == MissionObjectiveType.EscortConvoy && escort != null)
+        {
+            _activeEscort = escort;
+            _activeEscort.ResetAndLaunchEscort();
+            _activeEscort.OnEscortDestroyed += OnVipDestroyed;
+            _activeEscort.OnDestinationReached += OnEscortArrived;
+            ActiveVipTarget = _activeEscort.transform;
+            ActiveVipRoleLabel = "ESCORT";
+            Vector3 escortStart = _activeEscort.transform.position;
+            PositionPlayerNear(escortStart + new Vector3(-75f, 30f, -90f), escortStart + _activeEscort.transform.forward * 300f);
+        }
+        else if (escort != null)
+        {
+            escort.HaltEscort();
+            escort.gameObject.SetActive(false);
+        }
+
+        // Select destructible target asteroids for ClearTargetsAndEnemies (Mission 6: Shatter Zone)
+        if (CurrentMission.TargetAsteroidsCount > 0)
+        {
+            var allAsteroids = FindObjectsByType<Asteroid>(FindObjectsInactive.Exclude);
+            List<Asteroid> candidateAsteroids = new List<Asteroid>(allAsteroids.Length);
+            for (int i = 0; i < allAsteroids.Length; i++)
+            {
+                Asteroid ast = allAsteroids[i];
+                if (ast == null) continue;
+                if (envScene.IsValid() && ast.gameObject.scene != envScene) continue;
+                candidateAsteroids.Add(ast);
             }
 
-            // Pick target asteroids for Mission 6 (Shatter Zone)
-            if (CurrentMission.TargetAsteroidsCount > 0 && candidateAsteroids.Count > 0)
+            if (candidateAsteroids.Count > 0)
             {
-                Transform player = GameObject.FindWithTag("Player")?.transform;
+                Transform player = PlayerShipRegistry.PlayerTransform;
                 if (player != null)
                 {
+                    Vector3 playerPos = player.position;
                     candidateAsteroids.Sort((a, b) =>
-                        Vector3.Distance(player.position, a.transform.position)
-                            .CompareTo(Vector3.Distance(player.position, b.transform.position)));
+                        Vector3.Distance(playerPos, a.transform.position)
+                            .CompareTo(Vector3.Distance(playerPos, b.transform.position)));
                 }
 
                 int count = Mathf.Min(CurrentMission.TargetAsteroidsCount, candidateAsteroids.Count);
                 for (int i = 0; i < count; i++)
                 {
-                    DamageHandler targetAst = candidateAsteroids[i];
+                    Asteroid targetAst = candidateAsteroids[i];
                     _targetAsteroids.Add(targetAst);
-                    targetAst.ObjectDestroyed.AddListener(() => OnTargetAsteroidDestroyed(targetAst));
+                    _targetAsteroidIds.Add(targetAst.transform.GetEntityId());
+                    targetAst.Destroyed += OnTargetAsteroidDestroyed;
                     if (targetAst.GetComponent<Targetable>() == null)
                     {
                         targetAst.gameObject.AddComponent<Targetable>();
@@ -145,9 +319,31 @@ public class MissionManager : MonoBehaviour
         }
     }
 
+    private static Transform FindSpawnPointInScene(Scene scene)
+    {
+        if (!scene.IsValid() || !scene.isLoaded) return null;
+        GameObject[] roots = scene.GetRootGameObjects();
+        for (int i = 0; i < roots.Length; i++)
+        {
+            if (roots[i] != null && roots[i].name == "PlayerSpawnPoint")
+            {
+                return roots[i].transform;
+            }
+        }
+        return null;
+    }
+
     private void ClearMissionAsteroids()
     {
+        for (int i = 0; i < _targetAsteroids.Count; i++)
+        {
+            if (_targetAsteroids[i] != null)
+            {
+                _targetAsteroids[i].Destroyed -= OnTargetAsteroidDestroyed;
+            }
+        }
         _targetAsteroids.Clear();
+        _targetAsteroidIds.Clear();
     }
 
     private void Update()
@@ -187,10 +383,83 @@ public class MissionManager : MonoBehaviour
         int active = _enemyManager.ActiveEnemyCount;
         if (WaveSpawned < wave.EnemyCount && active < wave.MaxSimultaneous)
         {
-            _enemyManager.SpawnMissionEnemy(wave.HealthScale, wave.ShieldScale, wave.MinSpawnRange, wave.MaxSpawnRange, wave.IsBoss);
+            Vector3? anchor = ActiveVipTarget != null ? ActiveVipTarget.position : null;
+            float standoff = CurrentMission.ObjectiveType == MissionObjectiveType.DefendStructure ? 290f : 185f;
+            _enemyManager.SpawnMissionEnemy(
+                wave.HealthScale,
+                wave.ShieldScale,
+                wave.MinSpawnRange,
+                wave.MaxSpawnRange,
+                wave.IsBoss,
+                anchor,
+                ActiveVipTarget,
+                standoff);
             WaveSpawned++;
             _spawnCooldown = 1.6f;
         }
+    }
+
+    private void PositionPlayerNear(Vector3 pos, Vector3 lookTarget)
+    {
+        // Use PlayerShipRegistry for player reference (no FindWithTag)
+        Transform player = PlayerShipRegistry.ActiveTelemetry is MonoBehaviour mb
+            ? mb.transform
+            : null;
+            
+        if (player == null) return;
+
+        // Smooth teleport: zero velocity first, then position
+        Rigidbody rb = player.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+            rb.Sleep();
+        }
+
+        player.position = pos;
+        Vector3 dir = (lookTarget - pos).normalized;
+        if (dir.sqrMagnitude > 0.001f)
+        {
+            player.rotation = Quaternion.LookRotation(dir, Vector3.up);
+        }
+
+        if (rb != null)
+        {
+            rb.WakeUp();
+        }
+    }
+
+    private void UnsubscribeVip()
+    {
+        if (_activeStation != null)
+        {
+            _activeStation.OnStationDestroyed -= OnVipDestroyed;
+            _activeStation = null;
+        }
+        if (_activeEscort != null)
+        {
+            _activeEscort.OnEscortDestroyed -= OnVipDestroyed;
+            _activeEscort.OnDestinationReached -= OnEscortArrived;
+            _activeEscort = null;
+        }
+        ActiveVipTarget = null;
+        ActiveVipRoleLabel = string.Empty;
+    }
+
+    private void OnVipDestroyed()
+    {
+        if (!IsMissionActive || _finished) return;
+        string msg = CurrentMission.ObjectiveType == MissionObjectiveType.DefendStructure
+            ? "STATION DESTROYED"
+            : "CONVOY FREIGHTER DESTROYED";
+        CompleteMission(false, msg);
+    }
+
+    private void OnEscortArrived()
+    {
+        if (!IsMissionActive || _finished) return;
+        CompleteMission(true, "CONVOY REACHED JUMP GATE");
     }
 
     private void OnMissionEnemyDestroyed()
@@ -220,11 +489,16 @@ public class MissionManager : MonoBehaviour
         MissionProgressUpdated?.Invoke();
     }
 
-    private void OnTargetAsteroidDestroyed(DamageHandler asteroid)
+    private void OnTargetAsteroidDestroyed(Asteroid asteroid)
     {
+        if (asteroid != null)
+        {
+            asteroid.Destroyed -= OnTargetAsteroidDestroyed;
+            _targetAsteroidIds.Remove(asteroid.transform.GetEntityId());
+            _targetAsteroids.Remove(asteroid);
+        }
         if (!IsMissionActive || _finished) return;
         AsteroidsDestroyed++;
-        _targetAsteroids.Remove(asteroid);
         TryCheckStandardVictory();
         MissionProgressUpdated?.Invoke();
     }
@@ -316,6 +590,17 @@ public class MissionManager : MonoBehaviour
 
             case MissionObjectiveType.ClearTargetsAndEnemies:
                 return $"M{CurrentMission.MissionNumber}: ROCKS {AsteroidsDestroyed}/{CurrentMission.TargetAsteroidsCount}  |  FIGHTERS {TotalKills}/{CurrentMission.TotalEnemyCount}";
+
+            case MissionObjectiveType.DefendStructure:
+                int stShd = _activeStation != null ? Mathf.RoundToInt(_activeStation.ShieldPercent * 100f) : 0;
+                int stHull = _activeStation != null ? Mathf.RoundToInt(_activeStation.HullPercent * 100f) : 0;
+                return $"M{CurrentMission.MissionNumber} DEFEND HUB: KILLS {TotalKills}/{CurrentMission.TotalEnemyCount}  |  SHD {stShd}%  HULL {stHull}%";
+
+            case MissionObjectiveType.EscortConvoy:
+                int esPct = _activeEscort != null ? Mathf.RoundToInt(_activeEscort.RouteProgress * 100f) : 0;
+                int esShd = _activeEscort != null ? Mathf.RoundToInt(_activeEscort.ShieldPercent * 100f) : 0;
+                int esHull = _activeEscort != null ? Mathf.RoundToInt(_activeEscort.HullPercent * 100f) : 0;
+                return $"M{CurrentMission.MissionNumber} ESCORT: GATE {esPct}%  |  AEGIS SHD {esShd}%  HULL {esHull}%";
 
             default:
                 string waveLabel = CurrentWaveIndex < CurrentMission.Waves.Count

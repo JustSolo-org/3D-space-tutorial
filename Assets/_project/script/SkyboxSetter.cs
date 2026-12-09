@@ -19,11 +19,11 @@ public class SkyboxSetter : MonoBehaviour
 
         if (MissionManager.Instance != null && MissionManager.Instance.CurrentMission != null)
         {
-            ApplyMissionSkybox(MissionManager.Instance.CurrentMission.MissionNumber);
+            SyncFromActiveScene(MissionManager.Instance.CurrentMission.MissionNumber);
         }
         else
         {
-            ChangeSkybox(0);
+            SyncFromActiveScene(0);
         }
     }
 
@@ -35,14 +35,30 @@ public class SkyboxSetter : MonoBehaviour
     private void OnMissionStarted(MissionDefinition mission)
     {
         if (mission == null) return;
-        ApplyMissionSkybox(mission.MissionNumber);
+        SyncFromActiveScene(mission.MissionNumber);
     }
 
-    private void ApplyMissionSkybox(int missionNumber)
+    /// <summary>
+    /// Aligns Background Camera's Skybox component with the active mission scene's RenderSettings.skybox,
+    /// falling back to the indexed material list when an additive scene has none configured.
+    /// </summary>
+    public void SyncFromActiveScene(int missionNumber = 0)
     {
-        if (_skyboxMaterials == null || _skyboxMaterials.Count == 0) return;
-        int index = Mathf.Abs(missionNumber - 1) % _skyboxMaterials.Count;
-        ChangeSkybox(index);
+        Material sceneSky = RenderSettings.skybox;
+        if (sceneSky != null && sceneSky.name != "Default-Skybox")
+        {
+            if (_skybox != null)
+            {
+                _skybox.material = sceneSky;
+            }
+            return;
+        }
+
+        if (_skyboxMaterials != null && _skyboxMaterials.Count > 0)
+        {
+            int index = missionNumber > 0 ? Mathf.Abs(missionNumber - 1) % _skyboxMaterials.Count : 0;
+            ChangeSkybox(index);
+        }
     }
 
     public void ChangeSkybox(int skyBox)

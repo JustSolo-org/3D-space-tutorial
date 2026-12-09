@@ -1,121 +1,101 @@
-# 3D Space Shooter — Unity
+# Starfall Interceptor — 3D Tactical Space Combat Game
 
-Unity 3D space shooter game built to learn core game development concepts — ship movement, weapon systems, enemy AI, particle effects, and UI — via a guided tutorial series, with custom features added on top.
-
-Built by following [**Make a 3D Space Shooter in Unity**](https://www.youtube.com/playlist?list=PLHcOLPSLOK7PNvLAdnqicE_BeqoNH7Zwz) by **Midnite Oil Software LLC**, with commits made incrementally per feature — the commit history itself is a build log showing how the project was put together, module by module.
+**Starfall Interceptor** is a cross-platform 3D tactical space fighter game built in **Unity 6 (`6000.6.0f1`)** with the **Universal Render Pipeline (URP)**, **C#**, and **Unity's New Input System**. What began as a foundational Unity space-shooter learning project was architected and expanded into a full **12-mission, 4-act campaign** targeting both **Desktop (Windows)** and **Android Mobile**, featuring a PID-assisted flight instructor, predictive ballistics, custom URP shaders and VFX, layered spatial audio, and a customizable mobile HUD.
 
 ---
 
-## 📌 About
+## Key Engineering Highlights
 
-This project covers the core building blocks of a 3D game in Unity:
-
-- Player ship movement and controls
-- Shooting / weapons systems
-- Enemy ships with AI and collision avoidance
-- Particle effects and visual polish
-- Materials, lighting, and camera setup
-- Music and sound effects
-- UI (HUD, score, health, menus)
-
-Built primarily as a learning project to strengthen my Unity + C# fundamentals, with some personal tweaks and additional features layered on top of the base tutorial (noted below).
+- **Ship-Agnostic Flight & Telemetry Architecture:** Decoupled gameplay systems using `IShipTelemetry`, `PlayerShipRegistry`, `ShipMountRig` (auto-discovered hardpoints), `ShipDataSo` (physics/weapon ScriptableObjects), and `ShipVisualProfile` so player and AI ships share modular propulsion, shield, weapon, and HUD pipelines.
+- **Strategy-Pattern Cross-Platform Controls + PID Instructor:** Unified `IMovementControls` and `IWeaponControls` interfaces across **Desktop** (mouse/keyboard), **Gamepad**, **AI** (`CollisionAvoidance` + `PIDController`), and **Mobile** (`MobileMovementControls` with touch virtual stick, `AttitudeSensor`/gyroscope steering, exponential precision curves, and WEP boost).
+- **12-Mission, 4-Act Campaign System:** Additive scene streaming (`Mission_01`–`Mission_12`) orchestrated by `MissionManager` and `MissionCatalog` across 6 objective modes (*Eliminate Waves*, *Survive Timer*, *Clear Targets & Enemies*, *Boss Showdown*, *Defend Structure*, and *Escort Convoy*), with persistent star ratings (`CampaignProgress`).
+- **Predictive Ballistics & Homing Ordnance:** Dual-blaster thermal/capacitor simulation with staggered firing, lock-on radar seeker (`RadarScreen`), alternating `MissileLauncher` racks with cold-gas ejection + delayed motor ignition (`Missile`), and quadratic intercept prediction (`TargetIndicator.TryCalculateInterceptPosition`).
+- **Tactical Flight HUD & Runtime Android HUD Customizer:** Multi-layer uGUI/TMP flight instrumentation (`SC_FlightHUD`, `SC_PitchLadder`, `SC_FlightPathMarker`, `SC_GunLeadPipper`, `SC_HeadingCompass`, `SC_TelemetryTapes`, `SC_RWRThreatRing`, `CombatReticleUI`, `SafeAreaFitter`) paired with an interactive drag-and-resize **Android HUD Layout Customizer** (`MobileHudCustomizer`, `MobileHudLayoutStore`) persisted via `PlayerPrefs`.
+- **Custom URP Shaders, Pooled VFX & Layered Spatial Audio:** Custom shaders for energy shields (hit-ripple arrays via `MaterialPropertyBlock`), engine plumes, heat haze, boost slipstreams, plasma bolts, and planetary atmospheres/rings; object-pooled VFX (`VfxPoolManager`), detachable multi-layer sleek blue missile trails (`SC_MissilePlume`, `SC_DetachableTrail`), dynamic combat lighting (`DynamicCombatLighting`), Cinemachine camera impulses (`SC_CameraJuice`), and pooled 3D audio (`AudioPoolManager`, `SoundManager`, `MusicManager`).
 
 ---
 
-## 🎥 Tutorial Credit
+## Tech Stack
 
-This project follows the tutorial series by **Midnite Oil Software LLC**:
-🔗 [YouTube Playlist](https://www.youtube.com/playlist?list=PLHcOLPSLOK7PNvLAdnqicE_BeqoNH7Zwz)
-🔗 [Midnite Oil Software Website](https://midniteoilsoftware.com/)
-
-All credit for the original tutorial design and teaching goes to the creator. This repo represents my own implementation while following along, plus any modifications/features noted in the changelog below.
-
----
-
-## 🎯 Skills Demonstrated
-
-- C# scripting for gameplay systems (movement, weapons, spawning, damage)
-- Enemy AI logic, including basic collision avoidance
-- Unity component architecture (prefabs, ScriptableObjects, event-driven systems)
-- Particle systems, materials, and lighting for visual feedback
-- UI/UX implementation (HUD, menus, game state screens)
-- Git & Git LFS for version control on a binary-heavy project
-- Incremental, feature-based commit workflow
+| Category | Technology / Package |
+|---|---|
+| Engine | Unity `6000.6.0f1` (Universal Render Pipeline `17.6.0`) |
+| Language | C# |
+| Input | Unity Input System (`1.20.0`) — Keyboard/Mouse, Gamepad, Touch, Gyroscope/Attitude |
+| Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
+| UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
+| VFX / Shaders | URP ShaderLab / HLSL, Visual Effect Graph (`17.6.0`), TrailRenderer |
+| Target Platforms | Windows Desktop, Android (`StarFallIntercepter_V1.0`–`V2.4` APKs) |
+| Version Control | Git & Git LFS |
 
 ---
 
-## 🛠️ Built With
+## Campaign & Environments
 
-- **Unity 6000.4.8f1** 
-- **C#**
-- **Git LFS** for binary asset version control
+| Act | Missions | Highlights |
+|---|---|---|
+| **Act I — Flight School & Border Patrol** | M1 *First Sortie*, M2 *Missile Lock*, M3 *Debris Field* | Orbital patrol above Earth (`Sky_LowEarthOrbit`), long-range missile lock (`Sky_DeepVoidGalaxies`), asteroid belt navigation |
+| **Act II — Sector Defense & Escalation** | M4 *Two-Ship Intercept*, M5 *Hold the Line*, M6 *Shatter Zone*, M7 *Heavy Interceptor* | Multi-wave wing pairs (`Sky_CobaltNebula`), timed survival, target asteroid demolition (`Sky_SolarDustNebula`), armored mini-boss |
+| **Act III — Strike Force & Final Showdown** | M8 *Furball*, M9 *Blackout Gauntlet*, M10 *Operation Starfall* | High-density dogfights (`Sky_VioletStarfield`), timed veteran intercept, 3-stage Command Gunship showdown |
+| **Act IV — Deep Orbit Defense & Escort** | M11 *Orbital Bastion*, M12 *Iron Lifeline* | Defend *Orbital Hub Alpha* (`SpaceStationController`) in Low Earth Orbit; escort *HMS Aegis* (`EscortShipController`) to the Warp Gate |
 
 ---
 
-## 📂 Project Setup
+## Project Structure
 
-1. Clone the repo:
+```text
+Assets/_project/
+├── Audio/                  # Music & laser/combat SFX
+├── Data/                   # ShipDataSo & ShipVisualProfile assets (Kestrel, Sparrow, Escort)
+├── Fonts/                  # Orbitron SDF font assets
+├── Materials/              # Ship, world, planet & VFX materials
+├── prefab/                 # Ships, Weapons (Missile, Blaster, Turret), World props, UI
+├── Resources/              # HUD icons & HUDTheme presets (Cyan, Amber, Green, Red, White)
+├── Scenes/                 # MainMenu, Main, and additive Mission_01..Mission_12 scenes
+├── script/
+│   ├── Asteroid/           # Destructible & fracturing asteroids
+│   ├── Camera/             # SC_CameraJuice (FOV, impulse, space dust)
+│   ├── Core/               # IShipTelemetry, PlayerShipRegistry, ShipMountRig, VfxPoolManager
+│   ├── Effects/            # Engine/wingtip VFX, boost slipstream, detachable missile trails
+│   ├── Managers/           # GameManager, GameSettings, CameraManager, UIManager, Sound/Music
+│   ├── Missions/           # MissionCatalog, MissionDefinition, MissionManager, CampaignProgress
+│   ├── ship controle/      # Desktop, Gamepad, Mobile (Touch/Gyro PID), AI & Shield controllers
+│   ├── ShipSystems/        # DamageHandler, DamageDelegator, RadarScreen, HealthBar
+│   ├── UI/                 # StartMenuUI, MobileHUDUI, MobileHudCustomizer, CombatReticleUI, HUD/
+│   ├── Weapons/            # Blaster, Projectile, Missile, MissileLauncher, Turret
+│   └── World/              # PlanetController, SpaceStationController, EscortShipController
+├── Shaders/                # Custom URP shaders (Shield, Plume, HeatHaze, PlasmaBolt, Planet/Ring)
+├── Skyboxes/               # 5 CC0 space & orbital skybox sets + materials
+└── VFX/                    # Blaster, Engine, Missile (SC_MissilePlume), Shield & Camera VFX prefabs
+```
+
+---
+
+## Setup & Controls
+
+1. Clone the repository with [Git LFS](https://git-lfs.com):
    ```bash
-   git clone https://github.com/yourusername/your-repo.git
-   ```
-2. Make sure [Git LFS](https://git-lfs.com) is installed:
-   ```bash
+   git clone https://github.com/JustSolo-org/3D-space-tutorial.git
+   cd "3D-space-tutorial"
    git lfs install
    git lfs pull
    ```
-3. Open the project folder in Unity Hub with a matching Unity version.
+2. Open the project in **Unity `6000.6.0f1`** via Unity Hub.
+3. Open `Assets/_project/Scenes/MainMenu.unity` (or `Assets/_project/Scenes/Main.unity`) and press **Play**.
+4. **Controls:**
+   - **Desktop:** Mouse pointer steering, `W/S` or `Up/Down` throttle, `Q/E` roll, `Left Shift` boost/WEP, `Left Click` blasters, `Right Click` missile, `C` cursor toggle, `Esc` / `F1` pause.
+   - **Gamepad:** Right stick pitch/yaw, Left stick Y throttle, `LB/RB` roll, `L3` boost, triggers/face buttons fire.
+   - **Android / Mobile:** Virtual aim stick or Gyroscope steering, vertical throttle slider, WEP boost, roll buttons, Auto-Fire toggle, Zoom, Camera toggle, and customizable button layout (**Settings / Pause → Customize HUD**).
 
 ---
 
-## ✅ Progress Checklist
+## Credits & Third-Party Licenses
 
-> Updated as I move through the tutorial. Rename items to match actual video titles as I go.
-
-- [x] Project setup & folder structure
-- [x] Player ship model, movement & controls
-- [x] Camera setup / follow behavior
-- [x] Basic shooting / weapon system
-- [-] Basic astroid /explosion
-- [ ] Enemy ship spawning
-- [ ] Enemy AI & collision avoidance
-- [ ] Health / damage system
-- [ ] Particle effects (explosions, thrusters, muzzle flash)
-- [ ] Materials & lighting pass
-- [ ] Music & sound effects
-- [ ] UI — HUD (score, health)
-- [ ] UI — Main menu / game over screen
-- [ ] Game state management (win/lose/restart)
-- [ ] Polish pass / bug fixes
-- [ ] Build & export
+- **Tutorial Foundation:** Originally started while following the [**Make a 3D Space Shooter in Unity**](https://www.youtube.com/playlist?list=PLHcOLPSLOK7PNvLAdnqicE_BeqoNH7Zwz) series by **Midnite Oil Software LLC**, then substantially expanded with custom campaign, mobile, shader, HUD, and audio systems.
+- **Free / CC0 / MIT Assets:** All third-party textures, audio clips, and skyboxes are documented with sources and licenses in [Assets/ThirdParty_Free/SOURCES.md](Assets/ThirdParty_Free/SOURCES.md).
 
 ---
 
-## ✨ Added Beyond the Tutorial
-
-> List any features/changes that go beyond what's taught in the series.
-
-- _(e.g. added power-ups, added a boss enemy, changed control scheme, etc.)_
-
----
-
-## 📝 Changelog
-
-Rough log of major milestones — mirrors the commit history.
-
-### [Unreleased]
-- Initial project setup with Git LFS configured
-
-### [Alpha 0.1]
-- Implemented weapons system (Blaster) for the player, added projectile with basic emission and trail , 
-   **Bug Found** - the gun pushed the entire spaceship back (unintentional recoil)
-
-## [Alpha 0.1.1]
-- Implemented weapons system (Blaster) for the player, added projectile with basic emission and trail , 
-   **Bug fixed** - the gun pushed the entire spaceship back (unintentional recoil) colition between the ship and projectile fixed by seperating the on diffrent layers 
----
-
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
-
-> **Note:** This project was built while following a tutorial series by Midnite Oil Software LLC. The creator has stated tutorial source code may be used freely (per the [playlist description](https://www.youtube.com/playlist?list=PLHcOLPSLOK7PNvLAdnqicE_BeqoNH7Zwz)). Credit for the original tutorial design and teaching belongs to Midnite Oil Software LLC; the MIT license above applies to this repo's implementation and any original additions.
