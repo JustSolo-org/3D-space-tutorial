@@ -21,13 +21,18 @@ public class DamageDelegator : MonoBehaviour, IDamageable
             }
         }
 
-        // Fallback: if no delegates assigned or found, delegate directly to the root object's IDamageable
+        // Fallback: if no delegates assigned or found, walk parent chain to nearest ancestor IDamageable
         if (_damageReceivers.Count == 0)
         {
-            var rootDamageable = transform.root.GetComponent<IDamageable>();
-            if (rootDamageable != null && (rootDamageable as MonoBehaviour) != this)
+            Transform p = transform.parent;
+            while (p != null)
             {
-                _damageReceivers.Add(rootDamageable);
+                if (p.TryGetComponent<IDamageable>(out var parentDamageable) && (parentDamageable as MonoBehaviour) != this)
+                {
+                    _damageReceivers.Add(parentDamageable);
+                    break;
+                }
+                p = p.parent;
             }
         }
     }

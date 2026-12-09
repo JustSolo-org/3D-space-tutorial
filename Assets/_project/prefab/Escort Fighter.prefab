@@ -712,6 +712,9 @@ MonoBehaviour:
   _coolRateIdle: 0.34
   _coolRateFiring: 0.14
   _unjamThreshold: 0.35
+  _barrelHeatRenderer: {fileID: 0}
+  _muzzleFlashOverride: {fileID: 0}
+  _usePooling: 1
   _enableGimbalAssist: 1
   _gimbalAssistAngle: 3.2
   _autoFireEnabled: 0
@@ -2381,6 +2384,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NewAssembly::ShipEngine
   _thruster: {fileID: 4691902504330059409}
+  _vfxController: {fileID: 0}
+  _engineTrailVFX: {fileID: 0}
+  _engineBoostVFX: {fileID: 0}
+  _throttleProperty: Throttle
+  _afterburnerProperty: Afterburner
+  _engineColorProperty: EngineColor
+  _engineIdleClip: {fileID: 0}
+  _engineThrustClip: {fileID: 0}
+  _engineBoostIgnitionClip: {fileID: 0}
+  _engineBoostClip: {fileID: 0}
+  _engineLight: {fileID: 0}
 --- !u!1 &2000466422558491963
 GameObject:
   m_ObjectHideFlags: 0
@@ -4205,6 +4219,7 @@ GameObject:
   - component: {fileID: 6844145872154126972}
   - component: {fileID: 5168670745601661639}
   - component: {fileID: 3222485766136169162}
+  - component: {fileID: 5945966477809545755}
   m_Layer: 6
   m_Name: Escort Fighter
   m_TagString: Player
@@ -4290,6 +4305,8 @@ MonoBehaviour:
   _movementControls: {fileID: 0}
   _weaponControls: {fileID: 0}
   _shipData: {fileID: 11400000, guid: 727060f8e1b7c0c4db82dfe5e59a7c8f, type: 2}
+  _visualProfile: {fileID: 11400000, guid: b90322983b29b404781f07d61375df9d, type: 2}
+  _mountRig: {fileID: 5945966477809545755}
   _shield: {fileID: 9100000000000000006}
   _engines:
   - {fileID: 6784255520251104602}
@@ -6579,6 +6596,102 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 3DSpaceShooter::DamageHandler
   _explosionPrefab: {fileID: 428936503941490362, guid: a41f658828419324fa5b6ce70fe1e612, type: 3}
+--- !u!114 &5945966477809545755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4183230499420677219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fad1ba19f1d48445b0f8374d6e2ac43, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 3DSpaceShooter::ShipMountRig
+  m_engineNozzles:
+  - {fileID: 6625739788765861739}
+  - {fileID: 3315698978548526565}
+  m_blasterMuzzles:
+  - {fileID: 4278093531819505991}
+  - {fileID: 1973873306729049146}
+  m_missileHardpoints: []
+  m_wingtipTrails: []
+  m_cockpitAnchor: {fileID: 1830664588727028914}
+  m_followAnchor: {fileID: 0}
+  m_hullRenderers:
+  - {fileID: 9100000000000000004}
+  - {fileID: 9100000000000000013}
+  - {fileID: 448590073675761386}
+  - {fileID: 4868195177465381747}
+  - {fileID: 1015273790799101911}
+  - {fileID: 7076704033295389199}
+  - {fileID: 2138560123581146533}
+  - {fileID: 1830782179376795732}
+  - {fileID: 8432753542838259403}
+  - {fileID: 5603804565465891742}
+  - {fileID: 2545688683654190902}
+  - {fileID: 3686730588579483095}
+  - {fileID: 6722848055124431175}
+  - {fileID: 451468452680627673}
+  - {fileID: 6842731373542294429}
+  - {fileID: 6614073975768895248}
+  - {fileID: 2433046647867581374}
+  - {fileID: 5591044006595041812}
+  - {fileID: 7496162770779589679}
+  - {fileID: 6179058707546372346}
+  - {fileID: 6341356453523738956}
+  - {fileID: 8513926551047786781}
+  - {fileID: 453417651967592914}
+  - {fileID: 5187390298311153182}
+  - {fileID: 1194757297273672573}
+  - {fileID: 7780357970461693571}
+  - {fileID: 5349848180664401913}
+  - {fileID: 5566405017665487934}
+  - {fileID: 6228087402708879788}
+  - {fileID: 8360505369371001053}
+  - {fileID: 1784488757962171357}
+  - {fileID: 6435677833982095154}
+  - {fileID: 1817106707127752652}
+  - {fileID: 3103811713616678693}
+  - {fileID: 3447412333740605905}
+  - {fileID: 8617462060356473768}
+  - {fileID: 327913392445241588}
+  - {fileID: 4214581148432436504}
+  - {fileID: 2173826558272965012}
+  - {fileID: 1928730781741714353}
+  - {fileID: 6651933262343462847}
+  - {fileID: 4177601970963931640}
+  - {fileID: 236888306398891127}
+  - {fileID: 8252097677294235496}
+  - {fileID: 8644298738871970528}
+  - {fileID: 3900765102817491856}
+  - {fileID: 1712278783677669148}
+  - {fileID: 7337900605785725192}
+  - {fileID: 6005758248987048288}
+  - {fileID: 3183677655751622102}
+  - {fileID: 214709316714804552}
+  - {fileID: 3503765890501772337}
+  - {fileID: 3901948495802934226}
+  - {fileID: 4049690631727461712}
+  - {fileID: 3776488984656657975}
+  - {fileID: 3388017516792799110}
+  - {fileID: 2454031221431710524}
+  - {fileID: 2829521326728202513}
+  - {fileID: 7066410370149426612}
+  - {fileID: 5364550225759546608}
+  - {fileID: 6564036943578796106}
+  - {fileID: 6898800698957277864}
+  - {fileID: 702836181594194540}
+  - {fileID: 504681513069909692}
+  - {fileID: 6430280773868136167}
+  - {fileID: 2540186056927679644}
+  - {fileID: 4735449571624470302}
+  - {fileID: 5052593137076943781}
+  - {fileID: 8394103928643078603}
+  - {fileID: 313285955375342468}
+  - {fileID: 5209651895939283497}
+  - {fileID: 564375389891205307}
+  - {fileID: 4582955026745920691}
 --- !u!1 &4320609220880480491
 GameObject:
   m_ObjectHideFlags: 0
@@ -10222,6 +10335,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NewAssembly::ShipEngine
   _thruster: {fileID: 8868742349775306064}
+  _vfxController: {fileID: 0}
+  _engineTrailVFX: {fileID: 0}
+  _engineBoostVFX: {fileID: 0}
+  _throttleProperty: Throttle
+  _afterburnerProperty: Afterburner
+  _engineColorProperty: EngineColor
+  _engineIdleClip: {fileID: 0}
+  _engineThrustClip: {fileID: 0}
+  _engineBoostIgnitionClip: {fileID: 0}
+  _engineBoostClip: {fileID: 0}
+  _engineLight: {fileID: 0}
 --- !u!1 &7644270700036546259
 GameObject:
   m_ObjectHideFlags: 0
@@ -12076,6 +12200,9 @@ MonoBehaviour:
   _coolRateIdle: 0.34
   _coolRateFiring: 0.14
   _unjamThreshold: 0.35
+  _barrelHeatRenderer: {fileID: 0}
+  _muzzleFlashOverride: {fileID: 0}
+  _usePooling: 1
   _enableGimbalAssist: 1
   _gimbalAssistAngle: 3.2
   _autoFireEnabled: 0
@@ -12337,7 +12464,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 852920bfa4081ac448ea585eb470dcdd, type: 2}
+  - {fileID: 2100000, guid: 5acfc8455917a5644aa95b7c24edea8f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12422,13 +12549,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f6490eeffa493d248ac401b563c0c345, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageHandler: {fileID: 9100000000000000008}
-  _flashColor: {r: 0.4481132, g: 1, b: 0.94589347, a: 0.5254902}
-  _fadeOutTime: 0.5
-  _minIntensity: -10
-  _maxIntensity: 5
   _maxHealth: 5000
+  _regenDelay: 3
+  _regenRate: 50
+  _shieldMaterial: {fileID: 2100000, guid: 5acfc8455917a5644aa95b7c24edea8f, type: 2}
+  _maxRipples: 8
+  _flashColor: {r: 0.4481132, g: 1, b: 0.94589347, a: 0.5254902}
   _explosionPrefab: {fileID: 3333102279300378262, guid: 1122f18a74a423749ae0387b3c34eebf, type: 3}
+  _shieldHitVFX: {fileID: 6700411720243043610, guid: e501d348d019f784183313b261a130c2, type: 3}
+  _shieldBreakVFX: {fileID: 7752674638245174807, guid: 0ad2fd76660dcf4479bf1d36cf36781b, type: 3}
+  _shieldHitSFX: {fileID: 8300000, guid: 7bf44f52d63640b489db1763131babde, type: 3}
+  _shieldBreakSFX: {fileID: 8300000, guid: aa5e7da9f585ed142b46041a7da2caae, type: 3}
+  _shieldRechargeSFX: {fileID: 8300000, guid: fc42771c645d294409057e68effe5441, type: 3}
 --- !u!114 &9100000000000000008
 MonoBehaviour:
   m_ObjectHideFlags: 0

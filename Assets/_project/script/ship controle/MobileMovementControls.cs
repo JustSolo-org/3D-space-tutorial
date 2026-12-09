@@ -9,14 +9,14 @@ public class MobileMovementControls : MovementControlsBase
     [Header("Instructor PID")]
     [SerializeField] private PIDController _pitchPid = new PIDController();
     [SerializeField] private PIDController _yawPid = new PIDController();
-    [SerializeField] private float _maxAngleErrorDegrees = 25f;
-    [SerializeField] [Range(0f, 1.5f)] private float _autoBankStrength = 0.75f;
+    [SerializeField] private float _maxAngleErrorDegrees = 32f;
+    [SerializeField] [Range(0f, 1.5f)] private float _autoBankStrength = 1.0f;
 
     [Header("Virtual Pointer Aim")]
-    [SerializeField] [Range(0.2f, 0.85f)] private float _maxAimOffset = 0.55f;
-    [SerializeField] private float _aimReturnSpeed = 7f;
-    [SerializeField] private float _aimSmoothing = 14f;
-    [SerializeField] private float _rollSmoothing = 6f;
+    [SerializeField] [Range(0.2f, 0.85f)] private float _maxAimOffset = 0.72f;
+    [SerializeField] private float _aimReturnSpeed = 3.5f;
+    [SerializeField] private float _aimSmoothing = 12f;
+    [SerializeField] private float _rollSmoothing = 7f;
 
     [Header("WEP Boost")]
     [SerializeField] private float _wepMultiplier = 1.45f;
@@ -55,10 +55,14 @@ public class MobileMovementControls : MovementControlsBase
         }
     }
 
-    public float Throttle => _throttle;
+    public override float Throttle => _throttle;
     public float WepEnergy => _wepEnergy;
     public bool IsWepActive => _wepRequested && !_wepOverheated && _wepEnergy > 0.01f;
     public bool IsGyroActive => MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Gyro;
+
+    // IMovementControls interface (Boost/Afterburner aliases for WEP)
+    public override float BoostEnergy => _wepEnergy;
+    public override bool IsBoosting => IsWepActive;
 
     public override float YawAmount => _yawOutput;
     public override float PitchAmount => _pitchOutput;
@@ -106,14 +110,22 @@ public class MobileMovementControls : MovementControlsBase
 
     private void OnEnable()
     {
-        EnableGyroDevices(true);
+        MobileControlSettings.SettingsChanged += OnMobileSettingsChanged;
+        EnableGyroDevices(IsGyroActive);
         _pitchPid.Reset();
         _yawPid.Reset();
     }
 
     private void OnDisable()
     {
+        MobileControlSettings.SettingsChanged -= OnMobileSettingsChanged;
         EnableGyroDevices(false);
+    }
+
+    private void OnMobileSettingsChanged()
+    {
+        EnableGyroDevices(IsGyroActive);
+        if (!IsGyroActive) _gyroCalibrated = false;
     }
 
     private void Update()
@@ -129,8 +141,7 @@ public class MobileMovementControls : MovementControlsBase
     private void ResolveShip()
     {
         if (_shipTransform != null && _shipTransform.gameObject.activeInHierarchy) return;
-        GameObject player = GameObject.FindWithTag("Player");
-        if (player != null) _shipTransform = player.transform;
+        _shipTransform = PlayerShipRegistry.PlayerTransform;
     }
 
     private void UpdateWep()
@@ -161,10 +172,14 @@ public class MobileMovementControls : MovementControlsBase
 
         if (touchActive)
         {
+            float mag = _touchStickInput.magnitude;
+            float curvedMag = Mathf.Pow(mag, 1.45f);
+            Vector2 curvedInput = mag > 0.0001f ? (_touchStickInput / mag) * curvedMag : Vector2.zero;
+
             float sens = MobileControlSettings.TouchSensitivity * zoomScale;
             Vector2 targetOffset = new Vector2(
-                _touchStickInput.x * _maxAimOffset * sens,
-                _touchStickInput.y * pitchSign * _maxAimOffset * sens);
+                curvedInput.x * _maxAimOffset * sens,
+                curvedInput.y * pitchSign * _maxAimOffset * sens);
             _aimOffset = Vector2.ClampMagnitude(targetOffset, _maxAimOffset);
         }
         else if (IsGyroActive && TryReadGyroOffset(zoomScale, pitchSign, out Vector2 gyroOffset))

@@ -70,7 +70,30 @@ public class TargetIndicator : MonoBehaviour
         // Get normalized position of target
         Vector3 targetViewportPos = _mainCamera.WorldToViewportPoint(_target.position);
 
-        // Display target reticle on target
+        if (SC_FlightHUD.HasActiveInstance)
+        {
+            // Unified SC_FlightHUD owns lead pipper, off-screen bogey chevrons, and primary lock bracket.
+            if (_leadIndicator != null) _leadIndicator.enabled = false;
+            if (_offScreenImage != null) _offScreenImage.enabled = false;
+
+            if (TargetIsVisible(targetViewportPos) && !LockedOn)
+            {
+                Vector3 position = _mainCamera.ViewportToScreenPoint(targetViewportPos);
+                position.z = 0f;
+                _rectTransform.position = position;
+                _rectTransform.rotation = Quaternion.identity;
+                if (_targetBox != null) _targetBox.enabled = true;
+                if (_lockOnImage != null) _lockOnImage.enabled = false;
+            }
+            else
+            {
+                if (_targetBox != null) _targetBox.enabled = false;
+                if (_lockOnImage != null) _lockOnImage.enabled = false;
+            }
+            return;
+        }
+
+        // Display target reticle on target (legacy fallback)
         if (TargetIsVisible(targetViewportPos))
         {
             DisplayOnScreenReticle(targetViewportPos);
@@ -106,8 +129,7 @@ public class TargetIndicator : MonoBehaviour
         }
         else if (_player == null)
         {
-            GameObject playerGo = GameObject.FindWithTag("Player");
-            if (playerGo != null) _player = playerGo.transform;
+            _player = PlayerShipRegistry.PlayerTransform;
         }
 
         if (_player != null)

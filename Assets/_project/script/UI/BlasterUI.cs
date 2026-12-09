@@ -1,3 +1,4 @@
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -12,8 +13,28 @@ public class BlasterUI : MonoBehaviour
     public float MaxHeatPercent { get; private set; }
     public bool AnyBlasterJammed { get; private set; }
 
+    private void OnEnable()
+    {
+        PlayerShipRegistry.OnShipSwapped += RebindToActiveShip;
+        RebindToActiveShip();
+    }
+
+    private void OnDisable()
+    {
+        PlayerShipRegistry.OnShipSwapped -= RebindToActiveShip;
+    }
+
+    private void RebindToActiveShip()
+    {
+        if (PlayerShipRegistry.ActiveTelemetry is ShipControl sc && sc.Blasters != null && sc.Blasters.Count > 0)
+        {
+            _blasters = sc.Blasters.Where(b => b != null).ToArray();
+        }
+    }
+
     private void LateUpdate()
     {
+        if (GameManager.IsGameplayBlocked) return;
         if (_blasters == null) return;
 
         float maxHeat = 0f;

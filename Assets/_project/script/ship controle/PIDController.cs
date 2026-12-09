@@ -13,9 +13,9 @@ public class PIDController
 
     [BoxGroup("PID Parameters")] [SerializeField]
     float 
-        _proportionalGain = 0.5f, 
+        _proportionalGain = 0.85f, 
         _integralGain = 0f, 
-        _derivativeGain = 0.1f,
+        _derivativeGain = 0.16f,
         _minOutput = -1f,
         _maxOutput = 1f,
         _integralSaturation = 1f;
@@ -36,7 +36,7 @@ public class PIDController
     
     public float Update(float deltaTime, float currentValue, float targetValue)
     {
-        if (!_enablePid) return targetValue;
+        if (!_enablePid) return 0f;
         if (deltaTime <= 0) return 0f;
 
         float error = targetValue - currentValue;

@@ -28,6 +28,9 @@ public class PlayerStatusHUDUI : MonoBehaviour
     private float _shieldDisplay = 1f;
     private float _hullDisplay = 1f;
     private int _cachedMaxShield = 5000;
+    private int _lastDisplayedShieldHp = int.MinValue;
+    private int _lastDisplayedHullHp = int.MinValue;
+    private bool _lastShieldDown;
 
     private static Sprite _solidSprite;
 
@@ -48,6 +51,13 @@ public class PlayerStatusHUDUI : MonoBehaviour
     private void LateUpdate()
     {
         if (_panelRoot == null) return;
+        bool hideHud = GameManager.IsGameplayBlocked;
+        if (_panelRoot.gameObject.activeSelf == hideHud)
+        {
+            _panelRoot.gameObject.SetActive(!hideHud);
+        }
+        if (hideHud) return;
+
         ResolvePlayer();
 
         float targetShield = 0f;
@@ -74,23 +84,29 @@ public class PlayerStatusHUDUI : MonoBehaviour
         _shieldDisplay = Mathf.Lerp(_shieldDisplay, targetShield, _smoothSpeed * Time.unscaledDeltaTime);
         _hullDisplay = Mathf.Lerp(_hullDisplay, targetHull, _smoothSpeed * Time.unscaledDeltaTime);
 
+        bool shieldActive = targetShield > 0.01f;
         if (_shieldFill != null)
         {
-            _shieldFill.fillAmount = _shieldDisplay;
-            _shieldFill.color = targetShield > 0.01f
+            if (Mathf.Abs(_shieldFill.fillAmount - _shieldDisplay) > 0.001f)
+            {
+                _shieldFill.fillAmount = _shieldDisplay;
+            }
+            _shieldFill.color = shieldActive
                 ? new Color(0.28f, 0.86f, 1f, 0.92f)
                 : new Color(0.35f, 0.45f, 0.55f, 0.35f);
         }
         if (_shieldIcon != null)
         {
-            _shieldIcon.color = targetShield > 0.01f
+            _shieldIcon.color = shieldActive
                 ? new Color(0.45f, 0.92f, 1f, 0.95f)
                 : new Color(0.55f, 0.6f, 0.68f, 0.45f);
         }
-        if (_shieldLabel != null)
+        if (_shieldLabel != null && (shieldHp != _lastDisplayedShieldHp || !shieldActive != _lastShieldDown))
         {
-            _shieldLabel.text = targetShield > 0.01f ? $"SHD {shieldHp}" : "SHD DOWN";
-            _shieldLabel.color = targetShield > 0.01f
+            _lastDisplayedShieldHp = shieldHp;
+            _lastShieldDown = !shieldActive;
+            _shieldLabel.text = shieldActive ? $"SHD {shieldHp}" : "SHD DOWN";
+            _shieldLabel.color = shieldActive
                 ? new Color(0.75f, 0.96f, 1f, 0.95f)
                 : new Color(1f, 0.42f, 0.35f, 0.85f);
         }
@@ -98,15 +114,19 @@ public class PlayerStatusHUDUI : MonoBehaviour
         Color hullColor = EvaluateHullColor(targetHull);
         if (_hullFill != null)
         {
-            _hullFill.fillAmount = _hullDisplay;
+            if (Mathf.Abs(_hullFill.fillAmount - _hullDisplay) > 0.001f)
+            {
+                _hullFill.fillAmount = _hullDisplay;
+            }
             _hullFill.color = hullColor;
         }
         if (_hullIcon != null)
         {
             _hullIcon.color = hullColor;
         }
-        if (_hullLabel != null)
+        if (_hullLabel != null && hullHp != _lastDisplayedHullHp)
         {
+            _lastDisplayedHullHp = hullHp;
             _hullLabel.text = $"HULL {hullHp}";
             _hullLabel.color = hullColor;
         }
@@ -115,10 +135,10 @@ public class PlayerStatusHUDUI : MonoBehaviour
     private void ResolvePlayer()
     {
         if (_playerTransform != null && _hullHandler != null) return;
-        GameObject playerGo = GameObject.FindWithTag("Player");
-        if (playerGo != null)
+        Transform playerTf = PlayerShipRegistry.PlayerTransform;
+        if (playerTf != null)
         {
-            BindPlayer(playerGo.transform);
+            BindPlayer(playerTf);
         }
     }
 

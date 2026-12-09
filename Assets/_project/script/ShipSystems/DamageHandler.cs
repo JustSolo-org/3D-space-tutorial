@@ -12,17 +12,19 @@ public class DamageHandler : MonoBehaviour, IDamageable
     public UnityEvent HealthChanged => _healthChangedEvent ??= new UnityEvent();
     public UnityEvent ObjectDestroyed => _objectDestroyedEvent ??= new UnityEvent();
 
-    void Awake()
-    {
-        if (MaxHealth == 0)
-        {
-            Init(5000);
-        }
-    }
+    // Awake removed - Init must be called explicitly by ShipControl, MissionManager, etc.
+    // to avoid double-initialization conflicts.
 
     public void Init(int maxHealth)
     {
         Health = MaxHealth = maxHealth;
+        HealthChanged.Invoke();
+    }
+
+    public void SetHealthSilent(int health, int maxHealth)
+    {
+        MaxHealth = Mathf.Max(1, maxHealth);
+        Health = Mathf.Clamp(health, 0, MaxHealth);
         HealthChanged.Invoke();
     }
 

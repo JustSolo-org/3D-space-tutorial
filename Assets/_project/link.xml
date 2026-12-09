@@ -1,0 +1,4 @@
+<linker>
+  <assembly fullname="3DSpaceShooter" preserve="all"/>
+  <assembly fullname="Detonator" preserve="all"/>
+</linker>

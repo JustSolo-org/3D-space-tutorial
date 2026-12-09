@@ -16,6 +16,9 @@ public class GameManager : MonoBehaviour
     public bool IsPaused { get; private set; }
     public bool IsInStartMenu { get; private set; }
     public bool IsMissionEnded { get; private set; }
+    public static bool IsGameplayBlocked =>
+        (Instance != null && (Instance.IsInStartMenu || Instance.IsPaused || Instance.IsMissionEnded)) ||
+        (MissionManager.Instance != null && MissionManager.Instance.IsTransitioningMission);
     public bool ShowStartMenuOnLaunch => _showStartMenuOnLaunch;
     public bool IsMobileActive =>
         Application.isMobilePlatform ||
@@ -109,6 +112,16 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    public static bool WasBackPressedThisFrame()
+    {
+        var keyboard = Keyboard.current;
+        if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame) return true;
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.GetKeyDown(KeyCode.Escape)) return true;
+#endif
+        return false;
+    }
+
     private void Update()
     {
         if (ShouldQuitGame)
@@ -118,11 +131,19 @@ public class GameManager : MonoBehaviour
 
         var keyboard = Keyboard.current;
         var gamepad = Gamepad.current;
-        bool pausePressed = (keyboard != null && (keyboard.escapeKey.wasPressedThisFrame || keyboard.f1Key.wasPressedThisFrame)) ||
-                            (gamepad != null && gamepad.startButton.wasPressedThisFrame);
-        if (pausePressed && !IsInStartMenu && !IsMissionEnded)
+        bool backPressed = WasBackPressedThisFrame();
+        bool pauseShortcut = (keyboard != null && keyboard.f1Key.wasPressedThisFrame) ||
+                             (gamepad != null && gamepad.startButton.wasPressedThisFrame);
+        if ((backPressed || pauseShortcut) && !IsInStartMenu && !IsMissionEnded)
         {
-            TogglePause();
+            if (IsPaused && StartMenuUI.ActiveInstance != null && StartMenuUI.ActiveInstance.HandleBackInput())
+            {
+                // Sub-panel or exit confirm handled the back step cleanly.
+            }
+            else
+            {
+                TogglePause();
+            }
         }
 
         if (!IsMobileActive && keyboard != null && keyboard.cKey.wasPressedThisFrame)

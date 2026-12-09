@@ -12,9 +12,16 @@ public static class MobileControlSettings
         Gyro = 1
     }
 
-    private const string ModeKey = "Mobile_SteeringMode";
-    private const string TouchSensKey = "Mobile_TouchSens";
-    private const string GyroSensKey = "Mobile_GyroSens";
+    public const float TouchSensMin = 0.10f;
+    public const float TouchSensMax = 1.20f;
+    public const float DefaultTouchSens = 0.45f;
+    public const float GyroSensMin = 0.10f;
+    public const float GyroSensMax = 1.20f;
+    public const float DefaultGyroSens = 0.40f;
+
+    private const string ModeKey = "Mobile_SteeringMode_v2";
+    private const string TouchSensKey = "Mobile_TouchSens_v4";
+    private const string GyroSensKey = "Mobile_GyroSens_v3";
     private const string GyroDeadzoneKey = "Mobile_GyroDeadzone";
     private const string InvertPitchKey = "Mobile_InvertPitch";
     private const string AutoFireKey = "Mobile_AutoFire";
@@ -45,10 +52,10 @@ public static class MobileControlSettings
 
     public static float TouchSensitivity
     {
-        get => PlayerPrefs.GetFloat(TouchSensKey, 1f);
+        get => Mathf.Clamp(PlayerPrefs.GetFloat(TouchSensKey, DefaultTouchSens), TouchSensMin, TouchSensMax);
         set
         {
-            PlayerPrefs.SetFloat(TouchSensKey, Mathf.Clamp(value, 0.3f, 2.5f));
+            PlayerPrefs.SetFloat(TouchSensKey, Mathf.Clamp(value, TouchSensMin, TouchSensMax));
             PlayerPrefs.Save();
             SettingsChanged?.Invoke();
         }
@@ -56,10 +63,10 @@ public static class MobileControlSettings
 
     public static float GyroSensitivity
     {
-        get => PlayerPrefs.GetFloat(GyroSensKey, 1.25f);
+        get => Mathf.Clamp(PlayerPrefs.GetFloat(GyroSensKey, DefaultGyroSens), GyroSensMin, GyroSensMax);
         set
         {
-            PlayerPrefs.SetFloat(GyroSensKey, Mathf.Clamp(value, 0.3f, 3f));
+            PlayerPrefs.SetFloat(GyroSensKey, Mathf.Clamp(value, GyroSensMin, GyroSensMax));
             PlayerPrefs.Save();
             SettingsChanged?.Invoke();
         }

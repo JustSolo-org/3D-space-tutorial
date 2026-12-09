@@ -7,27 +7,58 @@ public class CollisionAvoidance : MonoBehaviour
     [SerializeField] private Transform[] _leftProbes, _rightProbes;
     [SerializeField] private float _detectionRange = 100f;
     [SerializeField] private bool _displayRays = true;
+    [SerializeField] private float _probeRadius = 2f;
 
-    private const int AvoidLeft = 1, AvoidUp = -1, AvoidRight = -1, AvoidDown = 1, NoAvoidance = 0;
+    private const int AvoidLeft = -1, AvoidRight = 1, AvoidUp = -1, AvoidDown = 1, NoAvoidance = 0;
+    private const float TargetGraceDistance = 35f;
+    private const float ShipAvoidRange = 45f;
+    private const float EmergencyRange = 38f;
 
     public bool OnCollisionCourse => VerticalAvoidance != NoAvoidance || HorizontalAvoidance != NoAvoidance;
+    public bool IsEmergencyAvoidance { get; private set; }
 
     public int VerticalAvoidance { get; private set; }
     public int HorizontalAvoidance { get; private set; }
+    public float VerticalAvoidanceStrength { get; private set; }
+    public float HorizontalAvoidanceStrength { get; private set; }
 
-    private Transform _transform;
+    private Transform _rootTransform;
+    private Transform _ignoredTargetRoot;
+    private int _enemyLayer = -1;
+    private int _playerLayer = -1;
+    private readonly RaycastHit[] _hitBuffer = new RaycastHit[16];
 
     public string _verticalCollision, _horizontalCollision;
 
+    public void SetIgnoredTarget(Transform target)
+    {
+        if (target == null)
+        {
+            _ignoredTargetRoot = null;
+            return;
+        }
+        var ship = target.GetComponentInParent<ShipControl>();
+        _ignoredTargetRoot = ship != null ? ship.transform : target;
+    }
+
     private void Awake()
     {
-        _transform = transform;
+        var ship = GetComponentInParent<ShipControl>();
+        var rb = GetComponentInParent<Rigidbody>();
+        _rootTransform = ship != null ? ship.transform : (rb != null ? rb.transform : transform);
+        _enemyLayer = LayerMask.NameToLayer("Enemy");
+        _playerLayer = LayerMask.NameToLayer("Player");
         AutoFindProbes();
+        // Scale probe radius to ship size
+        var rig = GetComponentInParent<ShipMountRig>();
+        if (rig != null) _probeRadius = Mathf.Max(2f, rig.ShipRadius * 0.15f);
     }
 
     private void OnEnable()
     {
         VerticalAvoidance = HorizontalAvoidance = NoAvoidance;
+        VerticalAvoidanceStrength = HorizontalAvoidanceStrength = 0f;
+        IsEmergencyAvoidance = false;
     }
 
     private void AutoFindProbes()
@@ -52,8 +83,17 @@ public class CollisionAvoidance : MonoBehaviour
 
     private void Update()
     {
-        VerticalAvoidance = GetVerticalAvoidance();
-        HorizontalAvoidance = GetHorizontalAvoidance();
+        bool emergency = false;
+        VerticalAvoidanceStrength = ComputeVerticalAvoidance(ref emergency);
+        HorizontalAvoidanceStrength = ComputeHorizontalAvoidance(ref emergency);
+        IsEmergencyAvoidance = emergency;
+
+        VerticalAvoidance = Mathf.Abs(VerticalAvoidanceStrength) > 0.01f
+            ? (VerticalAvoidanceStrength > 0f ? AvoidDown : AvoidUp)
+            : NoAvoidance;
+        HorizontalAvoidance = Mathf.Abs(HorizontalAvoidanceStrength) > 0.01f
+            ? (HorizontalAvoidanceStrength > 0f ? AvoidRight : AvoidLeft)
+            : NoAvoidance;
     }
 
     private void LateUpdate()
@@ -78,80 +118,111 @@ public class CollisionAvoidance : MonoBehaviour
         }
     }
 
-    private int GetVerticalAvoidance()
+    private bool TryGetClosestRelevantHit(Transform probe, bool sphereCast, out RaycastHit closestHit)
     {
-        if (_topProbe != null)
-        {
-            var hits = Physics.SphereCastAll(_topProbe.position, 2f, _topProbe.forward, _detectionRange, _layerMask);
-            System.Array.Sort(hits, (x, y) => x.distance.CompareTo(y.distance));
-            foreach (var hit in hits)
-            {
-                if (hit.collider != null && hit.collider.transform.root != transform.root)
-                {
-                    _verticalCollision = $"{_topProbe.name} detected {hit.collider.name}";
-                    return AvoidDown;
-                }
-            }
-        }
+        closestHit = default;
+        if (probe == null) return false;
 
-        if (_bottomProbe != null)
+        int count = sphereCast
+            ? Physics.SphereCastNonAlloc(probe.position, _probeRadius, probe.forward, _hitBuffer, _detectionRange, _layerMask, QueryTriggerInteraction.Ignore)
+            : Physics.RaycastNonAlloc(probe.position, probe.forward, _hitBuffer, _detectionRange, _layerMask, QueryTriggerInteraction.Ignore);
+
+        float bestDist = float.MaxValue;
+        bool found = false;
+        for (int i = 0; i < count; i++)
         {
-            var hits = Physics.SphereCastAll(_bottomProbe.position, 2f, _bottomProbe.forward, _detectionRange, _layerMask);
-            System.Array.Sort(hits, (x, y) => x.distance.CompareTo(y.distance));
-            foreach (var hit in hits)
+            RaycastHit hit = _hitBuffer[i];
+            if (hit.collider == null) continue;
+            if (hit.collider.transform.IsChildOf(_rootTransform)) continue;
+
+            // Don't swerve away from the active combat target until close collision-safety distance
+            if (_ignoredTargetRoot != null && hit.collider.transform.IsChildOf(_ignoredTargetRoot) && hit.distance > TargetGraceDistance)
+                continue;
+
+            int hitLayer = hit.collider.gameObject.layer;
+            bool isShip = hitLayer == _enemyLayer || hitLayer == _playerLayer;
+            if (isShip && hit.distance > ShipAvoidRange) continue;
+
+            if (hit.distance < bestDist)
             {
-                if (hit.collider != null && hit.collider.transform.root != transform.root)
-                {
-                    _verticalCollision = $"{_bottomProbe.name} detected {hit.collider.name}";
-                    return AvoidUp;
-                }
+                bestDist = hit.distance;
+                closestHit = hit;
+                found = true;
             }
         }
-        _verticalCollision = string.Empty;
-        return NoAvoidance;
+        return found;
     }
 
-    private int GetHorizontalAvoidance()
+    private float ComputeVerticalAvoidance(ref bool emergency)
     {
+        float bestDownWeight = 0f;
+        float bestUpWeight = 0f;
+        string collisionDesc = string.Empty;
+
+        if (TryGetClosestRelevantHit(_topProbe, true, out RaycastHit topHit))
+        {
+            bestDownWeight = Mathf.Clamp01(1f - (topHit.distance / Mathf.Max(1f, _detectionRange)));
+            if (topHit.distance < EmergencyRange) emergency = true;
+            collisionDesc = $"{_topProbe.name} detected {topHit.collider.name} ({topHit.distance:0}m)";
+        }
+
+        if (TryGetClosestRelevantHit(_bottomProbe, true, out RaycastHit bottomHit))
+        {
+            bestUpWeight = Mathf.Clamp01(1f - (bottomHit.distance / Mathf.Max(1f, _detectionRange)));
+            if (bottomHit.distance < EmergencyRange) emergency = true;
+            if (bestUpWeight > bestDownWeight)
+                collisionDesc = $"{_bottomProbe.name} detected {bottomHit.collider.name} ({bottomHit.distance:0}m)";
+        }
+
+        _verticalCollision = collisionDesc;
+        // Net sign: +AvoidDown, -AvoidUp (cancels out cleanly instead of oscillating if bracketed)
+        if (bestDownWeight <= 0f && bestUpWeight <= 0f) return 0f;
+        return bestDownWeight >= bestUpWeight ? bestDownWeight : -bestUpWeight;
+    }
+
+    private float ComputeHorizontalAvoidance(ref bool emergency)
+    {
+        float bestRightWeight = 0f;
+        float bestLeftWeight = 0f;
+        string collisionDesc = string.Empty;
+
         if (_leftProbes != null)
         {
             foreach (var leftProbe in _leftProbes)
             {
-                if (leftProbe != null)
+                if (TryGetClosestRelevantHit(leftProbe, false, out RaycastHit hit))
                 {
-                    var hits = Physics.RaycastAll(leftProbe.position, leftProbe.forward, _detectionRange, _layerMask);
-                    System.Array.Sort(hits, (x, y) => x.distance.CompareTo(y.distance));
-                    foreach (var hit in hits)
+                    float w = Mathf.Clamp01(1f - (hit.distance / Mathf.Max(1f, _detectionRange)));
+                    if (hit.distance < EmergencyRange) emergency = true;
+                    if (w > bestRightWeight)
                     {
-                        if (hit.collider != null && hit.collider.transform.root != transform.root)
-                        {
-                            _horizontalCollision = $"{leftProbe.name} detected {hit.collider.name}";
-                            return AvoidRight;
-                        }
+                        bestRightWeight = w;
+                        collisionDesc = $"{leftProbe.name} detected {hit.collider.name} ({hit.distance:0}m)";
                     }
                 }
             }
         }
+
         if (_rightProbes != null)
         {
             foreach (var rightProbe in _rightProbes)
             {
-                if (rightProbe != null)
+                if (TryGetClosestRelevantHit(rightProbe, false, out RaycastHit hit))
                 {
-                    var hits = Physics.RaycastAll(rightProbe.position, rightProbe.forward, _detectionRange, _layerMask);
-                    System.Array.Sort(hits, (x, y) => x.distance.CompareTo(y.distance));
-                    foreach (var hit in hits)
+                    float w = Mathf.Clamp01(1f - (hit.distance / Mathf.Max(1f, _detectionRange)));
+                    if (hit.distance < EmergencyRange) emergency = true;
+                    if (w > bestLeftWeight)
                     {
-                        if (hit.collider != null && hit.collider.transform.root != transform.root)
-                        {
-                            _horizontalCollision = $"{rightProbe.name} detected {hit.collider.name}";
-                            return AvoidLeft;
-                        }
+                        bestLeftWeight = w;
+                        if (w >= bestRightWeight)
+                            collisionDesc = $"{rightProbe.name} detected {hit.collider.name} ({hit.distance:0}m)";
                     }
                 }
             }
         }
-        _horizontalCollision = string.Empty;
-        return NoAvoidance;
+
+        _horizontalCollision = collisionDesc;
+        if (bestRightWeight <= 0f && bestLeftWeight <= 0f) return 0f;
+        return bestRightWeight >= bestLeftWeight ? bestRightWeight : -bestLeftWeight;
     }
 }

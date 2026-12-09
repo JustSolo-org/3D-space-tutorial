@@ -4,6 +4,17 @@
 		"Detonator",
 		"Unity.Cinemachine",
 		"Unity.TextMeshPro",
-		"Unity.InputSystem"
-	]
+		"Unity.InputSystem",
+		"Unity.RenderPipelines.Universal.Runtime",
+		"Unity.RenderPipelines.Core.Runtime",
+		"Unity.VisualEffectGraph.Runtime",
+		"UnityEngine.UI"
+	],
+	"includePlatforms": [],
+	"excludePlatforms": [],
+	"allowUnsafeCode": false,
+	"overrideReferences": false,
+	"precompiledReferences": [],
+	"autoReferenced": true,
+	"defineConstraints": []
 }

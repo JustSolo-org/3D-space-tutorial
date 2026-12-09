@@ -7,7 +7,9 @@ public enum MissionObjectiveType
     EliminateWaves,
     SurviveTimer,
     ClearTargetsAndEnemies,
-    BossShowdown
+    BossShowdown,
+    DefendStructure,
+    EscortConvoy
 }
 
 [Serializable]
@@ -30,6 +32,7 @@ public class MissionDefinition
     public string ActLabel;
     public string Title;
     public string Briefing;
+    public string SceneName;
     public MissionObjectiveType ObjectiveType;
     public float TimeLimitSeconds;   // 0 = no fail timer
     public float SurviveSeconds;     // For SurviveTimer
@@ -91,7 +94,7 @@ public static class CampaignProgress
 
     public static bool IsUnlocked(int missionNumber)
     {
-        return missionNumber <= 1 || missionNumber <= HighestUnlockedMission;
+        return missionNumber <= 1 || missionNumber >= 11 || missionNumber <= HighestUnlockedMission;
     }
 
     public static int GetStars(int missionNumber)
@@ -130,7 +133,7 @@ public static class CampaignProgress
 
 public static class MissionCatalog
 {
-    public const int Count = 10;
+    public const int Count = 12;
     private static List<MissionDefinition> _missions;
 
     public static IReadOnlyList<MissionDefinition> All => _missions ??= BuildCatalog();
@@ -152,6 +155,7 @@ public static class MissionCatalog
                 ActLabel = "ACT I",
                 Title = "First Sortie",
                 Briefing = "Destroy 2 Scout Fighters. Practice pointer aim, WEP boost, and blaster heat control.",
+                SceneName = "Mission_01",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 ParTimeSeconds = 120f,
                 Waves = new List<MissionWave>
@@ -165,6 +169,7 @@ public static class MissionCatalog
                 ActLabel = "ACT I",
                 Title = "Missile Lock",
                 Briefing = "Destroy 3 Enemy Fighters at long range. Use Zoom and hold targets in your seeker cone for 0.8s.",
+                SceneName = "Mission_02",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 ParTimeSeconds = 150f,
                 Waves = new List<MissionWave>
@@ -178,6 +183,7 @@ public static class MissionCatalog
                 ActLabel = "ACT I",
                 Title = "Debris Field",
                 Briefing = "Clear 3 Fighters inside a dense asteroid belt. Use Roll to bank cleanly around rocks.",
+                SceneName = "Mission_03",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 ExtraAsteroidsToSpawn = 14,
                 ParTimeSeconds = 165f,
@@ -194,6 +200,7 @@ public static class MissionCatalog
                 ActLabel = "ACT II",
                 Title = "Two-Ship Intercept",
                 Briefing = "Eliminate 2 waves of 2 simultaneous Fighters. Watch your corner radar for flanking passes.",
+                SceneName = "Mission_04",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 ParTimeSeconds = 180f,
                 Waves = new List<MissionWave>
@@ -208,6 +215,7 @@ public static class MissionCatalog
                 ActLabel = "ACT II",
                 Title = "Hold the Line",
                 Briefing = "Survive 90 seconds against continuous enemy reinforcements. Score 4+ kills for 3 stars.",
+                SceneName = "Mission_05",
                 ObjectiveType = MissionObjectiveType.SurviveTimer,
                 SurviveSeconds = 90f,
                 BonusKillsRequired = 4,
@@ -223,6 +231,7 @@ public static class MissionCatalog
                 ActLabel = "ACT II",
                 Title = "Shatter Zone",
                 Briefing = "Destroy 6 marked Target Asteroids while fending off 3 ambush Fighters.",
+                SceneName = "Mission_06",
                 ObjectiveType = MissionObjectiveType.ClearTargetsAndEnemies,
                 TargetAsteroidsCount = 6,
                 ExtraAsteroidsToSpawn = 10,
@@ -238,6 +247,7 @@ public static class MissionCatalog
                 ActLabel = "ACT II",
                 Title = "Heavy Interceptor",
                 Briefing = "Destroy 1 Armored Interceptor (2.5x hull & shields) and its 2 Escort Fighters.",
+                SceneName = "Mission_07",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 ParTimeSeconds = 210f,
                 Waves = new List<MissionWave>
@@ -254,6 +264,7 @@ public static class MissionCatalog
                 ActLabel = "ACT III",
                 Title = "Furball",
                 Briefing = "Eliminate 6 Fighters across 2 heavy waves (up to 3 simultaneous attackers).",
+                SceneName = "Mission_08",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 ParTimeSeconds = 220f,
                 Waves = new List<MissionWave>
@@ -268,6 +279,7 @@ public static class MissionCatalog
                 ActLabel = "ACT III",
                 Title = "Blackout Gauntlet",
                 Briefing = "Defeat 4 Veteran Fighters within 3:00. High-speed engagement under strict time pressure.",
+                SceneName = "Mission_09",
                 ObjectiveType = MissionObjectiveType.EliminateWaves,
                 TimeLimitSeconds = 180f,
                 ParTimeSeconds = 140f,
@@ -282,6 +294,7 @@ public static class MissionCatalog
                 ActLabel = "ACT III",
                 Title = "Operation Starfall",
                 Briefing = "3-Stage Finale: Break the Escort Screen, defeat Veteran Guards, and destroy the Command Gunship.",
+                SceneName = "Mission_10",
                 ObjectiveType = MissionObjectiveType.BossShowdown,
                 ParTimeSeconds = 300f,
                 Waves = new List<MissionWave>
@@ -289,6 +302,40 @@ public static class MissionCatalog
                     new MissionWave { Label = "Stage 1: Escort Screen", EnemyCount = 3, MaxSimultaneous = 2, HealthScale = 1.2f, ShieldScale = 1.2f, MinSpawnRange = 650f, MaxSpawnRange = 1300f },
                     new MissionWave { Label = "Stage 2: Veteran Guard", EnemyCount = 2, MaxSimultaneous = 2, HealthScale = 1.5f, ShieldScale = 1.5f, MinSpawnRange = 650f, MaxSpawnRange = 1300f },
                     new MissionWave { Label = "Stage 3: Command Gunship", EnemyCount = 1, MaxSimultaneous = 1, HealthScale = 4.0f, ShieldScale = 4.0f, MinSpawnRange = 800f, MaxSpawnRange = 1350f, IsBoss = true }
+                }
+            },
+
+            // ACT IV — Deep Orbit Defense & Escort
+            new MissionDefinition
+            {
+                MissionNumber = 11,
+                ActLabel = "ACT IV",
+                Title = "Orbital Bastion",
+                Briefing = "Defend Orbital Hub Alpha from 3 Raider strike waves. Keep the space station shields & core intact!",
+                SceneName = "Mission_11",
+                ObjectiveType = MissionObjectiveType.DefendStructure,
+                ParTimeSeconds = 260f,
+                Waves = new List<MissionWave>
+                {
+                    new MissionWave { Label = "Wave 1: Vanguard", EnemyCount = 3, MaxSimultaneous = 2, HealthScale = 1.0f, ShieldScale = 1.0f, MinSpawnRange = 650f, MaxSpawnRange = 1100f },
+                    new MissionWave { Label = "Wave 2: Heavy Raiders", EnemyCount = 4, MaxSimultaneous = 3, HealthScale = 1.25f, ShieldScale = 1.2f, MinSpawnRange = 700f, MaxSpawnRange = 1200f },
+                    new MissionWave { Label = "Wave 3: Strike Leader", EnemyCount = 3, MaxSimultaneous = 3, HealthScale = 1.6f, ShieldScale = 1.6f, MinSpawnRange = 750f, MaxSpawnRange = 1300f, IsBoss = true }
+                }
+            },
+            new MissionDefinition
+            {
+                MissionNumber = 12,
+                ActLabel = "ACT IV",
+                Title = "Iron Lifeline",
+                Briefing = "Escort HMS Aegis Freighter through the Warp Gate Megastructure while intercepting Raider ambushes!",
+                SceneName = "Mission_12",
+                ObjectiveType = MissionObjectiveType.EscortConvoy,
+                ParTimeSeconds = 240f,
+                Waves = new List<MissionWave>
+                {
+                    new MissionWave { Label = "Ambush 1: Flankers", EnemyCount = 3, MaxSimultaneous = 2, HealthScale = 1.0f, ShieldScale = 1.0f, MinSpawnRange = 600f, MaxSpawnRange = 1050f },
+                    new MissionWave { Label = "Ambush 2: Gate Siege", EnemyCount = 4, MaxSimultaneous = 3, HealthScale = 1.3f, ShieldScale = 1.25f, MinSpawnRange = 650f, MaxSpawnRange = 1150f },
+                    new MissionWave { Label = "Ambush 3: Final Intercept", EnemyCount = 3, MaxSimultaneous = 3, HealthScale = 1.5f, ShieldScale = 1.5f, MinSpawnRange = 700f, MaxSpawnRange = 1200f }
                 }
             }
         };
