@@ -466,8 +466,11 @@ public class AudioPoolManager : MonoBehaviour
     {
         if (source == null || !m_active.Contains(source)) return;
 
-        // Immediately detach from the caller's hierarchy so destroying a ship or missile never destroys a pooled AudioSource.
-        source.transform.SetParent(GetAudioContainer(), true);
+        // Immediately detach from the caller's hierarchy when safe; defer if parent is currently deactivating.
+        if (CanSafelyReparent(source))
+        {
+            source.transform.SetParent(GetAudioContainer(), true);
+        }
         StopTrackedCoroutine(source);
         if (fadeTime <= 0.001f || !gameObject.activeInHierarchy)
         {
@@ -475,6 +478,13 @@ public class AudioPoolManager : MonoBehaviour
             return;
         }
         m_coroutines[source] = StartCoroutine(FadeAndReturn(source, fadeTime));
+    }
+
+    private static bool CanSafelyReparent(AudioSource source)
+    {
+        if (source == null) return false;
+        Transform parent = source.transform.parent;
+        return parent == null || parent.gameObject.activeInHierarchy;
     }
 
     private System.Collections.IEnumerator ReturnAfterPlay(AudioSource source, float delay)
@@ -507,7 +517,10 @@ public class AudioPoolManager : MonoBehaviour
         m_coroutines.Remove(source);
         source.Stop();
         source.clip = null;
-        source.transform.SetParent(GetAudioContainer(), true);
+        if (CanSafelyReparent(source))
+        {
+            source.transform.SetParent(GetAudioContainer(), true);
+        }
         if (!source.gameObject.activeSelf) source.gameObject.SetActive(true);
         if (!source.enabled) source.enabled = true;
         if (!m_available.Contains(source)) m_available.Enqueue(source);
