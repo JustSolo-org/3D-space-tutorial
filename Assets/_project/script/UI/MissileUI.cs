@@ -15,8 +15,10 @@ public class MissileUI : MonoBehaviour
 
     void OnEnable()
     {
+        if (_missileLaunchers == null || _missileLaunchers.Length == 0) return;
         foreach (var launcher in _missileLaunchers)
         {
+            if (launcher == null) continue;
             launcher.MissileFired.AddListener(UpdateMissileDisplay);
             launcher.MissilesReloaded.AddListener(OnReloadCompleted);
         }
@@ -26,8 +28,10 @@ public class MissileUI : MonoBehaviour
 
     void OnDisable()
     {
+        if (_missileLaunchers == null) return;
         foreach (var launcher in _missileLaunchers)
         {
+            if (launcher == null) continue;
             launcher.MissileFired.RemoveListener(UpdateMissileDisplay);
             launcher.MissilesReloaded.RemoveListener(OnReloadCompleted);
         }
@@ -35,28 +39,34 @@ public class MissileUI : MonoBehaviour
 
     void LateUpdate()
     {
+        if (_missileLaunchers == null || _missileLaunchers.Length == 0 || _missileLaunchers[0] == null) return;
         if (!_missileLaunchers[0].Reloading)
         {
-            if (!_reloadedDisplay.activeSelf) return;
-            _reloadingBar.fillAmount = 0;
+            if (_reloadedDisplay == null || !_reloadedDisplay.activeSelf) return;
+            if (_reloadingBar != null) _reloadingBar.fillAmount = 0;
             _reloadedDisplay.SetActive(false);
             return;
         }
 
-        _reloadingBar.fillAmount = Mathf.Lerp(_reloadingBar.fillAmount,
-            _missileLaunchers[0].ReloadPercent, 10f * Time.deltaTime);
+        if (_reloadingBar != null)
+        {
+            _reloadingBar.fillAmount = Mathf.Lerp(_reloadingBar.fillAmount,
+                _missileLaunchers[0].ReloadPercent, 10f * Time.deltaTime);
+        }
 
-        if (!_reloadedDisplay.activeSelf)
+        if (_reloadedDisplay != null && !_reloadedDisplay.activeSelf)
         {
             _reloadedDisplay.SetActive(true);
         }
-
     }
 
     void UpdateMissileDisplay()
     {
-        for (int i = 0; i < _missileAmmo.Length; ++i)
+        if (_missileAmmo == null || _missileLaunchers == null) return;
+        int count = Mathf.Min(_missileAmmo.Length, _missileLaunchers.Length);
+        for (int i = 0; i < count; ++i)
         {
+            if (_missileAmmo[i] == null || _missileLaunchers[i] == null) continue;
             while (_missileAmmo[i].childCount < _missileLaunchers[i].MissileCapacity)
             {
                 Instantiate(_missileDisplayPrefab, _missileAmmo[i]);
@@ -68,11 +78,14 @@ public class MissileUI : MonoBehaviour
             }
         }
     }
-    
+
     void OnReloadCompleted()
     {
         UpdateMissileDisplay();
-        _reloadsRemaining.text = $"Reloads: {_missileLaunchers[0].Reloads}";
+        if (_reloadsRemaining != null && _missileLaunchers != null && _missileLaunchers.Length > 0 && _missileLaunchers[0] != null)
+        {
+            _reloadsRemaining.text = $"Reloads: {_missileLaunchers[0].Reloads}";
+        }
     }
 
 }

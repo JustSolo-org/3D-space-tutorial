@@ -8,23 +8,54 @@ public class SkyboxSetter : MonoBehaviour
 
     private Skybox _skybox;
 
-    void Awake()
+    private void Awake()
     {
         _skybox = GetComponent<Skybox>();
     }
 
-    void OnEnable()
+    private void OnEnable()
     {
-        ChangeSkybox(0);
+        MissionManager.AnyMissionStarted += OnMissionStarted;
+
+        if (MissionManager.Instance != null && MissionManager.Instance.CurrentMission != null)
+        {
+            ApplyMissionSkybox(MissionManager.Instance.CurrentMission.MissionNumber);
+        }
+        else
+        {
+            ChangeSkybox(0);
+        }
     }
 
-    void ChangeSkybox(int skyBox)
+    private void OnDisable()
     {
-        if (_skybox != null &&
-            skyBox >= 0 &&
-            skyBox < _skyboxMaterials.Count)
+        MissionManager.AnyMissionStarted -= OnMissionStarted;
+    }
+
+    private void OnMissionStarted(MissionDefinition mission)
+    {
+        if (mission == null) return;
+        ApplyMissionSkybox(mission.MissionNumber);
+    }
+
+    private void ApplyMissionSkybox(int missionNumber)
+    {
+        if (_skyboxMaterials == null || _skyboxMaterials.Count == 0) return;
+        int index = Mathf.Abs(missionNumber - 1) % _skyboxMaterials.Count;
+        ChangeSkybox(index);
+    }
+
+    public void ChangeSkybox(int skyBox)
+    {
+        if (_skyboxMaterials == null || skyBox < 0 || skyBox >= _skyboxMaterials.Count) return;
+
+        Material mat = _skyboxMaterials[skyBox];
+        if (mat == null) return;
+
+        if (_skybox != null)
         {
-            _skybox.material = _skyboxMaterials[skyBox];
+            _skybox.material = mat;
         }
+        RenderSettings.skybox = mat;
     }
 }

@@ -33,7 +33,13 @@ public class AIShipMovementControls : MovementControlsBase
     public float _distanceToTarget;
     public float _pitch, _yaw, _thrust;
     Transform _transform;
+    float _desiredThrust = 1f;
     [ShowInInspector] float _yawAmount, _pitchAmount, _rollAmount, _thrustAmount, _horizontalAvoidance, _verticalAvoidance;
+
+    public void SetDesiredThrust(float thrust01)
+    {
+        _desiredThrust = Mathf.Clamp01(thrust01);
+    }
 
     void Awake()
     {
@@ -107,7 +113,10 @@ public class AIShipMovementControls : MovementControlsBase
 
     float GetThrustAmount()
     {
-        _thrust = Mathf.Lerp(_thrust, _distanceToTarget > 100f ? 1f : 0f, Time.deltaTime);
+        float targetThrust = _distanceToTarget > 450f
+            ? _desiredThrust
+            : (_distanceToTarget > 220f ? Mathf.Min(_desiredThrust, 0.65f) : 0.35f);
+        _thrust = Mathf.Lerp(_thrust, targetThrust, Time.deltaTime * 2.5f);
         return _thrust;
     }
 

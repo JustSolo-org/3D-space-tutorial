@@ -18,6 +18,9 @@ public class TargetIndicator : MonoBehaviour
     private RectTransform _rectTransform, _canvasRect, _leadRectTransform;
     private Vector3 _screenCenter = Vector3.zero;
     private float _projectileSpeed;
+    private float _lockProgress;
+    private Vector3 _baseLockOnScale = Vector3.one;
+    private Color _baseLockOnColor = Color.red;
 
     private Vector3 ScreenCenter
     {
@@ -41,6 +44,16 @@ public class TargetIndicator : MonoBehaviour
         {
             _leadRectTransform = _leadIndicator.GetComponent<RectTransform>();
         }
+        if (_lockOnImage != null)
+        {
+            _baseLockOnScale = _lockOnImage.rectTransform.localScale;
+            _baseLockOnColor = _lockOnImage.color;
+        }
+    }
+
+    public void SetLockProgress(float progress)
+    {
+        _lockProgress = Mathf.Clamp01(progress);
     }
 
     private void LateUpdate()
@@ -205,9 +218,29 @@ public class TargetIndicator : MonoBehaviour
         position.z = 0f;
         _rectTransform.position = position;
         _rectTransform.rotation = Quaternion.identity;
-        _targetBox.enabled = !LockedOn;
-        _lockOnImage.enabled = LockedOn;
         _offScreenImage.enabled = false;
+
+        if (LockedOn)
+        {
+            _targetBox.enabled = false;
+            _lockOnImage.enabled = true;
+            _lockOnImage.rectTransform.localScale = _baseLockOnScale;
+            _lockOnImage.color = _baseLockOnColor;
+        }
+        else if (_lockProgress > 0f)
+        {
+            _targetBox.enabled = true;
+            _lockOnImage.enabled = true;
+            _lockOnImage.rectTransform.localScale = Vector3.Lerp(_baseLockOnScale * 2.2f, _baseLockOnScale, _lockProgress);
+            _lockOnImage.color = Color.Lerp(new Color(1f, 0.78f, 0.15f, 0.65f), new Color(1f, 0.32f, 0.1f, 0.95f), _lockProgress);
+        }
+        else
+        {
+            _targetBox.enabled = true;
+            _lockOnImage.enabled = false;
+            _lockOnImage.rectTransform.localScale = _baseLockOnScale;
+            _lockOnImage.color = _baseLockOnColor;
+        }
     }
 
     private void DisplayOffScreenReticle(Vector3 targetViewportPos)

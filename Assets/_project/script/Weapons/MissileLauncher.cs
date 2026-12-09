@@ -8,18 +8,23 @@ public class MissileLauncher : MonoBehaviour
     [SerializeField] private int _missiles = 4, _reloads = 2;
     [SerializeField] private float _coolDown = 2f, _reloadTime = 10f;
     [SerializeField] private AudioClip _launchSound;
+    [SerializeField] private bool _requireLockToFire = true;
 
     public int MissileCapacity => _missiles;
     public int Missiles => _missilesRemaining;
     public float ReloadPercent => _reloadTime > 0f ? 1f - (_reloadDelay / _reloadTime) : 1f;
     public int Reloads => _reloadsRemaining;
     public bool Reloading => _missilesRemaining < 1 && _reloadsRemaining > 0 && _reloadDelay > 0f;
+    public float SeekerLockProgress => _radarScreen != null ? _radarScreen.LockProgress : 0f;
+    public bool IsSeekerLocked => _radarScreen != null && _radarScreen.IsLocked;
 
     public UnityEvent MissileFired = new UnityEvent();
     public UnityEvent MissilesReloaded = new UnityEvent();
 
-    private Transform _transform, _target;
+    private Transform _transform, _target, _ownerRoot;
+    private Collider[] _ownerColliders;
     private RadarScreen _radarScreen;
+    private bool _isPlayerWeapon;
     private int _missilesRemaining, _reloadsRemaining;
     private float _fireDelay, _reloadDelay;
     private AudioSource _audioSource;
@@ -78,6 +83,18 @@ public class MissileLauncher : MonoBehaviour
     private void FireMissile()
     {
         if (_missilePrefab == null) return;
+
+        Transform target = _target;
+        if (target == null && _radarScreen != null)
+        {
+            target = _radarScreen.LockedOnTarget;
+            if (_requireLockToFire && target == null)
+            {
+                _fireDelay = 0.2f;
+                return;
+            }
+        }
+
         if (_launchSound != null && _audioSource != null)
         {
             _audioSource.PlayOneShot(_launchSound);
@@ -87,8 +104,8 @@ public class MissileLauncher : MonoBehaviour
         Missile missile = missileObj.GetComponent<Missile>();
         if (missile != null)
         {
-            Transform target = _target != null ? _target : (_radarScreen != null ? _radarScreen.LockedOnTarget : null);
-            missile.Init(target);
+            GameObject ownerGo = _ownerRoot != null ? _ownerRoot.gameObject : transform.root.gameObject;
+            missile.Init(target, ownerGo, _ownerColliders, _isPlayerWeapon);
         }
 
         missileObj.SetActive(true);
@@ -106,9 +123,24 @@ public class MissileLauncher : MonoBehaviour
         MissilesReloaded?.Invoke();
     }
 
-    public void Init(IWeaponControls weaponInput)
+    public void Init(IWeaponControls weaponInput, Transform ownerRoot = null)
     {
         _weaponInput = weaponInput;
+        _ownerRoot = ownerRoot != null ? ownerRoot : transform.root;
+        _isPlayerWeapon = _ownerRoot != null && _ownerRoot.CompareTag("Player");
+        _ownerColliders = _ownerRoot != null ? _ownerRoot.GetComponentsInChildren<Collider>(true) : null;
+        if (_isPlayerWeapon && _ownerRoot != null)
+        {
+            RadarScreen[] localRadars = _ownerRoot.GetComponentsInChildren<RadarScreen>(true);
+            for (int i = 0; i < localRadars.Length; i++)
+            {
+                if (localRadars[i] != null && localRadars[i].IsConfigured)
+                {
+                    _radarScreen = localRadars[i];
+                    break;
+                }
+            }
+        }
     }
 
     public void SetTarget(Transform target)
