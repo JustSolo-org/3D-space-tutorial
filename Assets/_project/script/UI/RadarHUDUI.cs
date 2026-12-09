@@ -29,7 +29,10 @@ public class RadarHUDUI : MonoBehaviour
     private RectTransform _blipsContainer;
     private TMP_Text _rangeLabel;
     private RadarScreen _radarScreen;
+    private RadarScreen _cachedRadarScreen;
     private readonly List<BlipVisual> _blipPool = new List<BlipVisual>();
+    private int _lastRangeRounded = -1;
+    private int _lastActiveBlipCount = -1;
 
     private static Sprite _discSprite;
     private static Sprite _ringSprite;
@@ -52,7 +55,7 @@ public class RadarHUDUI : MonoBehaviour
 
         bool isCockpit = CameraManager.Instance != null && CameraManager.Instance.IsCockpitCameraActive;
         bool isMobile = MobileControlSettings.IsMobileInputActive;
-        bool shouldShow = _showInCockpit || !isCockpit || isMobile;
+        bool shouldShow = !GameManager.IsGameplayBlocked && (_showInCockpit || !isCockpit || isMobile);
         if (_panelRoot.gameObject.activeSelf != shouldShow)
         {
             _panelRoot.gameObject.SetActive(shouldShow);
@@ -62,7 +65,14 @@ public class RadarHUDUI : MonoBehaviour
 
         if (_radarScreen == null || !_radarScreen.isActiveAndEnabled)
         {
-            ResolveRadarScreen(null);
+            if (_cachedRadarScreen != null && _cachedRadarScreen.isActiveAndEnabled)
+            {
+                _radarScreen = _cachedRadarScreen;
+            }
+            else
+            {
+                ResolveRadarScreen(null);
+            }
         }
 
         UpdateBlips();
@@ -72,8 +82,7 @@ public class RadarHUDUI : MonoBehaviour
     {
         if (playerTransform == null)
         {
-            GameObject playerGo = GameObject.FindWithTag("Player");
-            if (playerGo != null) playerTransform = playerGo.transform;
+            playerTransform = PlayerShipRegistry.PlayerTransform;
         }
 
         if (playerTransform != null)
@@ -84,20 +93,12 @@ public class RadarHUDUI : MonoBehaviour
                 if (local[i] != null && local[i].IsConfigured)
                 {
                     _radarScreen = local[i];
+                    _cachedRadarScreen = local[i];
                     return;
                 }
             }
         }
-
-        RadarScreen[] all = FindObjectsByType<RadarScreen>();
-        for (int i = 0; i < all.Length; i++)
-        {
-            if (all[i] != null && all[i].IsConfigured)
-            {
-                _radarScreen = all[i];
-                return;
-            }
-        }
+        // Removed FindObjectsByType fallback to avoid GC spikes
     }
 
     private void UpdateBlips()
@@ -163,7 +164,13 @@ public class RadarHUDUI : MonoBehaviour
         HideUnusedBlips(activeCount);
         if (_rangeLabel != null)
         {
-            _rangeLabel.text = $"{Mathf.RoundToInt(radarRange)}m  [{activeCount}]";
+            int roundedRange = Mathf.RoundToInt(radarRange);
+            if (roundedRange != _lastRangeRounded || activeCount != _lastActiveBlipCount)
+            {
+                _lastRangeRounded = roundedRange;
+                _lastActiveBlipCount = activeCount;
+                _rangeLabel.text = $"{roundedRange}m  [{activeCount}]";
+            }
         }
     }
 

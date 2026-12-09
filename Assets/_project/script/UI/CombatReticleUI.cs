@@ -33,6 +33,8 @@ public class CombatReticleUI : MonoBehaviour
     private AudioClip _hitClickClip;
     private AudioClip _killChimeClip;
 
+    private bool _mobileControlsSearched;
+
     private static Sprite _ringSprite;
     private static Sprite _solidSprite;
 
@@ -71,6 +73,19 @@ public class CombatReticleUI : MonoBehaviour
 
     private void LateUpdate()
     {
+        bool hideHud = GameManager.IsGameplayBlocked;
+        if (_reticleRoot != null && _reticleRoot.gameObject.activeSelf == hideHud)
+        {
+            _reticleRoot.gameObject.SetActive(!hideHud);
+        }
+        if (hideHud)
+        {
+            if (_borePipperRoot != null && _borePipperRoot.gameObject.activeSelf) _borePipperRoot.gameObject.SetActive(false);
+            if (_hitMarkerRoot != null && _hitMarkerRoot.gameObject.activeSelf) _hitMarkerRoot.gameObject.SetActive(false);
+            if (_autoFireLabel != null && _autoFireLabel.enabled) _autoFireLabel.enabled = false;
+            return;
+        }
+
         ResolvePlayer();
         if (_mainCamera == null) _mainCamera = Camera.main;
 
@@ -83,10 +98,10 @@ public class CombatReticleUI : MonoBehaviour
     private void ResolvePlayer()
     {
         if (_playerShip != null && _playerShip.gameObject.activeInHierarchy) return;
-        GameObject playerGo = GameObject.FindWithTag("Player");
-        if (playerGo != null)
+        Transform playerTf = PlayerShipRegistry.PlayerTransform;
+        if (playerTf != null)
         {
-            BindPlayer(playerGo.transform);
+            BindPlayer(playerTf);
         }
     }
 
@@ -94,8 +109,9 @@ public class CombatReticleUI : MonoBehaviour
     {
         _playerShip = playerTransform.GetComponent<ShipControl>();
         _playerBlasters = playerTransform.GetComponentsInChildren<Blaster>(true);
-        if (_mobileControls == null)
+        if (_mobileControls == null && !_mobileControlsSearched)
         {
+            _mobileControlsSearched = true;
             _mobileControls = FindAnyObjectByType<MobileMovementControls>();
         }
     }
@@ -139,8 +155,9 @@ public class CombatReticleUI : MonoBehaviour
         // Follow / 3rd-Person Mode:
         // On mobile (Pointer Aim + Instructor), move the aim reticle to the virtual pointer aim position;
         // on desktop/gamepad, keep it fixed at screen center. The gold bore pipper shows actual ship bore.
-        if (_mobileControls == null)
+        if (_mobileControls == null && !_mobileControlsSearched)
         {
+            _mobileControlsSearched = true;
             _mobileControls = FindAnyObjectByType<MobileMovementControls>();
         }
 
@@ -152,12 +169,32 @@ public class CombatReticleUI : MonoBehaviour
             Vector2 aimScreen = _mobileControls.AimScreenPosition;
             _reticleRoot.position = new Vector3(aimScreen.x, aimScreen.y, 0f);
         }
+        else if (_playerShip != null && _mainCamera != null)
+        {
+            // Project true gun-bore convergence point so the reticle responds dynamically to turns & camera lag
+            Vector3 projected = _mainCamera.WorldToScreenPoint(_playerShip.PrimaryConvergencePoint);
+            if (projected.z > 0.1f)
+            {
+                projected.z = 0f;
+                _reticleRoot.position = Vector3.Lerp(_reticleRoot.position, projected, _boreSmoothSpeed * Time.unscaledDeltaTime);
+            }
+            else
+            {
+                _reticleRoot.position = screenCenter;
+            }
+        }
         else
         {
             _reticleRoot.position = screenCenter;
         }
 
         if (_borePipperRoot == null) return;
+
+        if (!usePointerAim)
+        {
+            if (_borePipperRoot.gameObject.activeSelf) _borePipperRoot.gameObject.SetActive(false);
+            return;
+        }
         if (_playerShip == null || _mainCamera == null)
         {
             if (_borePipperRoot.gameObject.activeSelf) _borePipperRoot.gameObject.SetActive(false);

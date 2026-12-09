@@ -4,12 +4,12 @@ using UnityEngine.Rendering;
 
 public class Asteroid_Field : MonoBehaviour
 {
-    [SerializeField] [Range(50, 1000)] private int _asteroidCount = 240;
-    [SerializeField] [Range(100f, 5000f)] private float _fieldRadius = 1800f;
-    [SerializeField] [Range(0f, 1000f)] private float _minCenterClearance = 150f;
+    [SerializeField] [Range(50, 1000)] private int _asteroidCount = 340;
+    [SerializeField] [Range(100f, 5000f)] private float _fieldRadius = 850f;
+    [SerializeField] [Range(0f, 1000f)] private float _minCenterClearance = 110f;
     [SerializeField] [Range(0.5f, 10f)] private float _MaxAsteroidScale = 5f;
     [SerializeField] private float _cullDistance = 1200f;
-    [SerializeField] private float _mobileCullDistance = 850f;
+    [SerializeField] private float _mobileCullDistance = 1000f;
     [SerializeField] private List<GameObject> _asteroidPrefabs;
 
     private struct AsteroidEntry
@@ -27,8 +27,18 @@ public class Asteroid_Field : MonoBehaviour
     private int _cullCursor;
     private float _cullDistanceSqr;
     private bool _isMobile;
+    private int _tumbleCursor; // Cursor for distributed tumble processing
 
     public float Radius => _fieldRadius;
+    public int AsteroidCount => _asteroidCount;
+
+    public void Configure(int asteroidCount, float fieldRadius, float minCenterClearance, float maxAsteroidScale)
+    {
+        _asteroidCount = Mathf.Clamp(asteroidCount, 20, 1000);
+        _fieldRadius = Mathf.Clamp(fieldRadius, 100f, 5000f);
+        _minCenterClearance = Mathf.Clamp(minCenterClearance, 0f, 1000f);
+        _MaxAsteroidScale = Mathf.Clamp(maxAsteroidScale, 0.5f, 10f);
+    }
 
     private void Awake()
     {
@@ -40,20 +50,31 @@ public class Asteroid_Field : MonoBehaviour
         _isMobile = MobileControlSettings.IsMobileInputActive;
         float cullDist = _isMobile ? _mobileCullDistance : _cullDistance;
         _cullDistanceSqr = cullDist * cullDist;
-        SpawnAsteroid();
+        if (_spawned.Count == 0)
+        {
+            SpawnAsteroid();
+        }
     }
 
     private void OnDisable()
     {
+        if (gameObject.scene.isLoaded)
+        {
+            for (int i = 0; i < _spawned.Count; i++)
+            {
+                if (_spawned[i].Go != null) Destroy(_spawned[i].Go);
+            }
+        }
         _spawned.Clear();
         _cullCursor = 0;
+        _tumbleCursor = 0;
     }
 
     private void SpawnAsteroid()
     {
         if (_asteroidPrefabs == null || _asteroidPrefabs.Count == 0) return;
 
-        int targetCount = _isMobile ? Mathf.Max(60, Mathf.RoundToInt(_asteroidCount * 0.55f)) : _asteroidCount;
+        int targetCount = _isMobile ? Mathf.Max(48, Mathf.RoundToInt(_asteroidCount * 0.40f)) : _asteroidCount;
         float minRadius = Mathf.Min(_minCenterClearance, _fieldRadius * 0.4f);
 
         for (int i = 0; i < targetCount; i++)
@@ -98,20 +119,18 @@ public class Asteroid_Field : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale <= 0f || GameManager.IsGameplayBlocked) return;
         int count = _spawned.Count;
         if (count == 0) return;
 
+        // Ensure cull reference is valid - use PlayerShipRegistry for player, fallback to camera
         if (_cullReference == null)
         {
-            Camera mainCam = Camera.main;
-            if (mainCam != null) _cullReference = mainCam.transform;
-            else
-            {
-                GameObject player = GameObject.FindWithTag("Player");
-                if (player != null) _cullReference = player.transform;
-            }
-            if (_cullReference == null) return;
+            _cullReference = GetCullReference();
         }
+        
+        // If still null after all fallbacks, skip this frame
+        if (_cullReference == null) return;
 
         Vector3 refPos = _cullReference.position;
         int checks = Mathf.Min(32, count);
@@ -139,20 +158,57 @@ public class Asteroid_Field : MonoBehaviour
             _cullCursor++;
         }
 
-        // Gentle tumble only on desktop for close asteroids to avoid mobile PhysX broadphase overhead.
+        // Gentle tumble only on desktop for close asteroids - distribute across frames
         if (!_isMobile)
         {
             float tumbleSqr = 350f * 350f;
             float dt = Time.deltaTime;
-            for (int i = 0; i < _spawned.Count; i++)
+            
+            // Process up to 20 asteroids per frame for tumble (distributes load)
+            int tumbleChecks = Mathf.Min(20, count);
+            for (int i = 0; i < tumbleChecks; i++)
             {
-                AsteroidEntry entry = _spawned[i];
-                if (entry.Go == null || entry.Renderer == null || !entry.Renderer.enabled) continue;
-                if ((entry.Transform.position - refPos).sqrMagnitude <= tumbleSqr)
+                if (_tumbleCursor >= _spawned.Count) _tumbleCursor = 0;
+                AsteroidEntry entry = _spawned[_tumbleCursor];
+                
+                if (entry.Go != null && entry.Renderer != null && entry.Renderer.enabled)
                 {
-                    entry.Transform.Rotate(entry.SpinAxis, entry.SpinSpeed * dt, Space.Self);
+                    if ((entry.Transform.position - refPos).sqrMagnitude <= tumbleSqr)
+                    {
+                        entry.Transform.Rotate(entry.SpinAxis, entry.SpinSpeed * dt, Space.Self);
+                    }
                 }
+                
+                _tumbleCursor++;
             }
         }
+    }
+
+    /// <summary>
+    /// Gets the reference transform for culling (camera or player)
+    /// </summary>
+    private Transform GetCullReference()
+    {
+        // Try PlayerShipRegistry first (no FindWithTag)
+        if (PlayerShipRegistry.ActiveTelemetry is MonoBehaviour mb && mb != null)
+        {
+            return mb.transform;
+        }
+        
+        // Try main camera
+        Camera mainCam = Camera.main;
+        if (mainCam != null)
+        {
+            return mainCam.transform;
+        }
+        
+        // Last resort: FindWithTag (only if registry and camera failed)
+        GameObject player = GameObject.FindWithTag("Player");
+        if (player != null)
+        {
+            return player.transform;
+        }
+        
+        return null;
     }
 }

@@ -6,12 +6,17 @@ using UnityEngine;
 /// </summary>
 public static class GameSettings
 {
+    public const float DesktopSensMin = 0.20f;
+    public const float DesktopSensMax = 1.50f;
+    public const float DefaultDesktopSens = 0.65f;
+
     private const string KeyMasterVol = "GS_MasterVol";
     private const string KeyMusicVol = "GS_MusicVol";
     private const string KeySfxVol = "GS_SfxVol";
-    private const string KeyQuality = "GS_Quality";
+    private const string KeyQuality = "GS_Quality_v2";
     private const string KeyTargetFps = "GS_TargetFps";
     private const string KeyDefaultCamera = "GS_DefaultCamera"; // 0 = Cockpit, 1 = 3rd Person
+    private const string KeyDesktopSens = "GS_DesktopSens_v1";
 
     public static event Action SettingsApplied;
 
@@ -53,7 +58,7 @@ public static class GameSettings
         get
         {
             int max = Mathf.Max(0, QualitySettings.names.Length - 1);
-            int fallback = Application.isMobilePlatform ? 0 : max;
+            int fallback = max >= 1 ? 1 : max;
             return Mathf.Clamp(PlayerPrefs.GetInt(KeyQuality, fallback), 0, max);
         }
         set
@@ -85,6 +90,17 @@ public static class GameSettings
         {
             PlayerPrefs.SetInt(KeyDefaultCamera, Mathf.Clamp(value, 0, 1));
             PlayerPrefs.Save();
+        }
+    }
+
+    public static float DesktopSensitivity
+    {
+        get => Mathf.Clamp(PlayerPrefs.GetFloat(KeyDesktopSens, DefaultDesktopSens), DesktopSensMin, DesktopSensMax);
+        set
+        {
+            PlayerPrefs.SetFloat(KeyDesktopSens, Mathf.Clamp(value, DesktopSensMin, DesktopSensMax));
+            PlayerPrefs.Save();
+            SettingsApplied?.Invoke();
         }
     }
 
@@ -129,13 +145,14 @@ public static class GameSettings
         MasterVolume = 0.85f;
         MusicVolume = 0.7f;
         SfxVolume = 0.9f;
-        QualityIndex = Application.isMobilePlatform ? Mathf.Min(1, Mathf.Max(0, QualitySettings.names.Length - 1)) : Mathf.Max(0, QualitySettings.names.Length - 1);
+        QualityIndex = QualitySettings.names.Length > 1 ? 1 : 0;
         TargetFps = 60;
         DefaultCameraIndex = 1;
+        DesktopSensitivity = DefaultDesktopSens;
 
         MobileControlSettings.Mode = MobileControlSettings.SteeringMode.Touch;
-        MobileControlSettings.TouchSensitivity = 1f;
-        MobileControlSettings.GyroSensitivity = 1.2f;
+        MobileControlSettings.TouchSensitivity = MobileControlSettings.DefaultTouchSens;
+        MobileControlSettings.GyroSensitivity = MobileControlSettings.DefaultGyroSens;
         MobileControlSettings.GyroDeadzone = 0.04f;
         MobileControlSettings.InvertPitch = false;
         MobileControlSettings.AutoFire = true;

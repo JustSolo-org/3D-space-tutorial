@@ -62,10 +62,15 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 852920bfa4081ac448ea585eb470dcdd, type: 2}
+  - {fileID: 2100000, guid: 5acfc8455917a5644aa95b7c24edea8f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -83,9 +88,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!64 &2308167969746517443
 MeshCollider:
@@ -148,13 +155,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f6490eeffa493d248ac401b563c0c345, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _damageHandler: {fileID: 1281011002572467400}
-  _flashColor: {r: 0.4481132, g: 1, b: 0.94589347, a: 0.5254902}
-  _fadeOutTime: 0.5
-  _minIntensity: -10
-  _maxIntensity: 5
   _maxHealth: 5000
+  _regenDelay: 3
+  _regenRate: 50
+  _shieldMaterial: {fileID: 2100000, guid: 5acfc8455917a5644aa95b7c24edea8f, type: 2}
+  _maxRipples: 8
+  _flashColor: {r: 0.4481132, g: 1, b: 0.94589347, a: 0.5254902}
   _explosionPrefab: {fileID: 3333102279300378262, guid: 1122f18a74a423749ae0387b3c34eebf, type: 3}
+  _shieldHitVFX: {fileID: 6700411720243043610, guid: e501d348d019f784183313b261a130c2, type: 3}
+  _shieldBreakVFX: {fileID: 7752674638245174807, guid: 0ad2fd76660dcf4479bf1d36cf36781b, type: 3}
+  _shieldHitSFX: {fileID: 8300000, guid: 7bf44f52d63640b489db1763131babde, type: 3}
+  _shieldBreakSFX: {fileID: 8300000, guid: aa5e7da9f585ed142b46041a7da2caae, type: 3}
+  _shieldRechargeSFX: {fileID: 8300000, guid: fc42771c645d294409057e68effe5441, type: 3}
 --- !u!114 &1281011002572467400
 MonoBehaviour:
   m_ObjectHideFlags: 0

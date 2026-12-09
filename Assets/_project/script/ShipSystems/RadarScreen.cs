@@ -8,7 +8,7 @@ public class RadarScreen : MonoBehaviour
     [SerializeField] private LayerMask _layerMask;
     [SerializeField] [Range(100, 5000)] private float _radarRange = 500f;
     [SerializeField] [Range(0, 1000)] private float _lockOnRange = 1000f;
-    [SerializeField] [Range(0, 45)] private float _lockOnRadius = 15f;
+    [SerializeField] [Range(0, 45)] private float _lockOnRadius = 25f;
     [SerializeField] private float _lockOnDuration = 0.8f;
     [SerializeField] private float _lockDecayRate = 2f;
     [SerializeField] private AudioClip _seekerTickSound;
@@ -130,13 +130,13 @@ public class RadarScreen : MonoBehaviour
 
     private void Update()
     {
-        if (_layerMask.value == 0) return;
+        if (_layerMask.value == 0 || GameManager.IsGameplayBlocked) return;
         UpdateSeekerLock();
     }
 
     private void LateUpdate()
     {
-        if (_layerMask.value == 0) return;
+        if (_layerMask.value == 0 || GameManager.IsGameplayBlocked) return;
         DrawTargetBlips();
         if (UIManager.Instance != null)
         {
@@ -164,6 +164,11 @@ public class RadarScreen : MonoBehaviour
         int size = 0;
         while (true)
         {
+            if (GameManager.IsGameplayBlocked)
+            {
+                yield return _waitForSeconds;
+                continue;
+            }
             InitComponents();
             _targetsInRange.Clear();
             float closest = _lockOnRange;
@@ -177,6 +182,8 @@ public class RadarScreen : MonoBehaviour
                 {
                     var target = GetRootTransform(i);
                     if (target == null || !target.gameObject.activeSelf) continue;
+                    // Exclude self (player ship's own radar shouldn't detect itself)
+                    if (target == _transform) continue;
 
                     closest = TrySelectLockCandidate(target, myPosition, closest, ref bestCandidate);
 
@@ -318,9 +325,21 @@ public class RadarScreen : MonoBehaviour
         return clip;
     }
 
+    private readonly Queue<GameObject> _blipPool = new Queue<GameObject>();
+    private readonly List<GameObject> _activeBlips = new List<GameObject>();
+
     private void DrawTargetBlips()
     {
-        ClearDisplay();
+        // Return all active blips to pool
+        foreach (var blip in _activeBlips)
+        {
+            if (blip != null)
+            {
+                blip.SetActive(false);
+                _blipPool.Enqueue(blip);
+            }
+        }
+        _activeBlips.Clear();
 
         if (_blipPrefab == null || _radarTransform == null || _player == null) return;
 
@@ -329,9 +348,22 @@ public class RadarScreen : MonoBehaviour
             if (target == null) continue;
             _targetPosition = (target.position - _player.position) / _radarRange;
             CalculateBlipPosition();
-            var blip = Instantiate(_blipPrefab, _radarTransform);
+
+            GameObject blip;
+            if (_blipPool.Count > 0)
+            {
+                blip = _blipPool.Dequeue();
+                blip.transform.SetParent(_radarTransform, false);
+                blip.SetActive(true);
+            }
+            else
+            {
+                blip = Instantiate(_blipPrefab, _radarTransform);
+            }
+
             blip.transform.localScale = _blipPrefab.transform.localScale;
             blip.transform.localPosition = _blipPosition;
+            _activeBlips.Add(blip);
             DrawHeightLines(blip);
         }
 
@@ -358,6 +390,21 @@ public class RadarScreen : MonoBehaviour
         }
     }
 
+    private void ClearDisplay()
+    {
+        if (_radarTransform == null) return;
+        // Return to pool instead of destroying
+        foreach (var blip in _activeBlips)
+        {
+            if (blip != null)
+            {
+                blip.SetActive(false);
+                _blipPool.Enqueue(blip);
+            }
+        }
+        _activeBlips.Clear();
+    }
+
     private void CalculateBlipPosition()
     {
         _angleToTarget = Mathf.Atan2(_targetPosition.x, _targetPosition.z) * Mathf.Rad2Deg;
@@ -377,17 +424,6 @@ public class RadarScreen : MonoBehaviour
         }
 
         _blipPosition.z = -0.01f;
-    }
-
-    private void ClearDisplay()
-    {
-        if (_radarTransform == null) return;
-        while (_radarTransform.childCount > 0)
-        {
-            var child = _radarTransform.GetChild(0);
-            child.SetParent(null);
-            DestroyImmediate(child.gameObject);
-        }
     }
 
     private Transform GetRootTransform(int i)

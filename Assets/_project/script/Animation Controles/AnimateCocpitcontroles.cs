@@ -17,19 +17,21 @@ public class AnimateCocpitcontroles : MonoBehaviour
     void Update()
     {
         if (_movementControls == null) return;
-        _joystick.localRotation = Quaternion.Euler(
-            _movementControls.PitchAmount * _joysticRange.x,
-            _movementControls.YawAmount * _joysticRange.y,
-            _movementControls.RollAmount * _joysticRange.z
+        if (_joystick != null)
+        {
+            _joystick.localRotation = Quaternion.Euler(
+                _movementControls.PitchAmount * _joysticRange.x,
+                _movementControls.YawAmount * _joysticRange.y,
+                _movementControls.RollAmount * _joysticRange.z
             );
+        }
+        if (_throttles == null || _throttles.Count == 0 || _throttles[0] == null) return;
         Vector3 throttleRotation = _throttles[0].localRotation.eulerAngles;
         throttleRotation.x = _movementControls.ThrustAmount * _throttleRange;
-        foreach ( Transform throttle in _throttles)
+        foreach (Transform throttle in _throttles)
         {
-            throttle.localRotation = Quaternion.Euler(throttleRotation);
+            if (throttle != null) throttle.localRotation = Quaternion.Euler(throttleRotation);
         }
-
-        
     }
 
     public void Init (IMovementControls movementControls)

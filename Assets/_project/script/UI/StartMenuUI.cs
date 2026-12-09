@@ -11,12 +11,15 @@ using UnityEngine.UI;
 /// </summary>
 public class StartMenuUI : MonoBehaviour
 {
+    public static StartMenuUI ActiveInstance { get; private set; }
+
     private Canvas _canvas;
     private RectTransform _overlayRoot;
     private GameObject _mainPanel;
     private GameObject _missionSelectPanel;
     private GameObject _settingsPanel;
     private GameObject _pausePanel;
+    private GameObject _exitConfirmPanel;
 
     private TMP_Text _playBtnLabel;
     private TMP_Text _selectedMissionTitle;
@@ -27,17 +30,37 @@ public class StartMenuUI : MonoBehaviour
     private readonly Image[] _missionCardBgs = new Image[MissionCatalog.Count];
     private readonly Image[,] _missionCardStars = new Image[MissionCatalog.Count, 3];
     private readonly GameObject[] _missionLockIcons = new GameObject[MissionCatalog.Count];
-    private Slider _masterSlider, _musicSlider, _sfxSlider, _touchSensSlider, _gyroSensSlider;
-    private TMP_Text _masterVal, _musicVal, _sfxVal, _touchSensVal, _gyroSensVal;
+    private Slider _masterSlider, _musicSlider, _sfxSlider, _touchSensSlider, _gyroSensSlider, _pauseSensSlider;
+    private TMP_Text _masterVal, _musicVal, _sfxVal, _touchSensVal, _gyroSensVal, _pauseSensVal;
     private TMP_Text _steeringLabel, _invertLabel, _autoFireLabel, _cameraLabel, _qualityLabel, _fpsLabel;
     private bool _openedFromPause;
+    private bool _initialized;
+    private bool _isLoadingGameplayScene;
+    private MobileHUDUI _activePreviewHud;
+    private bool _reopenSettingsAfterHudEdit;
+    private GameObject _pauseCustomizeBtnGo;
 
     private static Sprite _solidSprite;
 
     public bool IsMenuOpen => (_overlayRoot != null && _overlayRoot.gameObject.activeSelf);
+    public bool IsExitConfirmOpen => (_exitConfirmPanel != null && _exitConfirmPanel.activeSelf);
+
+    private void Awake()
+    {
+        ActiveInstance = this;
+    }
+
+    private void Start()
+    {
+        if (!_initialized && UIManager.Instance == null)
+        {
+            Initialize(GetComponentInParent<Canvas>(), true);
+        }
+    }
 
     public void Initialize(Canvas canvas, bool showOnStart)
     {
+        _initialized = true;
         _canvas = canvas != null ? canvas : GetComponentInParent<Canvas>();
         GameSettings.ApplyAll();
         EnsureVisuals();
@@ -52,6 +75,10 @@ public class StartMenuUI : MonoBehaviour
 
         if (showOnStart)
         {
+            if (MissionManager.Instance == null && MusicManager.Instance != null)
+            {
+                MusicManager.Instance.PlayPatrolMusic();
+            }
             ShowStartMenu();
         }
         else
@@ -62,6 +89,7 @@ public class StartMenuUI : MonoBehaviour
 
     private void OnEnable()
     {
+        ActiveInstance = this;
         if (GameManager.Instance != null)
         {
             GameManager.Instance.PauseChanged += OnPauseChanged;
@@ -70,10 +98,95 @@ public class StartMenuUI : MonoBehaviour
 
     private void OnDisable()
     {
+        if (ActiveInstance == this) ActiveInstance = null;
         if (GameManager.Instance != null)
         {
             GameManager.Instance.PauseChanged -= OnPauseChanged;
         }
+    }
+
+    private void Update()
+    {
+        // During active gameplay/pause, GameManager drives Pause/Back to avoid same-frame toggle races.
+        if (GameManager.Instance != null && !GameManager.Instance.IsInStartMenu) return;
+
+        if (GameManager.WasBackPressedThisFrame())
+        {
+            HandleBackInput();
+        }
+    }
+
+    public bool HandleBackInput()
+    {
+        if (_isLoadingGameplayScene) return false;
+        EnsureVisuals();
+
+        if (_activePreviewHud != null && _activePreviewHud.IsEditingLayout)
+        {
+            _activePreviewHud.CancelLayoutEditMode();
+            return true;
+        }
+        MobileHUDUI sceneHud = FindAnyObjectByType<MobileHUDUI>();
+        if (sceneHud != null && sceneHud.IsEditingLayout)
+        {
+            sceneHud.CancelLayoutEditMode();
+            return true;
+        }
+
+        if (_exitConfirmPanel != null && _exitConfirmPanel.activeSelf)
+        {
+            HideExitConfirm();
+            return true;
+        }
+
+        if (_settingsPanel != null && _settingsPanel.activeSelf)
+        {
+            _settingsPanel.SetActive(false);
+            if (_openedFromPause && _pausePanel != null) _pausePanel.SetActive(true);
+            else if (_mainPanel != null) _mainPanel.SetActive(true);
+            return true;
+        }
+
+        if (_missionSelectPanel != null && _missionSelectPanel.activeSelf)
+        {
+            ShowStartMenu();
+            return true;
+        }
+
+        if (_pausePanel != null && _pausePanel.activeSelf)
+        {
+            if (GameManager.Instance != null) GameManager.Instance.SetPaused(false);
+            return true;
+        }
+
+        if (_mainPanel != null && _mainPanel.activeSelf)
+        {
+            ShowExitConfirm();
+            return true;
+        }
+
+        return false;
+    }
+
+    public void ShowExitConfirm()
+    {
+        EnsureVisuals();
+        if (_overlayRoot != null) _overlayRoot.gameObject.SetActive(true);
+        if (_exitConfirmPanel != null) _exitConfirmPanel.SetActive(true);
+    }
+
+    public void HideExitConfirm()
+    {
+        if (_exitConfirmPanel != null) _exitConfirmPanel.SetActive(false);
+    }
+
+    private static void QuitApplication()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 
     private void OnPauseChanged(bool isPaused)
@@ -98,6 +211,7 @@ public class StartMenuUI : MonoBehaviour
         _missionSelectPanel.SetActive(false);
         _settingsPanel.SetActive(false);
         _pausePanel.SetActive(false);
+        if (_exitConfirmPanel != null) _exitConfirmPanel.SetActive(false);
 
         if (GameManager.Instance != null)
         {
@@ -112,6 +226,7 @@ public class StartMenuUI : MonoBehaviour
         _mainPanel.SetActive(false);
         _settingsPanel.SetActive(false);
         _pausePanel.SetActive(false);
+        if (_exitConfirmPanel != null) _exitConfirmPanel.SetActive(false);
         _missionSelectPanel.SetActive(true);
         SelectMission(Mathf.Clamp(CampaignProgress.HighestUnlockedMission, 1, MissionCatalog.Count));
         RefreshMissionCards();
@@ -125,7 +240,13 @@ public class StartMenuUI : MonoBehaviour
         _mainPanel.SetActive(false);
         _missionSelectPanel.SetActive(false);
         _settingsPanel.SetActive(false);
+        if (_exitConfirmPanel != null) _exitConfirmPanel.SetActive(false);
         _pausePanel.SetActive(true);
+        if (_pauseCustomizeBtnGo != null)
+        {
+            _pauseCustomizeBtnGo.SetActive(MobileControlSettings.IsMobileInputActive);
+        }
+        RefreshSettingsValues();
     }
 
     public void OpenSettings(bool fromPause)
@@ -136,12 +257,17 @@ public class StartMenuUI : MonoBehaviour
         _mainPanel.SetActive(false);
         _missionSelectPanel.SetActive(false);
         _pausePanel.SetActive(false);
+        if (_exitConfirmPanel != null) _exitConfirmPanel.SetActive(false);
         _settingsPanel.SetActive(true);
         RefreshSettingsValues();
     }
 
     public void HideAllMenus()
     {
+        if (_exitConfirmPanel != null)
+        {
+            _exitConfirmPanel.SetActive(false);
+        }
         if (_overlayRoot != null)
         {
             _overlayRoot.gameObject.SetActive(false);
@@ -155,6 +281,34 @@ public class StartMenuUI : MonoBehaviour
 
     public void LaunchMission(int missionNumber)
     {
+        if (_isLoadingGameplayScene) return;
+
+        if (MissionManager.Instance == null)
+        {
+            _isLoadingGameplayScene = true;
+            CampaignProgress.PendingMissionNumber = missionNumber;
+            Time.timeScale = 1f;
+            if (_launchMissionBtn != null)
+            {
+                _launchMissionBtn.interactable = false;
+                TMP_Text lbl = _launchMissionBtn.GetComponentInChildren<TMP_Text>(true);
+                if (lbl != null) lbl.text = "LOADING...";
+            }
+            if (SceneUtility.GetBuildIndexByScenePath("Assets/_project/Scenes/Main.unity") >= 0)
+            {
+                SceneManager.LoadSceneAsync("Main");
+            }
+            else if (SceneManager.sceneCountInBuildSettings > 1)
+            {
+                SceneManager.LoadSceneAsync(1);
+            }
+            else
+            {
+                SceneManager.LoadSceneAsync(0);
+            }
+            return;
+        }
+
         HideAllMenus();
         if (CameraManager.Instance != null)
         {
@@ -164,10 +318,7 @@ public class StartMenuUI : MonoBehaviour
         {
             GameManager.Instance.SetStartMenuOpen(false);
         }
-        if (MissionManager.Instance != null)
-        {
-            MissionManager.Instance.StartMission(missionNumber);
-        }
+        MissionManager.Instance.StartMission(missionNumber);
     }
 
     private void EnsureVisuals()
@@ -175,8 +326,7 @@ public class StartMenuUI : MonoBehaviour
         if (_overlayRoot != null) return;
         if (FindAnyObjectByType<EventSystem>() == null)
         {
-            GameObject esGo = new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
-            DontDestroyOnLoad(esGo);
+            new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
         }
 
         GameObject rootGo = new GameObject("StartMenuOverlay", typeof(RectTransform), typeof(Image));
@@ -192,6 +342,7 @@ public class StartMenuUI : MonoBehaviour
         backdrop.sprite = bgSprite != null ? bgSprite : GetSolidSprite();
         backdrop.color = bgSprite != null ? Color.white : new Color(0.03f, 0.05f, 0.1f, 0.96f);
         backdrop.preserveAspect = false;
+        backdrop.raycastTarget = false;
 
         // Safe-area inner container for menu panels
         GameObject safeGo = new GameObject("MenuSafeContent", typeof(RectTransform), typeof(SafeAreaFitter));
@@ -207,6 +358,7 @@ public class StartMenuUI : MonoBehaviour
         BuildMissionSelectPanel(safeRect);
         BuildSettingsPanel(safeRect);
         BuildPausePanel(safeRect);
+        BuildExitConfirmPanel(_overlayRoot);
     }
 
     private void BuildMissionSelectPanel(RectTransform parent)
@@ -217,13 +369,13 @@ public class StartMenuUI : MonoBehaviour
         rect.anchorMin = new Vector2(0.5f, 0.5f);
         rect.anchorMax = new Vector2(0.5f, 0.5f);
         rect.pivot = new Vector2(0.5f, 0.5f);
-        rect.sizeDelta = new Vector2(860f, 540f);
+        rect.sizeDelta = new Vector2(960f, 540f);
         Image bg = _missionSelectPanel.GetComponent<Image>();
         bg.sprite = GetSolidSprite();
         bg.color = new Color(0.04f, 0.07f, 0.13f, 0.94f);
 
         CreateText(rect, "Header", "SELECT MISSION", 28f, FontStyles.Bold, new Vector2(0f, 1f), new Vector2(28f, -32f), new Vector2(360f, 40f), TextAlignmentOptions.MidlineLeft, new Color(0.55f, 0.92f, 1f, 1f)).rectTransform.pivot = new Vector2(0f, 0.5f);
-        _campaignStarsLabel = CreateText(rect, "TotalStars", "0 / 30 STARS", 18f, FontStyles.Bold, new Vector2(1f, 1f), new Vector2(-28f, -32f), new Vector2(220f, 32f), TextAlignmentOptions.MidlineRight, new Color(1f, 0.84f, 0.25f, 1f));
+        _campaignStarsLabel = CreateText(rect, "TotalStars", "0 / 36 STARS", 18f, FontStyles.Bold, new Vector2(1f, 1f), new Vector2(-28f, -32f), new Vector2(220f, 32f), TextAlignmentOptions.MidlineRight, new Color(1f, 0.84f, 0.25f, 1f));
         _campaignStarsLabel.rectTransform.pivot = new Vector2(1f, 0.5f);
 
         Sprite lockSprite = Resources.Load<Sprite>("UI/Menu_LockIcon");
@@ -232,10 +384,10 @@ public class StartMenuUI : MonoBehaviour
         for (int i = 0; i < MissionCatalog.Count; i++)
         {
             MissionDefinition def = MissionCatalog.All[i];
-            int col = i % 5;
-            int row = i / 5;
-            float x = -324f + (col * 162f);
-            float y = 112f - (row * 142f);
+            int col = i % 6;
+            int row = i / 6;
+            float x = -375f + (col * 150f);
+            float y = 104f - (row * 140f);
 
             int missionNum = def.MissionNumber;
             GameObject cardGo = new GameObject($"MissionCard_{missionNum}", typeof(RectTransform), typeof(Image), typeof(Button));
@@ -245,7 +397,7 @@ public class StartMenuUI : MonoBehaviour
             cRect.anchorMax = new Vector2(0.5f, 0.5f);
             cRect.pivot = new Vector2(0.5f, 0.5f);
             cRect.anchoredPosition = new Vector2(x, y);
-            cRect.sizeDelta = new Vector2(148f, 126f);
+            cRect.sizeDelta = new Vector2(142f, 126f);
 
             Image cardBg = cardGo.GetComponent<Image>();
             cardBg.sprite = GetSolidSprite();
@@ -391,11 +543,9 @@ public class StartMenuUI : MonoBehaviour
         CreateMenuButton(rect, "SettingsButton", "SETTINGS", settingsIcon, new Vector2(0f, 0.5f), new Vector2(72f, -64f), new Vector2(300f, 64f),
             new Color(0.12f, 0.18f, 0.28f, 0.88f), () => OpenSettings(false), out _);
 
-        if (!Application.isMobilePlatform)
-        {
-            CreateMenuButton(rect, "QuitButton", "QUIT", null, new Vector2(0f, 0.5f), new Vector2(72f, -146f), new Vector2(300f, 54f),
-                new Color(0.22f, 0.12f, 0.16f, 0.85f), Application.Quit, out _);
-        }
+        Sprite quitIcon = Resources.Load<Sprite>("UI/Menu_QuitIcon");
+        CreateMenuButton(rect, "QuitButton", "EXIT", quitIcon, new Vector2(0f, 0.5f), new Vector2(72f, -146f), new Vector2(300f, 54f),
+            new Color(0.28f, 0.12f, 0.16f, 0.9f), ShowExitConfirm, out _);
     }
 
     private void BuildSettingsPanel(RectTransform parent)
@@ -406,7 +556,7 @@ public class StartMenuUI : MonoBehaviour
         panelRect.anchorMin = new Vector2(0.5f, 0.5f);
         panelRect.anchorMax = new Vector2(0.5f, 0.5f);
         panelRect.pivot = new Vector2(0.5f, 0.5f);
-        panelRect.sizeDelta = new Vector2(740f, 520f);
+        panelRect.sizeDelta = new Vector2(740f, 540f);
         Image panelBg = _settingsPanel.GetComponent<Image>();
         panelBg.sprite = GetSolidSprite();
         panelBg.color = new Color(0.05f, 0.08f, 0.14f, 0.94f);
@@ -445,12 +595,12 @@ public class StartMenuUI : MonoBehaviour
         });
         (_touchSensSlider, _touchSensVal) = CreateSliderRow(panelRect, "Touch Sens", new Vector2(rightX, -166f), v =>
         {
-            MobileControlSettings.TouchSensitivity = Mathf.Lerp(0.5f, 2.0f, v);
+            MobileControlSettings.TouchSensitivity = Mathf.Lerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, v);
             RefreshSettingsValues();
         });
         (_gyroSensSlider, _gyroSensVal) = CreateSliderRow(panelRect, "Gyro Sens", new Vector2(rightX, -216f), v =>
         {
-            MobileControlSettings.GyroSensitivity = Mathf.Lerp(0.5f, 2.5f, v);
+            MobileControlSettings.GyroSensitivity = Mathf.Lerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, v);
             RefreshSettingsValues();
         });
         _invertLabel = CreateToggleRow(panelRect, "Invert Pitch", new Vector2(rightX, -268f), () =>
@@ -468,6 +618,7 @@ public class StartMenuUI : MonoBehaviour
             GameSettings.DefaultCameraIndex = GameSettings.DefaultCameraIndex == 0 ? 1 : 0;
             RefreshSettingsValues();
         });
+        CreateToggleRow(panelRect, "Android HUD", new Vector2(rightX, -418f), () => OpenHudCustomizer(fromSettings: true)).text = "CUSTOMIZE";
 
         // Bottom Actions
         CreateMenuButton(panelRect, "ResetBtn", "RESET", null, new Vector2(0.5f, 0f), new Vector2(-130f, 38f), new Vector2(180f, 46f),
@@ -496,31 +647,92 @@ public class StartMenuUI : MonoBehaviour
         rect.anchorMin = new Vector2(0.5f, 0.5f);
         rect.anchorMax = new Vector2(0.5f, 0.5f);
         rect.pivot = new Vector2(0.5f, 0.5f);
-        rect.sizeDelta = new Vector2(380f, 320f);
+        rect.sizeDelta = new Vector2(390f, 505f);
         Image bg = _pausePanel.GetComponent<Image>();
         bg.sprite = GetSolidSprite();
         bg.color = new Color(0.05f, 0.08f, 0.14f, 0.94f);
 
-        CreateText(rect, "PauseTitle", "PAUSED", 30f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(0f, -36f), new Vector2(300f, 40f), TextAlignmentOptions.Center, new Color(0.55f, 0.92f, 1f, 1f));
+        CreateText(rect, "PauseTitle", "PAUSED", 30f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(0f, -32f), new Vector2(300f, 40f), TextAlignmentOptions.Center, new Color(0.55f, 0.92f, 1f, 1f));
 
-        CreateMenuButton(rect, "ResumeBtn", "RESUME", null, new Vector2(0.5f, 0.5f), new Vector2(0f, 32f), new Vector2(250f, 52f),
+        CreateMenuButton(rect, "ResumeBtn", "RESUME", null, new Vector2(0.5f, 0.5f), new Vector2(0f, 138f), new Vector2(250f, 46f),
             new Color(0.12f, 0.52f, 0.78f, 0.92f), () =>
             {
                 if (GameManager.Instance != null) GameManager.Instance.SetPaused(false);
             }, out _);
 
-        CreateMenuButton(rect, "PauseSettingsBtn", "SETTINGS", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -34f), new Vector2(250f, 52f),
+        (_pauseSensSlider, _pauseSensVal) = CreateSliderRow(rect, "Sensitivity", new Vector2(0f, -158f), v =>
+        {
+            if (MobileControlSettings.IsMobileInputActive)
+            {
+                if (MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Gyro)
+                    MobileControlSettings.GyroSensitivity = Mathf.Lerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, v);
+                else
+                    MobileControlSettings.TouchSensitivity = Mathf.Lerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, v);
+            }
+            else
+            {
+                GameSettings.DesktopSensitivity = Mathf.Lerp(GameSettings.DesktopSensMin, GameSettings.DesktopSensMax, v);
+            }
+            RefreshSettingsValues();
+        });
+
+        CreateMenuButton(rect, "PauseSettingsBtn", "SETTINGS", null, new Vector2(0.5f, 0.5f), new Vector2(0f, 22f), new Vector2(250f, 46f),
             new Color(0.14f, 0.2f, 0.3f, 0.9f), () => OpenSettings(true), out _);
 
-        CreateMenuButton(rect, "MainMenuBtn", "MAIN MENU", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -100f), new Vector2(250f, 52f),
-            new Color(0.32f, 0.15f, 0.18f, 0.9f), () =>
+        _pauseCustomizeBtnGo = CreateMenuButton(rect, "PauseCustomizeHudBtn", "CUSTOMIZE HUD", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -36f), new Vector2(250f, 46f),
+            new Color(0.14f, 0.32f, 0.44f, 0.92f), () => OpenHudCustomizer(fromSettings: false), out _);
+
+        CreateMenuButton(rect, "MainMenuBtn", "MAIN MENU", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -94f), new Vector2(250f, 46f),
+            new Color(0.2f, 0.24f, 0.34f, 0.94f), () =>
             {
                 CampaignProgress.PendingMissionNumber = 0;
                 Time.timeScale = 1f;
-                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex >= 0 ? SceneManager.GetActiveScene().buildIndex : 0);
+                SceneManager.LoadScene(0);
             }, out _);
 
+        CreateMenuButton(rect, "PauseExitBtn", "EXIT GAME", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -152f), new Vector2(250f, 46f),
+            new Color(0.34f, 0.12f, 0.16f, 0.92f), ShowExitConfirm, out _);
+
         _pausePanel.SetActive(false);
+    }
+
+    private void BuildExitConfirmPanel(RectTransform parent)
+    {
+        _exitConfirmPanel = new GameObject("ExitConfirmPanel", typeof(RectTransform), typeof(Image));
+        _exitConfirmPanel.transform.SetParent(parent, false);
+        RectTransform scrimRect = _exitConfirmPanel.GetComponent<RectTransform>();
+        scrimRect.anchorMin = Vector2.zero;
+        scrimRect.anchorMax = Vector2.one;
+        scrimRect.offsetMin = Vector2.zero;
+        scrimRect.offsetMax = Vector2.zero;
+
+        Image scrim = _exitConfirmPanel.GetComponent<Image>();
+        scrim.sprite = GetSolidSprite();
+        scrim.color = new Color(0.01f, 0.02f, 0.05f, 0.72f);
+        scrim.raycastTarget = true;
+
+        GameObject cardGo = new GameObject("DialogCard", typeof(RectTransform), typeof(Image));
+        cardGo.transform.SetParent(scrimRect, false);
+        RectTransform cardRect = cardGo.GetComponent<RectTransform>();
+        cardRect.anchorMin = new Vector2(0.5f, 0.5f);
+        cardRect.anchorMax = new Vector2(0.5f, 0.5f);
+        cardRect.pivot = new Vector2(0.5f, 0.5f);
+        cardRect.sizeDelta = new Vector2(460f, 230f);
+
+        Image cardBg = cardGo.GetComponent<Image>();
+        cardBg.sprite = GetSolidSprite();
+        cardBg.color = new Color(0.05f, 0.09f, 0.15f, 0.98f);
+
+        CreateText(cardRect, "ExitTitle", "EXIT GAME", 26f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(0f, -34f), new Vector2(400f, 36f), TextAlignmentOptions.Center, new Color(0.55f, 0.92f, 1f, 1f));
+        CreateText(cardRect, "ExitPrompt", "Are you sure you want to exit Starfall?", 17f, FontStyles.Normal, new Vector2(0.5f, 0.5f), new Vector2(0f, 10f), new Vector2(400f, 52f), TextAlignmentOptions.Center, new Color(0.88f, 0.94f, 1f, 0.95f));
+
+        CreateMenuButton(cardRect, "CancelExitBtn", "CANCEL", null, new Vector2(0.5f, 0f), new Vector2(-104f, 44f), new Vector2(172f, 48f),
+            new Color(0.16f, 0.24f, 0.36f, 0.95f), HideExitConfirm, out _);
+
+        CreateMenuButton(cardRect, "ConfirmExitBtn", "EXIT", null, new Vector2(0.5f, 0f), new Vector2(104f, 44f), new Vector2(172f, 48f),
+            new Color(0.62f, 0.15f, 0.2f, 0.96f), QuitApplication, out _);
+
+        _exitConfirmPanel.SetActive(false);
     }
 
     private void RefreshSettingsValues()
@@ -528,14 +740,37 @@ public class StartMenuUI : MonoBehaviour
         if (_masterSlider != null) _masterSlider.SetValueWithoutNotify(GameSettings.MasterVolume);
         if (_musicSlider != null) _musicSlider.SetValueWithoutNotify(GameSettings.MusicVolume);
         if (_sfxSlider != null) _sfxSlider.SetValueWithoutNotify(GameSettings.SfxVolume);
-        if (_touchSensSlider != null) _touchSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(0.5f, 2.0f, MobileControlSettings.TouchSensitivity));
-        if (_gyroSensSlider != null) _gyroSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(0.5f, 2.5f, MobileControlSettings.GyroSensitivity));
+        if (_touchSensSlider != null) _touchSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, MobileControlSettings.TouchSensitivity));
+        if (_gyroSensSlider != null) _gyroSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, MobileControlSettings.GyroSensitivity));
+        if (_pauseSensSlider != null)
+        {
+            if (MobileControlSettings.IsMobileInputActive)
+            {
+                bool isGyro = MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Gyro;
+                _pauseSensSlider.SetValueWithoutNotify(isGyro
+                    ? Mathf.InverseLerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, MobileControlSettings.GyroSensitivity)
+                    : Mathf.InverseLerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, MobileControlSettings.TouchSensitivity));
+            }
+            else
+            {
+                _pauseSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(GameSettings.DesktopSensMin, GameSettings.DesktopSensMax, GameSettings.DesktopSensitivity));
+            }
+        }
 
         if (_masterVal != null) _masterVal.text = $"{Mathf.RoundToInt(GameSettings.MasterVolume * 100f)}%";
         if (_musicVal != null) _musicVal.text = $"{Mathf.RoundToInt(GameSettings.MusicVolume * 100f)}%";
         if (_sfxVal != null) _sfxVal.text = $"{Mathf.RoundToInt(GameSettings.SfxVolume * 100f)}%";
-        if (_touchSensVal != null) _touchSensVal.text = $"{MobileControlSettings.TouchSensitivity:0.0}x";
-        if (_gyroSensVal != null) _gyroSensVal.text = $"{MobileControlSettings.GyroSensitivity:0.0}x";
+        if (_touchSensVal != null) _touchSensVal.text = $"{MobileControlSettings.TouchSensitivity:0.00}x";
+        if (_gyroSensVal != null) _gyroSensVal.text = $"{MobileControlSettings.GyroSensitivity:0.00}x";
+        if (_pauseSensVal != null)
+        {
+            float activeSens = MobileControlSettings.IsMobileInputActive
+                ? (MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Gyro
+                    ? MobileControlSettings.GyroSensitivity
+                    : MobileControlSettings.TouchSensitivity)
+                : GameSettings.DesktopSensitivity;
+            _pauseSensVal.text = $"{activeSens:0.00}x";
+        }
 
         if (_steeringLabel != null) _steeringLabel.text = MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Gyro ? "GYRO" : "TOUCH";
         if (_invertLabel != null) _invertLabel.text = MobileControlSettings.InvertPitch ? "ON" : "OFF";
@@ -551,6 +786,47 @@ public class StartMenuUI : MonoBehaviour
         if (_fpsLabel != null) _fpsLabel.text = $"{GameSettings.TargetFps} FPS";
     }
 
+    private void OpenHudCustomizer(bool fromSettings)
+    {
+        _reopenSettingsAfterHudEdit = fromSettings;
+        if (_overlayRoot != null) _overlayRoot.gameObject.SetActive(false);
+
+        MobileHUDUI hud = FindAnyObjectByType<MobileHUDUI>();
+        bool createdTempPreview = false;
+        if (hud == null)
+        {
+            Transform parentCanvas = _canvas != null ? _canvas.transform : transform;
+            GameObject previewHost = new GameObject("MobileHudPreviewHost", typeof(RectTransform), typeof(SafeAreaFitter), typeof(MobileHUDUI));
+            previewHost.transform.SetParent(parentCanvas, false);
+            previewHost.GetComponent<SafeAreaFitter>().ApplySafeArea();
+            hud = previewHost.GetComponent<MobileHUDUI>();
+            hud.Initialize();
+            _activePreviewHud = hud;
+            createdTempPreview = true;
+        }
+
+        hud.EnterLayoutEditMode(() =>
+        {
+            if (createdTempPreview && _activePreviewHud != null)
+            {
+                Destroy(_activePreviewHud.gameObject);
+                _activePreviewHud = null;
+            }
+            if (_overlayRoot != null) _overlayRoot.gameObject.SetActive(true);
+            if (_reopenSettingsAfterHudEdit)
+            {
+                if (_settingsPanel != null) _settingsPanel.SetActive(true);
+                if (_pausePanel != null) _pausePanel.SetActive(false);
+                if (_mainPanel != null) _mainPanel.SetActive(false);
+            }
+            else
+            {
+                if (_pausePanel != null) _pausePanel.SetActive(true);
+                if (_settingsPanel != null) _settingsPanel.SetActive(false);
+            }
+        });
+    }
+
     private (Slider slider, TMP_Text valText) CreateSliderRow(RectTransform parent, string title, Vector2 pos, Action<float> onChanged)
     {
         GameObject rowGo = new GameObject(title + "_Row", typeof(RectTransform));
@@ -564,35 +840,51 @@ public class StartMenuUI : MonoBehaviour
 
         CreateText(rowRect, "Title", title, 14f, FontStyles.Normal, new Vector2(0f, 0.5f), new Vector2(0f, 0f), new Vector2(125f, 28f), TextAlignmentOptions.MidlineLeft, Color.white).rectTransform.pivot = new Vector2(0f, 0.5f);
 
-        GameObject sliderGo = new GameObject("Slider", typeof(RectTransform), typeof(Slider));
+        GameObject sliderGo = new GameObject("Slider", typeof(RectTransform), typeof(UnityEngine.UI.Image), typeof(UnityEngine.UI.Slider));
         sliderGo.transform.SetParent(rowRect, false);
         RectTransform sRect = sliderGo.GetComponent<RectTransform>();
         sRect.anchorMin = new Vector2(0f, 0.5f);
         sRect.anchorMax = new Vector2(0f, 0.5f);
         sRect.pivot = new Vector2(0f, 0.5f);
         sRect.anchoredPosition = new Vector2(125f, 0f);
-        sRect.sizeDelta = new Vector2(130f, 24f);
+        sRect.sizeDelta = new Vector2(130f, 32f);
 
-        Image bg = CreateImage(sRect, "Bg", GetSolidSprite(), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(130f, 8f), new Color(0.18f, 0.24f, 0.34f, 1f));
+        // Transparent hit graphic so the entire slider track is easily clickable and draggable
+        UnityEngine.UI.Image hitArea = sliderGo.GetComponent<UnityEngine.UI.Image>();
+        hitArea.sprite = GetSolidSprite();
+        hitArea.color = new Color(1f, 1f, 1f, 0f);
+        hitArea.raycastTarget = true;
+
+        UnityEngine.UI.Image bg = CreateImage(sRect, "Bg", GetSolidSprite(), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(130f, 8f), new Color(0.18f, 0.24f, 0.34f, 1f));
         bg.rectTransform.anchorMin = new Vector2(0f, 0.5f);
         bg.rectTransform.anchorMax = new Vector2(1f, 0.5f);
         bg.rectTransform.offsetMin = new Vector2(0f, -4f);
         bg.rectTransform.offsetMax = new Vector2(0f, 4f);
 
-        Image fill = CreateImage(bg.rectTransform, "Fill", GetSolidSprite(), new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero, new Color(0.32f, 0.85f, 1f, 1f));
+        UnityEngine.UI.Image fill = CreateImage(bg.rectTransform, "Fill", GetSolidSprite(), new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero, new Color(0.32f, 0.85f, 1f, 1f));
         fill.rectTransform.anchorMin = Vector2.zero;
         fill.rectTransform.anchorMax = Vector2.one;
         fill.rectTransform.offsetMin = Vector2.zero;
         fill.rectTransform.offsetMax = Vector2.zero;
 
-        Image handle = CreateImage(sRect, "Handle", GetSolidSprite(), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(16f, 22f), Color.white);
+        GameObject handleSlideArea = new GameObject("HandleSlideArea", typeof(RectTransform));
+        handleSlideArea.transform.SetParent(sRect, false);
+        RectTransform handleAreaRect = handleSlideArea.GetComponent<RectTransform>();
+        handleAreaRect.anchorMin = Vector2.zero;
+        handleAreaRect.anchorMax = Vector2.one;
+        handleAreaRect.offsetMin = new Vector2(8f, 6f);
+        handleAreaRect.offsetMax = new Vector2(-8f, -6f);
 
-        Slider slider = sliderGo.GetComponent<Slider>();
+        UnityEngine.UI.Image handle = CreateImage(handleAreaRect, "Handle", GetSolidSprite(), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(16f, 0f), Color.white);
+        handle.raycastTarget = true;
+
+        UnityEngine.UI.Slider slider = sliderGo.GetComponent<UnityEngine.UI.Slider>();
         slider.minValue = 0f;
         slider.maxValue = 1f;
         slider.fillRect = fill.rectTransform;
         slider.handleRect = handle.rectTransform;
         slider.targetGraphic = handle;
+        slider.navigation = new Navigation { mode = Navigation.Mode.None };
         slider.onValueChanged.AddListener(v => onChanged?.Invoke(v));
 
         TMP_Text valText = CreateText(rowRect, "Value", "100%", 13f, FontStyles.Bold, new Vector2(1f, 0.5f), new Vector2(0f, 0f), new Vector2(52f, 28f), TextAlignmentOptions.MidlineRight, new Color(0.55f, 0.92f, 1f, 1f));

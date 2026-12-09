@@ -72,10 +72,94 @@ public class CameraManager : MonoBehaviour
         ActiveCameraChanged = new UnityEvent();
     }
 
+    private void OnEnable()
+    {
+        PlayerShipRegistry.OnShipSwapped += BindCamerasToActiveShip;
+    }
+
+    private void OnDisable()
+    {
+        PlayerShipRegistry.OnShipSwapped -= BindCamerasToActiveShip;
+    }
+
     private void Start()
     {
+        // Defer initial bind to next frame to ensure PlayerShipRegistry is ready
+        StartCoroutine(BindCamerasNextFrame());
         CacheBaseFovs();
         SetActiveCamera(VirtualCameras.CockpitCamera);
+    }
+
+    private System.Collections.IEnumerator BindCamerasNextFrame()
+    {
+        yield return null;
+        BindCamerasToActiveShip();
+    }
+
+    public void BindCamerasToActiveShip()
+    {
+        Transform shipTf = PlayerShipRegistry.PlayerTransform;
+        if (shipTf == null || _virtualCameras == null) return;
+
+        var rig = PlayerShipRegistry.ActiveRig != null ? PlayerShipRegistry.ActiveRig : shipTf.GetComponent<ShipMountRig>();
+
+        // 0: CockpitCamera - preserve or attach under ship's CockpitAnchor cleanly
+        if (_virtualCameras.Count > 0)
+        {
+            Transform targetAnchor = rig != null && rig.CockpitAnchor != null
+                ? rig.CockpitAnchor
+                : shipTf.Find("CockpitAnchor");
+
+            GameObject cockpitObj = _virtualCameras[0];
+            if (cockpitObj == null)
+            {
+                Transform existingCam = shipTf.GetComponentInChildren<CinemachineCamera>(true)?.gameObject.transform;
+                cockpitObj = existingCam != null ? existingCam.gameObject : null;
+                if (cockpitObj == null)
+                {
+                    cockpitObj = new GameObject("CockpitCamera");
+                    var vcam = new GameObject("CM vcam1");
+                    vcam.transform.SetParent(cockpitObj.transform, false);
+                    var cmCam = vcam.AddComponent<CinemachineCamera>();
+                    cmCam.Lens.FieldOfView = 68.5f;
+                    cmCam.Lens.NearClipPlane = 0.25f;
+                    cmCam.Lens.FarClipPlane = 25000f;
+                }
+                _virtualCameras[0] = cockpitObj;
+            }
+
+            if (targetAnchor != null && cockpitObj.transform.parent != targetAnchor)
+            {
+                cockpitObj.transform.SetParent(targetAnchor, false);
+                cockpitObj.transform.localPosition = Vector3.zero;
+                cockpitObj.transform.localRotation = Quaternion.identity;
+            }
+            else if (targetAnchor == null && !cockpitObj.transform.IsChildOf(shipTf))
+            {
+                cockpitObj.transform.SetParent(shipTf, false);
+                Vector3 ext = rig != null ? rig.CombinedBounds.extents : new Vector3(4f, 2f, 5f);
+                cockpitObj.transform.localPosition = new Vector3(0f, ext.y * 0.45f, ext.z * 0.2f);
+                cockpitObj.transform.localRotation = Quaternion.identity;
+            }
+        }
+
+        // 1: FollowCamera - retarget Follow / LookAt and frame distance to ship size
+        if (_virtualCameras.Count > 1 && _virtualCameras[1] != null)
+        {
+            var vcam = _virtualCameras[1].GetComponentInChildren<CinemachineCamera>(true);
+            if (vcam != null)
+            {
+                vcam.Follow = shipTf;
+                vcam.LookAt = shipTf;
+                var follow = vcam.GetComponent<CinemachineFollow>();
+                if (follow != null && rig != null)
+                {
+                    float dist = Mathf.Max(13f, rig.ShipLength * 1.35f + rig.ShipRadius * 0.4f);
+                    float height = Mathf.Max(2.5f, rig.CombinedBounds.extents.y * 0.9f);
+                    follow.FollowOffset = new Vector3(0f, height, -dist);
+                }
+            }
+        }
     }
 
     private void Update()

@@ -120,7 +120,7 @@ public class MissionHUDUI : MonoBehaviour
         _bannerRoot.anchorMax = new Vector2(0.5f, 1f);
         _bannerRoot.pivot = new Vector2(0.5f, 1f);
         _bannerRoot.anchoredPosition = new Vector2(0f, -64f);
-        _bannerRoot.sizeDelta = new Vector2(440f, 34f);
+        _bannerRoot.sizeDelta = new Vector2(560f, 34f);
 
         Image bannerBg = bannerGo.GetComponent<Image>();
         bannerBg.sprite = GetSolidSprite();
@@ -144,8 +144,10 @@ public class MissionHUDUI : MonoBehaviour
             icImg.raycastTarget = false;
         }
 
-        _objectiveLabel = CreateText(_bannerRoot, "ObjectiveText", "MISSION", 15f, FontStyles.Bold,
-            new Vector2(0.5f, 0.5f), new Vector2(10f, 0f), new Vector2(400f, 30f), TextAlignmentOptions.Center, Color.white);
+        _objectiveLabel = CreateText(_bannerRoot, "ObjectiveText", "MISSION", 14f, FontStyles.Bold,
+            new Vector2(0.5f, 0.5f), new Vector2(12f, 0f), new Vector2(520f, 30f), TextAlignmentOptions.Center, Color.white);
+        _objectiveLabel.textWrappingMode = TextWrappingModes.NoWrap;
+        _objectiveLabel.overflowMode = TextOverflowModes.Ellipsis;
         _bannerRoot.gameObject.SetActive(false);
 
         // Results Overlay
@@ -213,7 +215,8 @@ public class MissionHUDUI : MonoBehaviour
             new Color(0.3f, 0.16f, 0.2f, 0.95f), () =>
             {
                 CampaignProgress.PendingMissionNumber = 0;
-                ReloadCurrentScene();
+                Time.timeScale = 1f;
+                SceneManager.LoadScene(0);
             });
 
         _resultOverlay.SetActive(false);
@@ -222,8 +225,13 @@ public class MissionHUDUI : MonoBehaviour
     private static void ReloadCurrentScene()
     {
         Time.timeScale = 1f;
-        int idx = SceneManager.GetActiveScene().buildIndex;
-        SceneManager.LoadScene(idx >= 0 ? idx : 0);
+        // Never use GetActiveScene().buildIndex because SetActiveScene switches to additive Mission_XX scenes.
+        if (SceneUtility.GetBuildIndexByScenePath("Assets/_project/Scenes/Main.unity") >= 0)
+        {
+            SceneManager.LoadScene("Main");
+            return;
+        }
+        SceneManager.LoadScene(SceneManager.sceneCountInBuildSettings > 1 ? 1 : 0);
     }
 
     private static GameObject CreateButton(RectTransform parent, string name, string label, Vector2 anchor, Vector2 pos, Vector2 size, Color color, System.Action onClick)
