@@ -1,9 +1,0 @@
-﻿<Solution>
-  <Project Path="MerryYellow.CodeAssist.Editor.csproj" />
-  <Project Path="Detonator.csproj" />
-  <Project Path="3DSpaceShooter.csproj" />
-  <Project Path="Assembly-CSharp-Editor.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
-  <Project Path="Sirenix.OdinInspector.Modules.UnityMathematics.csproj" />
-  <Project Path="Assembly-CSharp-firstpass.csproj" />
-</Solution>
