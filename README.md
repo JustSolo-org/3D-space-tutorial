@@ -25,7 +25,7 @@
 | Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
 | UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
 | VFX / Shaders | URP ShaderLab / HLSL, Visual Effect Graph (`17.6.0`), TrailRenderer |
-| Target Platforms | Windows Desktop, Android (`StarFallIntercepter_V1.0`–`V2.4` APKs) |
+| Target Platforms | Windows Desktop, Android ([V2.5 APK on GitHub Releases](https://github.com/JustSolo-org/3D-space-tutorial/releases)) |
 | Version Control | Git & Git LFS |
 
 ---
