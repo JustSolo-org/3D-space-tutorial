@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using UnityEngine;
 
 /// <summary>
@@ -79,3 +80,4 @@ public class SC_VfxAutoTest : MonoBehaviour
         Debug.Log("[SC_VfxAutoTest] VFX auto-test complete.");
     }
 }
+#endif
