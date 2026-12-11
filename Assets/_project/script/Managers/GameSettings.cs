@@ -17,8 +17,18 @@ public static class GameSettings
     private const string KeyTargetFps = "GS_TargetFps";
     private const string KeyDefaultCamera = "GS_DefaultCamera"; // 0 = Cockpit, 1 = 3rd Person
     private const string KeyDesktopSens = "GS_DesktopSens_v1";
+    private const string KeyVSync = "GS_VSync_v1";
+    private const string KeyFullscreen = "GS_Fullscreen_v1";
+    private const string KeyDesktopInvertPitch = "GS_DesktopInvertPitch_v1";
+    private const string KeyDesktopAutoFire = "GS_DesktopAutoFire_v1";
 
     public static event Action SettingsApplied;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        SettingsApplied = null;
+    }
 
     public static float MasterVolume
     {
@@ -58,7 +68,7 @@ public static class GameSettings
         get
         {
             int max = Mathf.Max(0, QualitySettings.names.Length - 1);
-            int fallback = Application.isMobilePlatform ? 0 : (max >= 1 ? 1 : max);
+            int fallback = Application.isMobilePlatform ? 0 : max;
             return Mathf.Clamp(PlayerPrefs.GetInt(KeyQuality, fallback), 0, max);
         }
         set
@@ -72,13 +82,74 @@ public static class GameSettings
 
     public static int TargetFps
     {
-        get => PlayerPrefs.GetInt(KeyTargetFps, 60);
+        get
+        {
+            int fallback = Application.isMobilePlatform ? 60 : 120;
+            return PlayerPrefs.GetInt(KeyTargetFps, fallback);
+        }
         set
         {
-            int clamped = value <= 35 ? 30 : 60;
+            int clamped = NormalizeTargetFps(value);
             PlayerPrefs.SetInt(KeyTargetFps, clamped);
             PlayerPrefs.Save();
             ApplyGraphics();
+        }
+    }
+
+    private static int NormalizeTargetFps(int value)
+    {
+        if (Application.isMobilePlatform) return value <= 35 ? 30 : 60;
+        if (value <= 0) return 0; // Unlimited
+        if (value <= 75) return 60;
+        if (value <= 130) return 120;
+        return 144;
+    }
+
+    public static bool VSyncEnabled
+    {
+        get => PlayerPrefs.GetInt(KeyVSync, 0) != 0;
+        set
+        {
+            PlayerPrefs.SetInt(KeyVSync, value ? 1 : 0);
+            PlayerPrefs.Save();
+            ApplyGraphics();
+        }
+    }
+
+    public static bool Fullscreen
+    {
+        get => PlayerPrefs.GetInt(KeyFullscreen, 1) != 0;
+        set
+        {
+            PlayerPrefs.SetInt(KeyFullscreen, value ? 1 : 0);
+            PlayerPrefs.Save();
+            ApplyGraphics();
+        }
+    }
+
+    public static bool DesktopInvertPitch
+    {
+        get => PlayerPrefs.GetInt(KeyDesktopInvertPitch, 0) != 0;
+        set
+        {
+            PlayerPrefs.SetInt(KeyDesktopInvertPitch, value ? 1 : 0);
+            PlayerPrefs.Save();
+            SettingsApplied?.Invoke();
+        }
+    }
+
+    public static bool DesktopAutoFire
+    {
+        get => PlayerPrefs.GetInt(KeyDesktopAutoFire, 0) != 0;
+        set
+        {
+            PlayerPrefs.SetInt(KeyDesktopAutoFire, value ? 1 : 0);
+            PlayerPrefs.Save();
+            if (!MobileControlSettings.IsMobileInputActive)
+            {
+                Blaster.GlobalAutoFire = value;
+            }
+            SettingsApplied?.Invoke();
         }
     }
 
@@ -108,6 +179,10 @@ public static class GameSettings
     {
         ApplyAudio();
         ApplyGraphics();
+        if (!MobileControlSettings.IsMobileInputActive)
+        {
+            Blaster.GlobalAutoFire = DesktopAutoFire;
+        }
         SettingsApplied?.Invoke();
     }
 
@@ -136,8 +211,13 @@ public static class GameSettings
         {
             QualitySettings.SetQualityLevel(QualityIndex, true);
         }
-        QualitySettings.vSyncCount = 0;
-        Application.targetFrameRate = TargetFps;
+        QualitySettings.vSyncCount = VSyncEnabled ? 1 : 0;
+        Application.targetFrameRate = VSyncEnabled ? -1 : (TargetFps <= 0 ? -1 : TargetFps);
+        if (!Application.isMobilePlatform)
+        {
+            Screen.fullScreenMode = Fullscreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
+            Screen.fullScreen = Fullscreen;
+        }
     }
 
     public static void ResetDefaults()
@@ -146,10 +226,14 @@ public static class GameSettings
         MusicVolume = 0.7f;
         SfxVolume = 0.9f;
         int maxQuality = Mathf.Max(0, QualitySettings.names.Length - 1);
-        QualityIndex = Application.isMobilePlatform ? 0 : (maxQuality >= 1 ? 1 : maxQuality);
-        TargetFps = 60;
+        QualityIndex = Application.isMobilePlatform ? 0 : maxQuality;
+        TargetFps = Application.isMobilePlatform ? 60 : 120;
+        VSyncEnabled = false;
+        Fullscreen = true;
         DefaultCameraIndex = 1;
         DesktopSensitivity = DefaultDesktopSens;
+        DesktopInvertPitch = false;
+        DesktopAutoFire = false;
 
         MobileControlSettings.Mode = MobileControlSettings.SteeringMode.Touch;
         MobileControlSettings.TouchSensitivity = MobileControlSettings.DefaultTouchSens;

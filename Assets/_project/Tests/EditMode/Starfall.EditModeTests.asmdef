@@ -3,6 +3,7 @@
     "rootNamespace": "",
     "references": [
         "3DSpaceShooter",
+        "Unity.InputSystem",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

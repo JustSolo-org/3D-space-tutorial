@@ -30,6 +30,7 @@ public class CameraManager : MonoBehaviour
     [SerializeField] [Range(0.3f, 0.85f)] private float _zoomFovMultiplier = 0.55f;
     [SerializeField] private float _zoomLerpSpeed = 10f;
     [SerializeField] private int _playerCameraCount = 2;
+    [SerializeField] private InputActionAsset _inputActions;
 
     public Transform ActiveCamera { get; private set; }
     public bool IsCockpitCameraActive => _activeCameraIndex == VirtualCameras.CockpitCamera;
@@ -39,6 +40,9 @@ public class CameraManager : MonoBehaviour
     private VirtualCameras _activeCameraIndex = VirtualCameras.CockpitCamera;
     private CinemachineCamera _activeCinemachineCamera;
     private readonly Dictionary<CinemachineCamera, float> _baseFovs = new Dictionary<CinemachineCamera, float>();
+    private InputActionAsset _runtimeActions;
+    private InputAction _zoomAction;
+    private InputAction _switchCameraAction;
 
     private VirtualCameras CameraKeyPressed
     {
@@ -78,12 +82,59 @@ public class CameraManager : MonoBehaviour
 
     private void OnEnable()
     {
+        SetupDesktopActions();
+        DesktopKeybindStore.BindingsChanged += ReloadKeybinds;
+        InputActionHelper.SetActionsEnabled(true, _zoomAction, _switchCameraAction);
         PlayerShipRegistry.OnShipSwapped += BindCamerasToActiveShip;
     }
 
     private void OnDisable()
     {
+        DesktopKeybindStore.BindingsChanged -= ReloadKeybinds;
+        InputActionHelper.SetActionsEnabled(false, _zoomAction, _switchCameraAction);
         PlayerShipRegistry.OnShipSwapped -= BindCamerasToActiveShip;
+    }
+
+    private void OnDestroy()
+    {
+        InputActionHelper.DestroyClone(ref _runtimeActions);
+    }
+
+    private void SetupDesktopActions()
+    {
+        if (_zoomAction != null && _switchCameraAction != null) return;
+
+        InputActionAsset source = _inputActions;
+        if (source == null)
+        {
+            var desktopMove = FindAnyObjectByType<DesktopMovementControls>();
+            if (desktopMove != null) source = desktopMove.InputActionsAsset;
+        }
+
+        _runtimeActions = InputActionHelper.CloneAsset(source);
+        if (_runtimeActions != null)
+        {
+            DesktopKeybindStore.ApplyOverrides(_runtimeActions);
+            _zoomAction = _runtimeActions.FindAction("Ship/Zoom", throwIfNotFound: false);
+            _switchCameraAction = _runtimeActions.FindAction("Ship/SwitchCamera", throwIfNotFound: false);
+        }
+
+        if (_zoomAction == null)
+        {
+            _zoomAction = new InputAction("Zoom", InputActionType.Button, "<Keyboard>/z");
+        }
+        if (_switchCameraAction == null)
+        {
+            _switchCameraAction = new InputAction("SwitchCamera", InputActionType.Button, "<Keyboard>/v");
+        }
+    }
+
+    private void ReloadKeybinds()
+    {
+        if (_runtimeActions != null)
+        {
+            DesktopKeybindStore.ApplyOverrides(_runtimeActions);
+        }
     }
 
     private void Start()
@@ -168,6 +219,17 @@ public class CameraManager : MonoBehaviour
 
     private void Update()
     {
+        if (!GameManager.IsGameplayBlocked && !MobileControlSettings.IsMobileInputActive)
+        {
+            if (_zoomAction != null && _zoomAction.WasPressedThisFrame())
+            {
+                ToggleZoom();
+            }
+            if (_switchCameraAction != null && _switchCameraAction.WasPressedThisFrame())
+            {
+                TogglePlayerCamera();
+            }
+        }
         SetActiveCamera(CameraKeyPressed);
         UpdateZoomFov();
     }

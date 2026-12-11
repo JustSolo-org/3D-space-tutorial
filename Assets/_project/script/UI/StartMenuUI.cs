@@ -36,15 +36,17 @@ public class StartMenuUI : MonoBehaviour
     private readonly Image[] _missionCardBgs = new Image[MissionCatalog.Count];
     private readonly Image[,] _missionCardStars = new Image[MissionCatalog.Count, 3];
     private readonly GameObject[] _missionLockIcons = new GameObject[MissionCatalog.Count];
-    private Slider _masterSlider, _musicSlider, _sfxSlider, _touchSensSlider, _gyroSensSlider, _pauseSensSlider;
-    private TMP_Text _masterVal, _musicVal, _sfxVal, _touchSensVal, _gyroSensVal, _pauseSensVal;
-    private TMP_Text _steeringLabel, _invertLabel, _autoFireLabel, _cameraLabel, _qualityLabel, _fpsLabel;
+    private Slider _masterSlider, _musicSlider, _sfxSlider, _touchSensSlider, _gyroSensSlider, _desktopSensSlider, _pauseSensSlider;
+    private TMP_Text _masterVal, _musicVal, _sfxVal, _touchSensVal, _gyroSensVal, _desktopSensVal, _pauseSensVal;
+    private TMP_Text _steeringLabel, _invertLabel, _autoFireLabel, _cameraLabel, _qualityLabel, _fpsLabel, _vsyncLabel, _fullscreenLabel;
     private bool _openedFromPause;
     private bool _initialized;
     private bool _isLoadingGameplayScene;
     private MobileHUDUI _activePreviewHud;
+    private KeybindCustomizerUI _keybindCustomizer;
     private bool _reopenSettingsAfterHudEdit;
     private GameObject _pauseCustomizeBtnGo;
+    private TMP_Text _pauseCustomizeBtnLabel;
 
     private static Sprite _solidSprite;
 
@@ -126,6 +128,15 @@ public class StartMenuUI : MonoBehaviour
     {
         if (_isLoadingGameplayScene) return false;
         EnsureVisuals();
+
+        if (_keybindCustomizer != null && _keybindCustomizer.IsOpen)
+        {
+            if (!_keybindCustomizer.IsRebinding)
+            {
+                _keybindCustomizer.Close();
+            }
+            return true;
+        }
 
         if (_activePreviewHud != null && _activePreviewHud.IsEditingLayout)
         {
@@ -250,7 +261,11 @@ public class StartMenuUI : MonoBehaviour
         _pausePanel.SetActive(true);
         if (_pauseCustomizeBtnGo != null)
         {
-            _pauseCustomizeBtnGo.SetActive(MobileControlSettings.IsMobileInputActive);
+            _pauseCustomizeBtnGo.SetActive(true);
+            if (_pauseCustomizeBtnLabel != null)
+            {
+                _pauseCustomizeBtnLabel.text = MobileControlSettings.IsMobileInputActive ? "CUSTOMIZE HUD" : "KEYBINDINGS";
+            }
         }
         RefreshSettingsValues();
     }
@@ -270,6 +285,10 @@ public class StartMenuUI : MonoBehaviour
 
     public void HideAllMenus()
     {
+        if (_keybindCustomizer != null && _keybindCustomizer.IsOpen)
+        {
+            _keybindCustomizer.Close();
+        }
         if (_exitConfirmPanel != null)
         {
             _exitConfirmPanel.SetActive(false);
@@ -562,7 +581,7 @@ public class StartMenuUI : MonoBehaviour
         panelRect.anchorMin = new Vector2(0.5f, 0.5f);
         panelRect.anchorMax = new Vector2(0.5f, 0.5f);
         panelRect.pivot = new Vector2(0.5f, 0.5f);
-        panelRect.sizeDelta = new Vector2(740f, 540f);
+        panelRect.sizeDelta = new Vector2(760f, 580f);
         Image panelBg = _settingsPanel.GetComponent<Image>();
         panelBg.sprite = GetSolidSprite();
         panelBg.color = new Color(0.05f, 0.08f, 0.14f, 0.94f);
@@ -570,61 +589,114 @@ public class StartMenuUI : MonoBehaviour
         CreateText(panelRect, "Header", "SETTINGS", 28f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(0f, -28f), new Vector2(400f, 40f), TextAlignmentOptions.Center, new Color(0.55f, 0.92f, 1f, 1f));
 
         // Left Column: Audio & Graphics
-        float leftX = -175f;
-        CreateText(panelRect, "AudioHeader", "AUDIO", 16f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(leftX, -76f), new Vector2(300f, 24f), TextAlignmentOptions.MidlineLeft, new Color(0.75f, 0.92f, 1f, 0.9f));
-        (_masterSlider, _masterVal) = CreateSliderRow(panelRect, "Master Volume", new Vector2(leftX, -112f), v => { GameSettings.MasterVolume = v; RefreshSettingsValues(); });
-        (_musicSlider, _musicVal) = CreateSliderRow(panelRect, "Music Volume", new Vector2(leftX, -162f), v => { GameSettings.MusicVolume = v; RefreshSettingsValues(); });
-        (_sfxSlider, _sfxVal) = CreateSliderRow(panelRect, "SFX Volume", new Vector2(leftX, -212f), v => { GameSettings.SfxVolume = v; RefreshSettingsValues(); });
+        float leftX = -180f;
+        CreateText(panelRect, "AudioHeader", "AUDIO", 16f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(leftX, -74f), new Vector2(300f, 24f), TextAlignmentOptions.MidlineLeft, new Color(0.75f, 0.92f, 1f, 0.9f));
+        (_masterSlider, _masterVal) = CreateSliderRow(panelRect, "Master Volume", new Vector2(leftX, -108f), v => { GameSettings.MasterVolume = v; RefreshSettingsValues(); });
+        (_musicSlider, _musicVal) = CreateSliderRow(panelRect, "Music Volume", new Vector2(leftX, -152f), v => { GameSettings.MusicVolume = v; RefreshSettingsValues(); });
+        (_sfxSlider, _sfxVal) = CreateSliderRow(panelRect, "SFX Volume", new Vector2(leftX, -196f), v => { GameSettings.SfxVolume = v; RefreshSettingsValues(); });
 
-        CreateText(panelRect, "GfxHeader", "GRAPHICS", 16f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(leftX, -270f), new Vector2(300f, 24f), TextAlignmentOptions.MidlineLeft, new Color(0.75f, 0.92f, 1f, 0.9f));
-        _qualityLabel = CreateToggleRow(panelRect, "Quality", new Vector2(leftX, -310f), () =>
+        CreateText(panelRect, "GfxHeader", "GRAPHICS", 16f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(leftX, -244f), new Vector2(300f, 24f), TextAlignmentOptions.MidlineLeft, new Color(0.75f, 0.92f, 1f, 0.9f));
+        _qualityLabel = CreateToggleRow(panelRect, "Quality", new Vector2(leftX, -282f), () =>
         {
             int count = Mathf.Max(1, QualitySettings.names.Length);
             GameSettings.QualityIndex = (GameSettings.QualityIndex + 1) % count;
             RefreshSettingsValues();
         });
-        _fpsLabel = CreateToggleRow(panelRect, "Frame Rate", new Vector2(leftX, -360f), () =>
+        _fpsLabel = CreateToggleRow(panelRect, "Frame Rate", new Vector2(leftX, -328f), () =>
         {
-            GameSettings.TargetFps = GameSettings.TargetFps == 60 ? 30 : 60;
+            if (Application.isMobilePlatform)
+            {
+                GameSettings.TargetFps = GameSettings.TargetFps == 60 ? 30 : 60;
+            }
+            else
+            {
+                GameSettings.TargetFps = GameSettings.TargetFps switch
+                {
+                    60 => 120,
+                    120 => 144,
+                    144 => 0,
+                    _ => 60
+                };
+            }
             RefreshSettingsValues();
         });
+        if (!Application.isMobilePlatform)
+        {
+            _vsyncLabel = CreateToggleRow(panelRect, "VSync", new Vector2(leftX, -374f), () =>
+            {
+                GameSettings.VSyncEnabled = !GameSettings.VSyncEnabled;
+                RefreshSettingsValues();
+            });
+            _fullscreenLabel = CreateToggleRow(panelRect, "Window", new Vector2(leftX, -420f), () =>
+            {
+                GameSettings.Fullscreen = !GameSettings.Fullscreen;
+                RefreshSettingsValues();
+            });
+        }
 
         // Right Column: Controls & Camera
-        float rightX = 175f;
-        CreateText(panelRect, "CtrlHeader", "CONTROLS & CAMERA", 16f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(rightX, -76f), new Vector2(300f, 24f), TextAlignmentOptions.MidlineLeft, new Color(0.75f, 0.92f, 1f, 0.9f));
-        _steeringLabel = CreateToggleRow(panelRect, "Steering", new Vector2(rightX, -116f), () =>
+        float rightX = 180f;
+        CreateText(panelRect, "CtrlHeader", "CONTROLS & CAMERA", 16f, FontStyles.Bold, new Vector2(0.5f, 1f), new Vector2(rightX, -74f), new Vector2(300f, 24f), TextAlignmentOptions.MidlineLeft, new Color(0.75f, 0.92f, 1f, 0.9f));
+        if (MobileControlSettings.IsMobileInputActive)
         {
-            MobileControlSettings.Mode = MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Touch
-                ? MobileControlSettings.SteeringMode.Gyro
-                : MobileControlSettings.SteeringMode.Touch;
-            RefreshSettingsValues();
-        });
-        (_touchSensSlider, _touchSensVal) = CreateSliderRow(panelRect, "Touch Sens", new Vector2(rightX, -166f), v =>
+            _steeringLabel = CreateToggleRow(panelRect, "Steering", new Vector2(rightX, -112f), () =>
+            {
+                MobileControlSettings.Mode = MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Touch
+                    ? MobileControlSettings.SteeringMode.Gyro
+                    : MobileControlSettings.SteeringMode.Touch;
+                RefreshSettingsValues();
+            });
+            (_touchSensSlider, _touchSensVal) = CreateSliderRow(panelRect, "Touch Sens", new Vector2(rightX, -158f), v =>
+            {
+                MobileControlSettings.TouchSensitivity = Mathf.Lerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, v);
+                RefreshSettingsValues();
+            });
+            (_gyroSensSlider, _gyroSensVal) = CreateSliderRow(panelRect, "Gyro Sens", new Vector2(rightX, -204f), v =>
+            {
+                MobileControlSettings.GyroSensitivity = Mathf.Lerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, v);
+                RefreshSettingsValues();
+            });
+            _invertLabel = CreateToggleRow(panelRect, "Invert Pitch", new Vector2(rightX, -254f), () =>
+            {
+                MobileControlSettings.InvertPitch = !MobileControlSettings.InvertPitch;
+                RefreshSettingsValues();
+            });
+            _autoFireLabel = CreateToggleRow(panelRect, "Auto-Fire", new Vector2(rightX, -300f), () =>
+            {
+                MobileControlSettings.AutoFire = !MobileControlSettings.AutoFire;
+                RefreshSettingsValues();
+            });
+            _cameraLabel = CreateToggleRow(panelRect, "Start View", new Vector2(rightX, -346f), () =>
+            {
+                GameSettings.DefaultCameraIndex = GameSettings.DefaultCameraIndex == 0 ? 1 : 0;
+                RefreshSettingsValues();
+            });
+            CreateToggleRow(panelRect, "Android HUD", new Vector2(rightX, -392f), () => OpenHudCustomizer(fromSettings: true)).text = "CUSTOMIZE";
+        }
+        else
         {
-            MobileControlSettings.TouchSensitivity = Mathf.Lerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, v);
-            RefreshSettingsValues();
-        });
-        (_gyroSensSlider, _gyroSensVal) = CreateSliderRow(panelRect, "Gyro Sens", new Vector2(rightX, -216f), v =>
-        {
-            MobileControlSettings.GyroSensitivity = Mathf.Lerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, v);
-            RefreshSettingsValues();
-        });
-        _invertLabel = CreateToggleRow(panelRect, "Invert Pitch", new Vector2(rightX, -268f), () =>
-        {
-            MobileControlSettings.InvertPitch = !MobileControlSettings.InvertPitch;
-            RefreshSettingsValues();
-        });
-        _autoFireLabel = CreateToggleRow(panelRect, "Auto-Fire", new Vector2(rightX, -318f), () =>
-        {
-            MobileControlSettings.AutoFire = !MobileControlSettings.AutoFire;
-            RefreshSettingsValues();
-        });
-        _cameraLabel = CreateToggleRow(panelRect, "Start View", new Vector2(rightX, -368f), () =>
-        {
-            GameSettings.DefaultCameraIndex = GameSettings.DefaultCameraIndex == 0 ? 1 : 0;
-            RefreshSettingsValues();
-        });
-        CreateToggleRow(panelRect, "Android HUD", new Vector2(rightX, -418f), () => OpenHudCustomizer(fromSettings: true)).text = "CUSTOMIZE";
+            (_desktopSensSlider, _desktopSensVal) = CreateSliderRow(panelRect, "Mouse Sens", new Vector2(rightX, -112f), v =>
+            {
+                GameSettings.DesktopSensitivity = Mathf.Lerp(GameSettings.DesktopSensMin, GameSettings.DesktopSensMax, v);
+                RefreshSettingsValues();
+            });
+            _invertLabel = CreateToggleRow(panelRect, "Invert Pitch", new Vector2(rightX, -162f), () =>
+            {
+                GameSettings.DesktopInvertPitch = !GameSettings.DesktopInvertPitch;
+                RefreshSettingsValues();
+            });
+            _autoFireLabel = CreateToggleRow(panelRect, "Auto-Fire", new Vector2(rightX, -210f), () =>
+            {
+                GameSettings.DesktopAutoFire = !GameSettings.DesktopAutoFire;
+                RefreshSettingsValues();
+            });
+            _cameraLabel = CreateToggleRow(panelRect, "Start View", new Vector2(rightX, -258f), () =>
+            {
+                GameSettings.DefaultCameraIndex = GameSettings.DefaultCameraIndex == 0 ? 1 : 0;
+                RefreshSettingsValues();
+            });
+            CreateToggleRow(panelRect, "Keybindings", new Vector2(rightX, -306f), () => OpenKeybindCustomizer(fromSettings: true)).text = "CUSTOMIZE";
+        }
 
         // Bottom Actions
         CreateMenuButton(panelRect, "ResetBtn", "RESET", null, new Vector2(0.5f, 0f), new Vector2(-130f, 38f), new Vector2(180f, 46f),
@@ -685,8 +757,13 @@ public class StartMenuUI : MonoBehaviour
         CreateMenuButton(rect, "PauseSettingsBtn", "SETTINGS", null, new Vector2(0.5f, 0.5f), new Vector2(0f, 22f), new Vector2(250f, 46f),
             new Color(0.14f, 0.2f, 0.3f, 0.9f), () => OpenSettings(true), out _);
 
-        _pauseCustomizeBtnGo = CreateMenuButton(rect, "PauseCustomizeHudBtn", "CUSTOMIZE HUD", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -36f), new Vector2(250f, 46f),
-            new Color(0.14f, 0.32f, 0.44f, 0.92f), () => OpenHudCustomizer(fromSettings: false), out _);
+        _pauseCustomizeBtnGo = CreateMenuButton(rect, "PauseCustomizeHudBtn",
+            MobileControlSettings.IsMobileInputActive ? "CUSTOMIZE HUD" : "KEYBINDINGS", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -36f), new Vector2(250f, 46f),
+            new Color(0.14f, 0.32f, 0.44f, 0.92f), () =>
+            {
+                if (MobileControlSettings.IsMobileInputActive) OpenHudCustomizer(fromSettings: false);
+                else OpenKeybindCustomizer(fromSettings: false);
+            }, out _pauseCustomizeBtnLabel);
 
         CreateMenuButton(rect, "MainMenuBtn", "MAIN MENU", null, new Vector2(0.5f, 0.5f), new Vector2(0f, -94f), new Vector2(250f, 46f),
             new Color(0.2f, 0.24f, 0.34f, 0.94f), () =>
@@ -748,6 +825,7 @@ public class StartMenuUI : MonoBehaviour
         if (_sfxSlider != null) _sfxSlider.SetValueWithoutNotify(GameSettings.SfxVolume);
         if (_touchSensSlider != null) _touchSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(MobileControlSettings.TouchSensMin, MobileControlSettings.TouchSensMax, MobileControlSettings.TouchSensitivity));
         if (_gyroSensSlider != null) _gyroSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(MobileControlSettings.GyroSensMin, MobileControlSettings.GyroSensMax, MobileControlSettings.GyroSensitivity));
+        if (_desktopSensSlider != null) _desktopSensSlider.SetValueWithoutNotify(Mathf.InverseLerp(GameSettings.DesktopSensMin, GameSettings.DesktopSensMax, GameSettings.DesktopSensitivity));
         if (_pauseSensSlider != null)
         {
             if (MobileControlSettings.IsMobileInputActive)
@@ -768,6 +846,7 @@ public class StartMenuUI : MonoBehaviour
         if (_sfxVal != null) _sfxVal.text = $"{Mathf.RoundToInt(GameSettings.SfxVolume * 100f)}%";
         if (_touchSensVal != null) _touchSensVal.text = $"{MobileControlSettings.TouchSensitivity:0.00}x";
         if (_gyroSensVal != null) _gyroSensVal.text = $"{MobileControlSettings.GyroSensitivity:0.00}x";
+        if (_desktopSensVal != null) _desktopSensVal.text = $"{GameSettings.DesktopSensitivity:0.00}x";
         if (_pauseSensVal != null)
         {
             float activeSens = MobileControlSettings.IsMobileInputActive
@@ -779,17 +858,58 @@ public class StartMenuUI : MonoBehaviour
         }
 
         if (_steeringLabel != null) _steeringLabel.text = MobileControlSettings.Mode == MobileControlSettings.SteeringMode.Gyro ? "GYRO" : "TOUCH";
-        if (_invertLabel != null) _invertLabel.text = MobileControlSettings.InvertPitch ? "ON" : "OFF";
-        if (_autoFireLabel != null) _autoFireLabel.text = MobileControlSettings.AutoFire ? "ON" : "OFF";
+        if (_invertLabel != null)
+        {
+            bool invert = MobileControlSettings.IsMobileInputActive ? MobileControlSettings.InvertPitch : GameSettings.DesktopInvertPitch;
+            _invertLabel.text = invert ? "ON" : "OFF";
+        }
+        if (_autoFireLabel != null)
+        {
+            bool autoFire = MobileControlSettings.IsMobileInputActive ? MobileControlSettings.AutoFire : GameSettings.DesktopAutoFire;
+            _autoFireLabel.text = autoFire ? "ON" : "OFF";
+        }
         if (_cameraLabel != null) _cameraLabel.text = GameSettings.DefaultCameraIndex == 0 ? "COCKPIT" : "3RD PERSON";
 
         if (_qualityLabel != null)
         {
             string[] names = QualitySettings.names;
             int idx = GameSettings.QualityIndex;
-            _qualityLabel.text = names != null && idx < names.Length ? names[idx].ToUpperInvariant() : "MED";
+            _qualityLabel.text = names != null && idx < names.Length ? names[idx].ToUpperInvariant() : "HIGH";
         }
-        if (_fpsLabel != null) _fpsLabel.text = $"{GameSettings.TargetFps} FPS";
+        if (_fpsLabel != null)
+        {
+            _fpsLabel.text = GameSettings.TargetFps <= 0 ? "UNLIMITED" : $"{GameSettings.TargetFps} FPS";
+        }
+        if (_vsyncLabel != null) _vsyncLabel.text = GameSettings.VSyncEnabled ? "ON" : "OFF";
+        if (_fullscreenLabel != null) _fullscreenLabel.text = GameSettings.Fullscreen ? "FULLSCREEN" : "WINDOWED";
+    }
+
+    private void OpenKeybindCustomizer(bool fromSettings)
+    {
+        _reopenSettingsAfterHudEdit = fromSettings;
+        if (_settingsPanel != null) _settingsPanel.SetActive(false);
+        if (_pausePanel != null) _pausePanel.SetActive(false);
+
+        if (_keybindCustomizer == null)
+        {
+            _keybindCustomizer = gameObject.GetComponent<KeybindCustomizerUI>();
+            if (_keybindCustomizer == null) _keybindCustomizer = gameObject.AddComponent<KeybindCustomizerUI>();
+        }
+
+        RectTransform parent = _overlayRoot != null ? _overlayRoot : GetComponentInParent<Canvas>().GetComponent<RectTransform>();
+        _keybindCustomizer.Open(parent, null, () =>
+        {
+            if (_reopenSettingsAfterHudEdit)
+            {
+                if (_settingsPanel != null) _settingsPanel.SetActive(true);
+                if (_pausePanel != null) _pausePanel.SetActive(false);
+            }
+            else
+            {
+                if (_pausePanel != null) _pausePanel.SetActive(true);
+                if (_settingsPanel != null) _settingsPanel.SetActive(false);
+            }
+        });
     }
 
     private void OpenHudCustomizer(bool fromSettings)

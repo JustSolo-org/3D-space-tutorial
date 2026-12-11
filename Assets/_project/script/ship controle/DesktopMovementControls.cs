@@ -26,6 +26,8 @@ public class DesktopMovementControls : MovementControlsBase
     private bool _boostRequested;
     private bool _boostOverheated;
 
+    public InputActionAsset InputActionsAsset => _inputActions;
+
     private Vector2 ScreenCenter => new Vector2(Screen.width * 0.5f, Screen.height * 0.5f);
 
     private void Awake()
@@ -40,6 +42,7 @@ public class DesktopMovementControls : MovementControlsBase
         _runtimeActions = InputActionHelper.CloneAsset(_inputActions);
         if (_runtimeActions != null)
         {
+            DesktopKeybindStore.ApplyOverrides(_runtimeActions);
             _thrustAction = _runtimeActions.FindAction("Ship/Thrust");
             _rollAction = _runtimeActions.FindAction("Ship/Roll");
             _pitchYawAction = _runtimeActions.FindAction("Ship/PitchYaw");
@@ -82,12 +85,22 @@ public class DesktopMovementControls : MovementControlsBase
     private void OnEnable()
     {
         SetupActions();
+        DesktopKeybindStore.BindingsChanged += ReloadKeybinds;
         InputActionHelper.SetActionsEnabled(true, _thrustAction, _rollAction, _pitchYawAction, _stickSteerAction, _boostAction);
     }
 
     private void OnDisable()
     {
+        DesktopKeybindStore.BindingsChanged -= ReloadKeybinds;
         InputActionHelper.SetActionsEnabled(false, _thrustAction, _rollAction, _pitchYawAction, _stickSteerAction, _boostAction);
+    }
+
+    private void ReloadKeybinds()
+    {
+        if (_runtimeActions != null)
+        {
+            DesktopKeybindStore.ApplyOverrides(_runtimeActions);
+        }
     }
 
     private void OnDestroy()
@@ -167,13 +180,14 @@ public class DesktopMovementControls : MovementControlsBase
         get
         {
             float sens = GameSettings.DesktopSensitivity;
+            float invert = GameSettings.DesktopInvertPitch ? -1f : 1f;
             float stickY = _stickSteerAction != null ? _stickSteerAction.ReadValue<Vector2>().y * -1f : 0f;
-            if (Mathf.Abs(stickY) > _deadZoneRadius) return ApplySteeringCurve(stickY, sens);
+            if (Mathf.Abs(stickY) > _deadZoneRadius) return ApplySteeringCurve(stickY * invert, sens);
 
             if (_pitchYawAction == null || ScreenCenter.y <= 0f) return 0f;
             Vector2 mousePosition = _pitchYawAction.ReadValue<Vector2>();
             float pitch = (mousePosition.y - ScreenCenter.y) / ScreenCenter.y;
-            return Mathf.Abs(pitch) > _deadZoneRadius ? ApplySteeringCurve(pitch * -1f, sens) : 0f;
+            return Mathf.Abs(pitch) > _deadZoneRadius ? ApplySteeringCurve(pitch * -1f * invert, sens) : 0f;
         }
     }
 

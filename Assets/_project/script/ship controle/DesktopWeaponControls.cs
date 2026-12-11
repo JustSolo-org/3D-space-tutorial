@@ -26,6 +26,7 @@ public class DesktopWeaponControls : WeaponControlsBase
         _runtimeActions = InputActionHelper.CloneAsset(_inputActions);
         if (_runtimeActions != null)
         {
+            DesktopKeybindStore.ApplyOverrides(_runtimeActions);
             _primaryFireAction = _runtimeActions.FindAction("Ship/PrimaryFire");
             _secondaryFireAction = _runtimeActions.FindAction("Ship/SecondaryFire");
         }
@@ -46,12 +47,22 @@ public class DesktopWeaponControls : WeaponControlsBase
     private void OnEnable()
     {
         SetupActions();
+        DesktopKeybindStore.BindingsChanged += ReloadKeybinds;
         InputActionHelper.SetActionsEnabled(true, _primaryFireAction, _secondaryFireAction);
     }
 
     private void OnDisable()
     {
+        DesktopKeybindStore.BindingsChanged -= ReloadKeybinds;
         InputActionHelper.SetActionsEnabled(false, _primaryFireAction, _secondaryFireAction);
+    }
+
+    private void ReloadKeybinds()
+    {
+        if (_runtimeActions != null)
+        {
+            DesktopKeybindStore.ApplyOverrides(_runtimeActions);
+        }
     }
 
     private void OnDestroy()

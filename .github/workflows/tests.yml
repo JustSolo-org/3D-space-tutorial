@@ -2,9 +2,9 @@ name: Unity EditMode Tests
 
 on:
   push:
-    branches: [main, android-build]
+    branches: [main, android-build, windows-build]
   pull_request:
-    branches: [main, android-build]
+    branches: [main, android-build, windows-build]
 
 permissions:
   contents: read
