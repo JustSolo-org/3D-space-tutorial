@@ -55,7 +55,7 @@
 | Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
 | UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
 | VFX / Shaders | URP ShaderLab / HLSL, Particle System, TrailRenderer |
-| Target Platforms | Android ([V3.0 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)), Windows Desktop (Editor / Standalone) |
+| Target Platforms | Android ([V3.0 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)), Windows Desktop ([V3.0 Windows on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0-windows) · [`windows-build`](https://github.com/JustSolo-org/Starfall_Interceptor/tree/windows-build)) |
 | Version Control | Git & Git LFS |
 
 ---
@@ -121,10 +121,16 @@ Assets/_project/
 
 ## Version History & Releases
 
-Download pre-built Android APKs (`com.starfall.spaceshooter`, Android 8.0 / API 26+) from [GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases):
-- Latest: [**V3.0.0**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)
-- Previous: [**V2.5.0**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v2.5.0)
+Download pre-built Android APKs (`com.starfall.spaceshooter`, Android 8.0 / API 26+) and Windows x64 builds from [GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases):
+- Latest (Android): [**V3.0.0**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)
+- Latest (Windows): [**V3.0.0 (Windows)**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0-windows) ([`windows-build` branch](https://github.com/JustSolo-org/Starfall_Interceptor/tree/windows-build))
+- Previous (Android): [**V2.5.0**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v2.5.0)
 - Archive: [**V1.0–V2.5 Historical APK Archive**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/historical-apk-archive)
+
+### V3.0 Windows (`v3.0.0-windows` — 2026-12-12, 261.66 MB, [`windows-build`](https://github.com/JustSolo-org/Starfall_Interceptor/tree/windows-build))
+- **PID Mouse Pointer Aim & Auto-Bank:** Upgraded `DesktopMovementControls` with `ScreenPointToRay` pointer aiming, PID damping, and coordinated auto-bank (with `Q`/`E` manual roll override).
+- **Interactive Keybinding Customizer:** Added `DesktopKeybindStore` and `KeybindCustomizerUI` (**Settings / Pause → Keybindings**) for runtime rebinding of 9 desktop actions (`W`/`S`, `Q`/`E`, `Left Shift`, `LMB`/`RMB`, `Z` Zoom, `V` Switch Camera) persisted via `PlayerPrefs`.
+- **Higher PC Quality & Reticle Parity:** Configured `PC_RPAsset` (`4x MSAA`, `250m` shadows), `120 FPS` default (`60 / 120 / 144 / Unlimited`), `VSync`, `Fullscreen / Windowed` toggle, live mouse pointer reticle + gun-bore pipper (`CombatReticleUI`), and disabled the horizon pitch ladder for 6-DOF space combat.
 
 ### V3.0 (`v3.0.0` — 2026-12-11, 101.89 MB)
 - **Pooled URP Explosion VFX & Layered Spatial Audio:** Replaced the legacy Detonator dependency with `VfxPoolManager` pooled URP explosion VFX and `AudioPoolManager` layered combat audio.

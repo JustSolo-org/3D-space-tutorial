@@ -30,3 +30,7 @@
 
 ## 5. Verification
 - **EditMode Unit Tests** (`Assets/_project/Tests/EditMode/`): NUnit tests covering `PIDController`, `TargetIndicator.TryCalculateInterceptPosition`, and `CampaignProgress` / `MissionCatalog`.
+
+## 6. Platform Branches
+- **`main` / `android-build`:** Primary Android & shared codebase (`V3.0.0` APK on GitHub Releases).
+- **`windows-build`:** Dedicated Windows Desktop branch (`v3.0.0-windows` on GitHub Releases) adding `DesktopKeybindStore`, `KeybindCustomizerUI`, `DesktopMovementControls` PID pointer aim + auto-bank, `CombatReticleUI` mouse aim indicator, and `PC_RPAsset` 4x MSAA / 250m shadow defaults.
