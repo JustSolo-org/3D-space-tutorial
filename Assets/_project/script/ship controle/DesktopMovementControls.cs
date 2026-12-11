@@ -2,12 +2,23 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+/// <summary>
+/// War Thunder-inspired Pointer Aim + PID Instructor for Desktop (Mouse/Keyboard + Gamepad fallback).
+/// Steers the ship smoothly toward the mouse reticle with coordinated auto-bank and manual roll override.
+/// </summary>
 [Serializable]
 public class DesktopMovementControls : MovementControlsBase
 {
     [Header("Input Settings")]
-    [SerializeField] private float _deadZoneRadius = 0.1f;
+    [SerializeField] private float _deadZoneRadius = 0.025f;
     [SerializeField] private InputActionAsset _inputActions;
+
+    [Header("Instructor PID")]
+    [SerializeField] private PIDController _pitchPid = new PIDController();
+    [SerializeField] private PIDController _yawPid = new PIDController();
+    [SerializeField] private float _maxAngleErrorDegrees = 24f;
+    [SerializeField] [Range(0f, 1.5f)] private float _autoBankStrength = 0.95f;
+    [SerializeField] private float _rollSmoothing = 9f;
 
     [Header("Boost/Afterburner")]
     [SerializeField, Range(1f, 3f)] private float _boostMultiplier = 1.5f;
@@ -20,11 +31,18 @@ public class DesktopMovementControls : MovementControlsBase
     private InputAction _pitchYawAction;
     private InputAction _stickSteerAction;
     private InputAction _boostAction;
-    private float _rollAmount;
+
+    private Transform _shipTransform;
+    private Camera _mainCamera;
+    private float _pitchOutput;
+    private float _yawOutput;
+    private float _rollOutput;
+    private float _smoothedRoll;
     private float _throttle = 0.5f;
     private float _boostEnergy = 1f;
     private bool _boostRequested;
     private bool _boostOverheated;
+    private bool _wasCockpitActive;
 
     public InputActionAsset InputActionsAsset => _inputActions;
 
@@ -87,6 +105,8 @@ public class DesktopMovementControls : MovementControlsBase
         SetupActions();
         DesktopKeybindStore.BindingsChanged += ReloadKeybinds;
         InputActionHelper.SetActionsEnabled(true, _thrustAction, _rollAction, _pitchYawAction, _stickSteerAction, _boostAction);
+        _pitchPid.Reset();
+        _yawPid.Reset();
     }
 
     private void OnDisable()
@@ -111,20 +131,23 @@ public class DesktopMovementControls : MovementControlsBase
     private void Update()
     {
         if (GameManager.IsGameplayBlocked || MobileControlSettings.IsMobileInputActive) return;
+        ResolveShip();
+        if (_mainCamera == null) _mainCamera = Camera.main;
+
         UpdateThrottle();
-        UpdateRoll();
         UpdateBoost();
+        UpdateInstructorAndRoll();
     }
 
-    private void UpdateRoll()
+    private void ResolveShip()
     {
-        float roll = _rollAction != null ? _rollAction.ReadValue<float>() : 0f;
-        _rollAmount = Mathf.Lerp(_rollAmount, roll, Time.deltaTime * 3f);
+        if (_shipTransform != null && _shipTransform.gameObject.activeInHierarchy) return;
+        _shipTransform = PlayerShipRegistry.PlayerTransform;
     }
 
     private void UpdateThrottle()
     {
-        float input = ReadThrottleInput();
+        float input = _thrustAction != null ? _thrustAction.ReadValue<float>() : 0f;
         if (!Mathf.Approximately(input, 0f))
         {
             _throttle = Mathf.Clamp01(_throttle + input * Time.deltaTime * 2f);
@@ -153,72 +176,103 @@ public class DesktopMovementControls : MovementControlsBase
         }
     }
 
-    // Throttle control (for keyboard: W/S ramp up/down; for gamepad: left stick Y)
-    private float ReadThrottleInput()
+    private void UpdateInstructorAndRoll()
     {
-        if (_thrustAction == null) return 0f;
-        return _thrustAction.ReadValue<float>();
-    }
+        float sens = GameSettings.DesktopSensitivity;
+        float invert = GameSettings.DesktopInvertPitch ? -1f : 1f;
+        float manualRoll = _rollAction != null ? _rollAction.ReadValue<float>() : 0f;
 
-    public override float YawAmount
-    {
-        get
+        // Gamepad right-stick override if active
+        Vector2 stick = _stickSteerAction != null ? _stickSteerAction.ReadValue<Vector2>() : Vector2.zero;
+        if (stick.sqrMagnitude > (_deadZoneRadius * _deadZoneRadius))
         {
-            float sens = GameSettings.DesktopSensitivity;
-            float stickX = _stickSteerAction != null ? _stickSteerAction.ReadValue<Vector2>().x : 0f;
-            if (Mathf.Abs(stickX) > _deadZoneRadius) return ApplySteeringCurve(stickX, sens);
-
-            if (_pitchYawAction == null || ScreenCenter.x <= 0f) return 0f;
-            Vector2 mousePosition = _pitchYawAction.ReadValue<Vector2>();
-            float yaw = (mousePosition.x - ScreenCenter.x) / ScreenCenter.x;
-            return Mathf.Abs(yaw) > _deadZoneRadius ? ApplySteeringCurve(yaw, sens) : 0f;
+            _yawOutput = Mathf.Clamp(stick.x * sens, -1f, 1f);
+            _pitchOutput = Mathf.Clamp(-stick.y * invert * sens, -1f, 1f);
+            float stickRoll = Mathf.Abs(manualRoll) > 0.05f ? manualRoll : Mathf.Clamp(-_yawOutput * _autoBankStrength, -1f, 1f);
+            _smoothedRoll = Mathf.Lerp(_smoothedRoll, stickRoll, _rollSmoothing * Time.deltaTime);
+            _rollOutput = _smoothedRoll;
+            return;
         }
-    }
 
-    public override float PitchAmount
-    {
-        get
+        if (_shipTransform == null || _pitchYawAction == null || ScreenCenter.x <= 0f || ScreenCenter.y <= 0f)
         {
-            float sens = GameSettings.DesktopSensitivity;
-            float invert = GameSettings.DesktopInvertPitch ? -1f : 1f;
-            float stickY = _stickSteerAction != null ? _stickSteerAction.ReadValue<Vector2>().y * -1f : 0f;
-            if (Mathf.Abs(stickY) > _deadZoneRadius) return ApplySteeringCurve(stickY * invert, sens);
-
-            if (_pitchYawAction == null || ScreenCenter.y <= 0f) return 0f;
-            Vector2 mousePosition = _pitchYawAction.ReadValue<Vector2>();
-            float pitch = (mousePosition.y - ScreenCenter.y) / ScreenCenter.y;
-            return Mathf.Abs(pitch) > _deadZoneRadius ? ApplySteeringCurve(pitch * -1f * invert, sens) : 0f;
+            _yawOutput = 0f;
+            _pitchOutput = 0f;
+            _smoothedRoll = Mathf.Lerp(_smoothedRoll, manualRoll, _rollSmoothing * Time.deltaTime);
+            _rollOutput = _smoothedRoll;
+            return;
         }
+
+        bool isCockpit = CameraManager.Instance != null && CameraManager.Instance.IsCockpitCameraActive;
+        if (isCockpit != _wasCockpitActive)
+        {
+            _wasCockpitActive = isCockpit;
+            _pitchPid.Reset();
+            _yawPid.Reset();
+        }
+
+        Vector2 mousePos = _pitchYawAction.ReadValue<Vector2>();
+        mousePos.x = Mathf.Clamp(mousePos.x, 0f, Screen.width);
+        mousePos.y = Mathf.Clamp(mousePos.y, 0f, Screen.height);
+
+        Vector2 normOffset = new Vector2(
+            (mousePos.x - ScreenCenter.x) / ScreenCenter.x,
+            (mousePos.y - ScreenCenter.y) / ScreenCenter.y);
+
+        if (normOffset.magnitude < _deadZoneRadius)
+        {
+            normOffset = Vector2.zero;
+        }
+
+        Vector3 desiredForward;
+        if (!isCockpit && _mainCamera != null && !GameSettings.DesktopInvertPitch)
+        {
+            Vector2 targetScreen = new Vector2(
+                ScreenCenter.x + normOffset.x * ScreenCenter.x,
+                ScreenCenter.y + normOffset.y * ScreenCenter.y);
+            desiredForward = _mainCamera.ScreenPointToRay(targetScreen).direction;
+        }
+        else
+        {
+            float halfFovRad = (_mainCamera != null ? _mainCamera.fieldOfView : 60f) * 0.5f * Mathf.Deg2Rad;
+            float tanHalfV = Mathf.Tan(halfFovRad);
+            float aspect = _mainCamera != null
+                ? _mainCamera.aspect
+                : (Screen.height > 0 ? (float)Screen.width / Screen.height : 16f / 9f);
+
+            desiredForward = (_shipTransform.forward +
+                              (_shipTransform.right * (normOffset.x * tanHalfV * aspect)) +
+                              (_shipTransform.up * (normOffset.y * invert * tanHalfV))).normalized;
+        }
+
+        Vector3 localDir = _shipTransform.InverseTransformDirection(desiredForward);
+        float forwardZ = Mathf.Max(0.05f, localDir.z);
+
+        float yawErrorDeg = Mathf.Atan2(localDir.x, forwardZ) * Mathf.Rad2Deg;
+        float pitchErrorDeg = -Mathf.Atan2(localDir.y, forwardZ) * Mathf.Rad2Deg;
+
+        float effectiveMaxAngle = Mathf.Max(5f, _maxAngleErrorDegrees / Mathf.Max(0.35f, sens));
+        float normYawError = Mathf.Clamp(yawErrorDeg / effectiveMaxAngle, -1f, 1f);
+        float normPitchError = Mathf.Clamp(pitchErrorDeg / effectiveMaxAngle, -1f, 1f);
+
+        _yawOutput = _yawPid.UpdateError(Time.deltaTime, normYawError);
+        _pitchOutput = _pitchPid.UpdateError(Time.deltaTime, normPitchError);
+
+        // Auto-bank wings into turns for crisp dogfight carving unless manual roll (Q/E) is pressed
+        float targetRoll = Mathf.Abs(manualRoll) > 0.05f
+            ? manualRoll
+            : Mathf.Clamp(-_yawOutput * _autoBankStrength, -1f, 1f);
+
+        _smoothedRoll = Mathf.Lerp(_smoothedRoll, targetRoll, _rollSmoothing * Time.deltaTime);
+        _rollOutput = _smoothedRoll;
     }
 
-    private float ApplySteeringCurve(float rawAxis, float sensitivity)
-    {
-        float abs = Mathf.Clamp01(Mathf.Abs(rawAxis));
-        float curved = Mathf.Pow(abs, 1.35f) * sensitivity;
-        return Mathf.Clamp(Mathf.Sign(rawAxis) * curved, -1f, 1f);
-    }
-
-    public override float RollAmount => _rollAmount;
-
-    /// <summary>
-    /// Normalized base throttle 0..1 (without boost multiplier).
-    /// Keyboard: W/S ramp. Gamepad: left stick Y.
-    /// </summary>
+    public override float YawAmount => _yawOutput;
+    public override float PitchAmount => _pitchOutput;
+    public override float RollAmount => _rollOutput;
     public override float Throttle => _throttle;
-
-    /// <summary>
-    /// True when afterburner/boost is actively engaged.
-    /// </summary>
     public override bool IsBoosting => _boostRequested && !_boostOverheated && _boostEnergy > 0.01f;
-
-    /// <summary>
-    /// Current boost energy 0..1 (for HUD gauge).
-    /// </summary>
     public override float BoostEnergy => _boostEnergy;
-
-    /// <summary>
-    /// Final thrust amount including boost multiplier.
-    /// </summary>
     public override float ThrustAmount => IsBoosting ? Mathf.Max(_throttle, 1f) * _boostMultiplier : _throttle;
 
     // Public API for HUD/external control

@@ -6,9 +6,9 @@ using UnityEngine;
 /// </summary>
 public static class GameSettings
 {
-    public const float DesktopSensMin = 0.20f;
-    public const float DesktopSensMax = 1.50f;
-    public const float DefaultDesktopSens = 0.65f;
+    public const float DesktopSensMin = 0.35f;
+    public const float DesktopSensMax = 2.00f;
+    public const float DefaultDesktopSens = 0.95f;
 
     private const string KeyMasterVol = "GS_MasterVol";
     private const string KeyMusicVol = "GS_MusicVol";
