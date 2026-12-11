@@ -23,6 +23,12 @@ public class SC_ExplosionFeedback : MonoBehaviour
 
     private static SC_CameraJuice s_cachedCameraJuice;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        s_cachedCameraJuice = null;
+    }
+
     private ParticleSystem[] _particleSystems;
     private bool _managedByPool;
     private bool _pendingTrigger;

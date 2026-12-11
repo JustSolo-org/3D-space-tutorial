@@ -1,59 +1,50 @@
-using Sirenix.OdinInspector;
 using UnityEngine;
 
 [RequireComponent(typeof(AudioSource))]
 public class Blaster : MonoBehaviour
 {
-    [SerializeField] [Required] private Projectile _projectilePrefab;
+    [SerializeField] private Projectile _projectilePrefab;
     [SerializeField] private Projectile _weakProjectilePrefab;
     [SerializeField] private AudioClip _fireSound;
     [SerializeField] private Transform _muzzle;
 
-    [BoxGroup("Ballistics & Convergence")]
+    [Header("Ballistics & Convergence")]
     [SerializeField] private float _convergenceDistance = 350f;
-    [BoxGroup("Ballistics & Convergence")]
     [SerializeField] private float _minDynamicConvergence = 80f;
-    [BoxGroup("Ballistics & Convergence")]
     [SerializeField] private float _maxDynamicConvergence = 700f;
-    [BoxGroup("Ballistics & Convergence")]
     [SerializeField] private bool _autoConvergeOnTarget = true;
-    [BoxGroup("Ballistics & Convergence")]
     [SerializeField] private float _muzzleForwardOffset = 1.6f;
 
-    [BoxGroup("Dispersion & Tracers")]
+    [Header("Dispersion & Tracers")]
     [SerializeField] [Range(0f, 3f)] private float _baseDispersionDegrees = 0.35f;
-    [BoxGroup("Dispersion & Tracers")]
     [SerializeField] [Range(0f, 3f)] private float _heatDispersionBonus = 0.65f;
-    [BoxGroup("Dispersion & Tracers")]
     [SerializeField] [Range(1, 10)] private int _tracerInterval = 3;
 
-    [BoxGroup("Barrel Heat & Jam")]
+    [Header("Barrel Heat & Jam")]
     [SerializeField] [Range(0.01f, 0.25f)] private float _heatPerShot = 0.055f;
-    [BoxGroup("Barrel Heat & Jam")]
     [SerializeField] private float _coolRateIdle = 0.34f;
-    [BoxGroup("Barrel Heat & Jam")]
     [SerializeField] private float _coolRateFiring = 0.14f;
-    [BoxGroup("Barrel Heat & Jam")]
     [SerializeField] [Range(0.1f, 0.8f)] private float _unjamThreshold = 0.35f;
-    [BoxGroup("Barrel Heat & Jam")]
     [SerializeField] private Renderer _barrelHeatRenderer;
 
-    [BoxGroup("VFX & Pooling")]
+    [Header("VFX & Pooling")]
     [SerializeField] private GameObject _muzzleFlashOverride;
     [SerializeField] private bool _usePooling = true;
 
-    [BoxGroup("Assist & Auto-Fire")]
+    [Header("Assist & Auto-Fire")]
     [SerializeField] private bool _enableGimbalAssist = true;
-    [BoxGroup("Assist & Auto-Fire")]
     [SerializeField] [Range(0f, 15f)] private float _gimbalAssistAngle = 9.5f;
-    [BoxGroup("Assist & Auto-Fire")]
     [SerializeField] [Range(0f, 15f)] private float _pointerGimbalAngle = 12f;
-    [BoxGroup("Assist & Auto-Fire")]
     [SerializeField] private bool _autoFireEnabled;
-    [BoxGroup("Assist & Auto-Fire")]
     [SerializeField] [Range(0.5f, 15f)] private float _autoFireAngle = 10f;
 
     public static bool GlobalAutoFire { get; set; }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        GlobalAutoFire = false;
+    }
 
     public float CapacitorChargePercentage => _maxCapacitor > 0f ? _capacitor / _maxCapacitor : 1f;
     public float CoolDownPercent => _coolDownTime > 0f ? Mathf.Clamp(_coolDown / _coolDownTime, 0f, 1f) : 0f;

@@ -1,58 +1,42 @@
 using System;
 using System.Collections.Generic;
-using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class ShipControl : MonoBehaviour, IShipTelemetry
 {
-    [BoxGroup("Ship input controls")]
-    [InlineEditor(InlineEditorObjectFieldModes.Foldout)]
+    [Header("Ship Input Controls")]
     [SerializeField]
-    [Required]
     protected MovementControlsBase _movementControls;
 
-    [BoxGroup("Ship input controls")]
-    [InlineEditor(InlineEditorObjectFieldModes.Foldout)]
     [SerializeField]
-    [Required]
     protected WeaponControlsBase _weaponControls;
 
-    [InlineEditor(InlineEditorObjectFieldModes.Foldout)]
     [SerializeField]
-    [Required]
     private ShipDataSo _shipData;
 
-    [BoxGroup("Ship Visuals (New)")]
-    [InlineEditor(InlineEditorObjectFieldModes.Foldout)]
+    [Header("Ship Visuals")]
     [SerializeField]
     private ShipVisualProfile _visualProfile;
 
-    [BoxGroup("Ship Visuals (New)")]
     [SerializeField]
     private ShipMountRig _mountRig;
 
-    [BoxGroup("Ship Visuals (New)")]
     [SerializeField]
     private GameObject _wingtipTrailPrefab;
 
-    [BoxGroup("Ship components")]
+    [Header("Ship Components")]
     [SerializeField]
     private Shield _shield;
 
-    [BoxGroup("Ship components")]
     [SerializeField]
-    [Required]
     private List<ShipEngine> _engines;
 
-    [BoxGroup("Ship components")]
     [SerializeField]
     private List<Blaster> _blasters;
 
-    [BoxGroup("Ship components")]
     [SerializeField]
     protected List<MissileLauncher> _missileLaunchers;
 
-    [BoxGroup("Ship components")]
     [SerializeField]
     private AnimateCocpitcontroles _cockpitControls;
 
@@ -62,8 +46,6 @@ public class ShipControl : MonoBehaviour, IShipTelemetry
     private float _missionHealthScale = 1f;
     private float _missionShieldScale = 1f;
 
-    [ShowInInspector]
-    [Range(-1f, 1f)]
     private float _pitchAmount, _rollAmount, _yawAmount = 0f;
 
     private IMovementControls MovementInput => _movementControls;

@@ -6,6 +6,12 @@ public class SoundManager : MonoBehaviour
 {
     public static SoundManager Instance;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+    }
+
     [SerializeField] private AudioMixerGroup _soundEffectsGroup;
 
     private AudioSource _audioSource;

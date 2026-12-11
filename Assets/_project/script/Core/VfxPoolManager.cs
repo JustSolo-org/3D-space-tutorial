@@ -12,6 +12,12 @@ public class VfxPoolManager : MonoBehaviour
 {
     private static VfxPoolManager s_instance;
     public static bool HasInstance => s_instance != null;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        s_instance = null;
+    }
     public static VfxPoolManager Instance
     {
         get
@@ -283,6 +289,12 @@ public class AudioPoolManager : MonoBehaviour
 {
     private static AudioPoolManager s_instance;
     public static bool HasInstance => s_instance != null;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        s_instance = null;
+    }
     public static AudioPoolManager Instance
     {
         get
@@ -555,6 +567,12 @@ public class DynamicCombatLighting : MonoBehaviour
 {
     private static DynamicCombatLighting s_instance;
     public static bool HasInstance => s_instance != null;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        s_instance = null;
+    }
     public static DynamicCombatLighting Instance
     {
         get

@@ -25,7 +25,7 @@
 | Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
 | UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
 | VFX / Shaders | URP ShaderLab / HLSL, Visual Effect Graph (`17.6.0`), TrailRenderer |
-| Target Platforms | Windows Desktop, Android ([V2.5 APK on GitHub Releases](https://github.com/JustSolo-org/3D-space-tutorial/releases)) |
+| Target Platforms | Android ([V2.5 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases)), Windows Desktop (Editor / Standalone) |
 | Version Control | Git & Git LFS |
 
 ---
@@ -58,7 +58,7 @@ Assets/_project/
 │   ├── Core/               # IShipTelemetry, PlayerShipRegistry, ShipMountRig, VfxPoolManager
 │   ├── Effects/            # Engine/wingtip VFX, boost slipstream, detachable missile trails
 │   ├── Managers/           # GameManager, GameSettings, CameraManager, UIManager, Sound/Music
-│   ├── Missions/           # MissionCatalog, MissionDefinition, MissionManager, CampaignProgress
+│   ├── Missions/           # MissionDefinition (incl. MissionCatalog & CampaignProgress), MissionManager
 │   ├── ship controle/      # Desktop, Gamepad, Mobile (Touch/Gyro PID), AI & Shield controllers
 │   ├── ShipSystems/        # DamageHandler, DamageDelegator, RadarScreen, HealthBar
 │   ├── UI/                 # StartMenuUI, MobileHUDUI, MobileHudCustomizer, CombatReticleUI, HUD/
@@ -75,8 +75,8 @@ Assets/_project/
 
 1. Clone the repository with [Git LFS](https://git-lfs.com):
    ```bash
-   git clone https://github.com/JustSolo-org/3D-space-tutorial.git
-   cd "3D-space-tutorial"
+   git clone https://github.com/JustSolo-org/Starfall_Interceptor.git
+   cd Starfall_Interceptor
    git lfs install
    git lfs pull
    ```

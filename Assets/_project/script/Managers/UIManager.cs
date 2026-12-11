@@ -7,6 +7,12 @@ public class UIManager : MonoBehaviour
 {
     public static UIManager Instance;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+    }
+
     [SerializeField] private TargetIndicator _targetIndicatorPrefab;
     [SerializeField] private Canvas _mainCanvas;
     [SerializeField] private TMP_Text _scoreText, _highScoreText;

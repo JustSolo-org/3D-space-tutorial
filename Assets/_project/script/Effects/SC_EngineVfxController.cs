@@ -1,7 +1,7 @@
 using UnityEngine;
 
 /// <summary>
-/// Drives a multi-layered Star Citizen style thruster rig:
+/// Drives a multi-layered thruster VFX rig:
 /// - SC_EnginePlume cone shader (throttle + boost Mach diamonds)
 /// - SC_EngineHeatHaze distortion cone
 /// - Ion particle emitter + TrailRenderer ribbon

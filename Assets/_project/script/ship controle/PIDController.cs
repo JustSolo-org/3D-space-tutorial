@@ -1,5 +1,4 @@
 using System;
-using Sirenix.OdinInspector;
 using UnityEngine;
 
 [Serializable]
@@ -11,7 +10,8 @@ public class PIDController
         ErrorRateOfChange
     }
 
-    [BoxGroup("PID Parameters")] [SerializeField]
+    [Header("PID Parameters")]
+    [SerializeField]
     float 
         _proportionalGain = 0.85f, 
         _integralGain = 0f, 
@@ -20,10 +20,10 @@ public class PIDController
         _maxOutput = 1f,
         _integralSaturation = 1f;
 
-    [BoxGroup("PID Parameters")] [SerializeField]
+    [SerializeField]
     DerivativeMeasurement _derivativeMeasurement = DerivativeMeasurement.ErrorRateOfChange;
 
-    [BoxGroup("PID Parameters")] [SerializeField]
+    [SerializeField]
     private bool _enablePid = true;
 
     public float _lastValue, _lastError, _integrationStored, _velocity;

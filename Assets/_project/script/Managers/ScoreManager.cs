@@ -5,6 +5,12 @@ public class ScoreManager : MonoBehaviour
 {
     public static ScoreManager Instance;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+    }
+
     public event Action<int> ScoreChanged = delegate { };
     public event Action<int> HighScoreChanged = delegate { };
 
