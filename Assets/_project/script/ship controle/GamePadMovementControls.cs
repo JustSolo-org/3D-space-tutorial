@@ -94,7 +94,25 @@ public class GamePadMovementControls : MovementControlsBase
 
     private void Update()
     {
+        if (GameManager.IsGameplayBlocked) return;
+        UpdateThrottle();
+        UpdateRoll();
         UpdateBoost();
+    }
+
+    private void UpdateThrottle()
+    {
+        float input = _thrustAction != null ? ApplyDeadZone(_thrustAction.ReadValue<float>()) : 0f;
+        if (!Mathf.Approximately(input, 0f))
+        {
+            _throttle = Mathf.Clamp01(_throttle + input * Time.deltaTime * 2f);
+        }
+    }
+
+    private void UpdateRoll()
+    {
+        float rawRoll = _rollAction != null ? ApplyDeadZone(_rollAction.ReadValue<float>()) : 0f;
+        _rollAmount = Mathf.Lerp(_rollAmount, rawRoll, Time.deltaTime * _rollSmoothing);
     }
 
     private void UpdateBoost()
@@ -143,31 +161,13 @@ public class GamePadMovementControls : MovementControlsBase
         }
     }
 
-    public override float RollAmount
-    {
-        get
-        {
-            float rawRoll = _rollAction != null ? ApplyDeadZone(_rollAction.ReadValue<float>()) : 0f;
-            _rollAmount = Mathf.Lerp(_rollAmount, rawRoll, Time.deltaTime * _rollSmoothing);
-            return _rollAmount;
-        }
-    }
+    public override float RollAmount => _rollAmount;
 
     /// <summary>
     /// Normalized base throttle 0..1 (without boost multiplier).
     /// Gamepad: left stick Y (or D-pad).
     /// </summary>
-    public override float Throttle
-    {
-        get
-        {
-            float input = _thrustAction != null ? ApplyDeadZone(_thrustAction.ReadValue<float>()) : 0f;
-            if (Mathf.Approximately(input, 0f)) return _throttle;
-
-            _throttle = Mathf.Clamp01(_throttle + input * Time.deltaTime * 2f);
-            return _throttle;
-        }
-    }
+    public override float Throttle => _throttle;
 
     /// <summary>
     /// True when afterburner/boost is actively engaged.
@@ -182,7 +182,7 @@ public class GamePadMovementControls : MovementControlsBase
     /// <summary>
     /// Final thrust amount including boost multiplier.
     /// </summary>
-    public override float ThrustAmount => IsBoosting ? _throttle * _boostMultiplier : _throttle;
+    public override float ThrustAmount => IsBoosting ? Mathf.Max(_throttle, 1f) * _boostMultiplier : _throttle;
 
     // Public API for HUD/external control
     public void SetThrottle(float value) => _throttle = Mathf.Clamp01(value);

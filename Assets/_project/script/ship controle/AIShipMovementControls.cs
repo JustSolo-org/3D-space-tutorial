@@ -155,11 +155,11 @@ public class AIShipMovementControls : MovementControlsBase
             : Vector3.zero;
 
         _yawAmount = _enableYaw && _yawPidController != null
-            ? Mathf.Clamp(_yawPidController.Update(Time.deltaTime, 0f, normYaw) - (localAngVel.y * _angularRateDamping), -1f, 1f)
+            ? Mathf.Clamp(_yawPidController.UpdateError(Time.deltaTime, normYaw) - (localAngVel.y * _angularRateDamping), -1f, 1f)
             : 0f;
 
         _pitchAmount = _enablePitch && _pitchPidController != null
-            ? Mathf.Clamp(_pitchPidController.Update(Time.deltaTime, 0f, normPitch) - (localAngVel.x * _angularRateDamping), -1f, 1f)
+            ? Mathf.Clamp(_pitchPidController.UpdateError(Time.deltaTime, normPitch) - (localAngVel.x * _angularRateDamping), -1f, 1f)
             : 0f;
 
         _rollAmount = ComputeCoordinatedRoll(normYaw, localAngVel.z);
