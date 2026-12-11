@@ -8,7 +8,7 @@ using UnityEngine.VFX;
 
 /// <summary>
 /// Auto-wires VFX Graph exposed properties to ShipVisualProfile fields.
-/// Menu: Tools/Star Citizen Upgrade/Wire VFX Graphs
+/// Menu: Tools/Starfall Interceptor/Wire VFX Graphs
 /// Scans all VFX Graphs in project and binds property names to profile fields.
 /// </summary>
 public class VFXGraphAutoWire : EditorWindow
@@ -18,7 +18,7 @@ public class VFXGraphAutoWire : EditorWindow
     private List<ShipVisualProfile> profiles = new();
     private bool showDetails = true;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Wire VFX Graphs", false, 101)]
+    [MenuItem("Tools/Starfall Interceptor/Wire VFX Graphs", false, 101)]
     public static void ShowWindow()
     {
         var window = GetWindow<VFXGraphAutoWire>("VFX Graph Auto-Wire");

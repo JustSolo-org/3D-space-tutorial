@@ -6,7 +6,7 @@ using UnityEngine.Rendering;
 
 /// <summary>
 /// Procedural texture generation: Noise3D, HexGrid, Flipbooks, Spark sprites.
-/// Menu: Tools/Star Citizen Upgrade/Generate Procedural Textures
+/// Menu: Tools/Starfall Interceptor/Generate Procedural Textures
 /// </summary>
 public class TextureGenerator : EditorWindow
 {
@@ -19,7 +19,7 @@ public class TextureGenerator : EditorWindow
     private int sparkAtlasRows = 8;
     private bool overwriteExisting = false;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Generate Procedural Textures", false, 107)]
+    [MenuItem("Tools/Starfall Interceptor/Generate Procedural Textures", false, 107)]
     public static void ShowWindow()
     {
         var window = GetWindow<TextureGenerator>("Texture Generator");

@@ -40,19 +40,7 @@ All assets in this directory are verified free (CC0 / MIT / Unity Companion Lice
 - **Role:** Gap-fill sci-fi SFX unavailable in downloaded packs
 - **Status:** Generated & wired (`2026-12`)
 
-## Local Project Assets (Already Available)
-
-### Vefects: Free Fire VFX URP
-- **Location:** `Assets/asset_store_package/Vefects/Free Fire VFX URP/`
-- **Role:** Fire, explosion, muzzle flash particle systems & shaders (URP native)
-
-### Vefects: Trails VFX URP
-- **Location:** `Assets/asset_store_package/Vefects/Trails VFX URP/`
-- **Role:** Ribbon/trail VFX (engine trails, missile plumes, projectile tracers), VFX Graph assets
-
-### Vefects: Heat Haze Shader
-- **Location:** `Assets/asset_store_package/Vefects/Free Fire VFX URP/Shaders/SH_Vefects_VFX_URP_Heat_Haze_01.shader`
-- **Role:** Afterburner distortion, engine heat shimmer
+## Local Project Assets (Bundled)
 
 ### Laser Weapons Sound Pack (Free)
 - **Location:** `Assets/_project/Audio/Laser Weapons Sound Pack/Free/`
@@ -118,16 +106,3 @@ If any download fails or license changes, these will be generated procedurally:
 | Engine Loop | `ToneSynth.GenerateEngineLoop(44100, 5.0f, 80f, 200f, 0.3f)` | `Assets/_project/Generated/Audio/EngineLoop.wav` |
 | Blaster Transient | `NoiseSynth.GenerateBlasterTransient(44100, 0.15f, 2000f, 4000f, 0.8f)` | `Assets/_project/Generated/Audio/BlasterTransient.wav` |
 | Missile Explosion Layers | `LayeredSynth.GenerateExplosion(44100, 1.5f)` | `Assets/_project/Generated/Audio/Explosion_{Sub,Body,Crackle}.wav` |
-
----
-
-## Download Verification Checklist
-
-- [ ] Kenney Particle Pack extracted to `Assets/ThirdParty_Free/Textures/KenneyParticles/`
-- [ ] Unity VFX Graph Samples extracted to `Assets/_project/VFX/Reference/`
-- [ ] Kenney Sci-Fi Audio extracted to `Assets/ThirdParty_Free/Audio/KenneySciFi/`
-- [ ] Freesound CC0 clips downloaded to `Assets/ThirdParty_Free/Audio/Freesound/`
-- [ ] OpenGameArt Laser SFX downloaded to `Assets/ThirdParty_Free/Audio/OpenGameArt/`
-- [ ] Unity Free VFX Flipbooks downloaded to `Assets/ThirdParty_Free/Textures/UnityFlipbooks/`
-- [ ] All imports show no pink shaders / no missing references
-- [ ] SOURCES.md updated with actual download dates and file counts

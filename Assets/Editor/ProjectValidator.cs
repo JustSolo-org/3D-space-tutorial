@@ -9,8 +9,8 @@ using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Validates the entire Star Citizen Upgrade build.
-/// Menu: Tools/Star Citizen Upgrade/Validate Build
+/// Validates the entire Starfall Interceptor build.
+/// Menu: Tools/Starfall Interceptor/Validate Build
 /// Compiles, checks missing refs, verifies URP 17.6 keywords, runs playmode test.
 /// </summary>
 public class ProjectValidator : EditorWindow
@@ -20,7 +20,7 @@ public class ProjectValidator : EditorWindow
     private bool fixIssues = false;
     private ValidationResults lastResults;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Validate Build", false, 108)]
+    [MenuItem("Tools/Starfall Interceptor/Validate Build", false, 108)]
     public static void ShowWindow()
     {
         var window = GetWindow<ProjectValidator>("Project Validator");
@@ -32,7 +32,7 @@ public class ProjectValidator : EditorWindow
     {
         EditorGUILayout.Space(10);
         EditorGUILayout.LabelField("Project Validator", EditorStyles.boldLabel);
-        EditorGUILayout.LabelField("Full validation of Star Citizen Upgrade integration", EditorStyles.miniLabel);
+        EditorGUILayout.LabelField("Full validation of Starfall Interceptor project setup", EditorStyles.miniLabel);
         EditorGUILayout.Space(10);
 
         EditorGUILayout.BeginVertical(EditorStyles.helpBox);

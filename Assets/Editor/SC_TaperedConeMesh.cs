@@ -12,7 +12,7 @@ public static class SC_TaperedConeMesh
 {
     private const string AssetPath = "Assets/_project/Meshes/SC_EngineTaperedCone.asset";
 
-    [MenuItem("Tools/Star Citizen Upgrade/Generate Tapered Cone Mesh")]
+    [MenuItem("Tools/Starfall Interceptor/Generate Tapered Cone Mesh")]
     public static void Generate()
     {
         if (!Directory.Exists("Assets/_project/Meshes"))

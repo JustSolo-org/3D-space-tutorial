@@ -42,6 +42,8 @@ public class EnemyShipController : ShipController
     // Cached player reference to avoid FindWithTag every frame
     private Transform _cachedPlayerTransform;
     private float _playerCacheTimer;
+    private readonly RaycastHit[] _repositionHits = new RaycastHit[8];
+    private int _solidObstacleMask = -1;
 
     public Transform PrimaryObjectiveTarget => _primaryObjectiveTarget;
 
@@ -141,12 +143,24 @@ public class EnemyShipController : ShipController
                 return true;
             }
             // Check solid obstacles only (ignore projectiles, shields, and active combat target beyond standoff)
-            int solidMask = LayerMask.GetMask("Asteroid", "Default", "Enemy") | _playerMask;
-            Vector3 probeOrigin = _transform.position + (_transform.forward * 6f);
-            if (Physics.SphereCast(probeOrigin, 3.2f, _transform.forward, out RaycastHit hit, 42f, solidMask, QueryTriggerInteraction.Ignore)
-                && hit.collider != null)
+            if (_solidObstacleMask == -1)
             {
-                Transform hitRoot = EntityRootUtility.ResolveEntityRoot(hit.collider.transform);
+                _solidObstacleMask = LayerMask.GetMask("Asteroid", "Default", "Enemy") | _playerMask;
+            }
+            Vector3 probeOrigin = _transform.position + (_transform.forward * 6f);
+            int hitCount = Physics.SphereCastNonAlloc(
+                probeOrigin,
+                3.2f,
+                _transform.forward,
+                _repositionHits,
+                42f,
+                _solidObstacleMask,
+                QueryTriggerInteraction.Ignore);
+            for (int i = 0; i < hitCount; i++)
+            {
+                Collider hitCollider = _repositionHits[i].collider;
+                if (hitCollider == null) continue;
+                Transform hitRoot = EntityRootUtility.ResolveEntityRoot(hitCollider.transform);
                 if (hitRoot != _transform && hitRoot != activeTarget)
                 {
                     return true;

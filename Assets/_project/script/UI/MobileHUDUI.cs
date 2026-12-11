@@ -46,6 +46,10 @@ public class MobileHUDUI : MonoBehaviour
     private readonly List<MobileHudElement> _customizableElements = new List<MobileHudElement>();
     private MobileHudCustomizer _customizer;
     private bool _isEditingLayout;
+    private int _lastThrottlePct = int.MinValue;
+    private int _lastWepState = -1;
+    private int _lastMissileCount = int.MinValue;
+    private int _lastPausedState = -1;
 
     public bool IsEditingLayout => _isEditingLayout;
 
@@ -105,11 +109,22 @@ public class MobileHUDUI : MonoBehaviour
     private void OnEnable()
     {
         MobileControlSettings.SettingsChanged += RefreshToggleVisuals;
+        PlayerShipRegistry.OnShipSwapped += OnActiveShipSwapped;
     }
 
     private void OnDisable()
     {
         MobileControlSettings.SettingsChanged -= RefreshToggleVisuals;
+        PlayerShipRegistry.OnShipSwapped -= OnActiveShipSwapped;
+    }
+
+    private void OnActiveShipSwapped()
+    {
+        _playerShip = null;
+        _radarScreen = null;
+        _primaryLauncher = null;
+        _lastMissileCount = int.MinValue;
+        ResolveReferences(PlayerShipRegistry.PlayerTransform);
     }
 
     private void LateUpdate()
@@ -134,7 +149,10 @@ public class MobileHUDUI : MonoBehaviour
 
         if (!shouldShow) return;
 
-        ResolveReferences(null);
+        if (_mobileMovement == null || _mobileWeapons == null || _playerShip == null || !_playerShip.gameObject.activeInHierarchy)
+        {
+            ResolveReferences(null);
+        }
         UpdateDynamicIndicators();
     }
 
@@ -187,9 +205,15 @@ public class MobileHUDUI : MonoBehaviour
 
             if (_throttleLabel != null)
             {
-                _throttleLabel.text = _mobileMovement.IsWepActive
-                    ? "WEP"
-                    : $"{Mathf.RoundToInt(_mobileMovement.Throttle * 100f)}%";
+                bool wepActive = _mobileMovement.IsWepActive;
+                int wepState = wepActive ? 1 : 0;
+                int throttlePct = Mathf.RoundToInt(_mobileMovement.Throttle * 100f);
+                if (wepState != _lastWepState || (!wepActive && throttlePct != _lastThrottlePct))
+                {
+                    _lastWepState = wepState;
+                    _lastThrottlePct = throttlePct;
+                    _throttleLabel.text = wepActive ? "WEP" : $"{throttlePct}%";
+                }
             }
         }
 
@@ -211,18 +235,31 @@ public class MobileHUDUI : MonoBehaviour
 
         if (_missileCountLabel != null && _primaryLauncher != null)
         {
-            _missileCountLabel.text = $"MSL\n{_primaryLauncher.Missiles}";
+            int missiles = _primaryLauncher.Missiles;
+            if (missiles != _lastMissileCount)
+            {
+                _lastMissileCount = missiles;
+                _missileCountLabel.text = $"MSL\n{missiles}";
+            }
         }
 
-        if (_pauseIconImage != null && GameManager.Instance != null)
+        if (GameManager.Instance != null)
         {
-            _pauseIconImage.sprite = GameManager.Instance.IsPaused
-                ? (_playIconSprite != null ? _playIconSprite : _pauseIconImage.sprite)
-                : (_pauseIconSprite != null ? _pauseIconSprite : _pauseIconImage.sprite);
-        }
-        if (_pauseLabel != null && GameManager.Instance != null)
-        {
-            _pauseLabel.text = GameManager.Instance.IsPaused ? "RESUME" : "PAUSE";
+            int pausedState = GameManager.Instance.IsPaused ? 1 : 0;
+            if (pausedState != _lastPausedState)
+            {
+                _lastPausedState = pausedState;
+                if (_pauseIconImage != null)
+                {
+                    _pauseIconImage.sprite = GameManager.Instance.IsPaused
+                        ? (_playIconSprite != null ? _playIconSprite : _pauseIconImage.sprite)
+                        : (_pauseIconSprite != null ? _pauseIconSprite : _pauseIconImage.sprite);
+                }
+                if (_pauseLabel != null)
+                {
+                    _pauseLabel.text = GameManager.Instance.IsPaused ? "RESUME" : "PAUSE";
+                }
+            }
         }
     }
 

@@ -5,9 +5,9 @@ using UnityEngine;
 using UnityEngine.Rendering;
 
 /// <summary>
-/// Idempotent builder that constructs Star Citizen-grade multi-layered VFX prefabs,
+/// Idempotent builder that constructs multi-layered VFX prefabs,
 /// materials, and wires Audio + VFX into ShipVisualProfiles, Weapon/Shield prefabs, and active scene ships.
-/// Menu: Tools/Star Citizen Upgrade/Build All VFX Prefabs
+/// Menu: Tools/Starfall Interceptor/Build All VFX Prefabs
 /// </summary>
 public static class VFXPrefabBuilder
 {
@@ -15,7 +15,7 @@ public static class VFXPrefabBuilder
     private const string MatRoot = "Assets/_project/Materials/VFX";
     private const string MeshRoot = "Assets/_project/Meshes";
 
-    [MenuItem("Tools/Star Citizen Upgrade/Build All VFX Prefabs", false, 101)]
+    [MenuItem("Tools/Starfall Interceptor/Build All VFX Prefabs", false, 101)]
     public static void BuildAll()
     {
         Debug.Log("[VFXPrefabBuilder] BuildAll() STARTED");
@@ -117,7 +117,7 @@ public static class VFXPrefabBuilder
 
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
-        Debug.Log("[VFXPrefabBuilder] Built and wired all Star Citizen-grade VFX prefabs, materials, audio clips, and scene rigs.");
+        Debug.Log("[VFXPrefabBuilder] Built and wired all VFX prefabs, materials, audio clips, and scene rigs.");
     }
 
     private static void EnsureFolders()

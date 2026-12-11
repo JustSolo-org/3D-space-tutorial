@@ -6,7 +6,7 @@ using UnityEngine.Rendering.Universal;
 
 /// <summary>
 /// Enables post-processing + AA on all Cinemachine cameras, adds Volume component.
-/// Menu: Tools/Star Citizen Upgrade/Setup Cameras
+/// Menu: Tools/Starfall Interceptor/Setup Cameras
 /// </summary>
 public class CameraPostProcessSetup : EditorWindow
 {
@@ -18,7 +18,7 @@ public class CameraPostProcessSetup : EditorWindow
     private bool setupCinemachineImpulse = true;
     private bool addCameraJuice = true;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Setup Cameras", false, 104)]
+    [MenuItem("Tools/Starfall Interceptor/Setup Cameras", false, 104)]
     public static void ShowWindow()
     {
         var window = GetWindow<CameraPostProcessSetup>("Camera Post-Process Setup");
@@ -30,7 +30,7 @@ public class CameraPostProcessSetup : EditorWindow
     {
         EditorGUILayout.Space(10);
         EditorGUILayout.LabelField("Camera Post-Process Setup", EditorStyles.boldLabel);
-        EditorGUILayout.LabelField("Configures all Cinemachine cameras for Star Citizen grade visuals", EditorStyles.miniLabel);
+        EditorGUILayout.LabelField("Configures all Cinemachine cameras for Starfall Interceptor visuals", EditorStyles.miniLabel);
         EditorGUILayout.Space(10);
 
         // Find cameras

@@ -6,7 +6,7 @@ using UnityEngine;
 
 /// <summary>
 /// Procedural WAV synthesis for engine, blaster, missile, shield SFX layers.
-/// Menu: Tools/Star Citizen Upgrade/Synthesize Missing SFX
+/// Menu: Tools/Starfall Interceptor/Synthesize Missing SFX
 /// </summary>
 public class AudioClipSynthesizer : EditorWindow
 {
@@ -14,7 +14,7 @@ public class AudioClipSynthesizer : EditorWindow
     private string outputFolder = "Assets/_project/Generated/Audio";
     private bool overwriteExisting = false;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Synthesize Missing SFX", false, 106)]
+    [MenuItem("Tools/Starfall Interceptor/Synthesize Missing SFX", false, 106)]
     public static void ShowWindow()
     {
         var window = GetWindow<AudioClipSynthesizer>("Audio Clip Synthesizer");
