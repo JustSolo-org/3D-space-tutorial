@@ -55,7 +55,7 @@
 | Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
 | UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
 | VFX / Shaders | URP ShaderLab / HLSL, Particle System, TrailRenderer |
-| Target Platforms | Android ([V3.0 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)), Windows Desktop (Editor / Standalone) |
+| Target Platforms | Windows Desktop ([V3.0 Windows on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0-windows)), Android ([V3.0 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)) |
 | Version Control | Git & Git LFS |
 
 ---
@@ -113,7 +113,7 @@ Assets/_project/
 2. Open the project in **Unity `6000.6.0f1`** via Unity Hub.
 3. Open `Assets/_project/Scenes/MainMenu.unity` (or `Assets/_project/Scenes/Main.unity`) and press **Play**.
 4. **Controls:**
-   - **Desktop:** Mouse pointer steering, `W/S` or `Up/Down` throttle, `Q/E` roll, `Left Shift` boost/WEP, `Left Click` blasters, `Right Click` missile, `C` cursor toggle, `Esc` / `F1` pause.
+   - **Desktop (Windows):** Mouse pointer aim (PID instructor + auto-bank), `W/S` or `Up/Down` throttle, `Q/E` roll, `Left Shift` boost/WEP, `Left Click` blasters, `Right Click` missile, `Z` target zoom, `V` / `1`–`3` switch camera, `C` cursor toggle, `Esc` / `F1` pause — all primary keys/mouse buttons are rebindable at runtime via **Settings / Pause → Keybindings**.
    - **Gamepad:** Right stick pitch/yaw, Left stick Y throttle, `LB/RB` roll, `L3` boost, triggers/face buttons fire.
    - **Android / Mobile:** Virtual aim stick or Gyroscope steering, vertical throttle slider, WEP boost, roll buttons, Auto-Fire toggle, Zoom, Camera toggle, and customizable button layout (**Settings / Pause → Customize HUD**).
 
