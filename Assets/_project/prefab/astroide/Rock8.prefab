@@ -121,7 +121,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _fracturedAsteroidPrefab: {fileID: 1186325622472768599, guid: 0c17a9d1d9f7a1c47bd614ec1965b408, type: 3}
-  _explosionPrefab: {fileID: 5794246706194965679, guid: a41f658828419324fa5b6ce70fe1e612, type: 3}
+  _explosionPrefab: {fileID: 7831660290092382103, guid: 9606c078295a4e4cb033b3f81d4f2d2f, type: 3}
 --- !u!54 &4362737823533406667
 Rigidbody:
   m_ObjectHideFlags: 0

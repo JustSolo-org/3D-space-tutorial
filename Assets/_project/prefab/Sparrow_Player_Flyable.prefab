@@ -653,7 +653,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c74fd381542895b4baa4ddafaf4c0f30, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 3DSpaceShooter::DamageHandler
-  _explosionPrefab: {fileID: 428936503941490362, guid: a41f658828419324fa5b6ce70fe1e612, type: 3}
+  _explosionPrefab: {fileID: 7831660290092382103, guid: 9606c078295a4e4cb033b3f81d4f2d2f, type: 3}
 --- !u!114 &3401790317610295857
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 3DSpaceShooter::asteroid
   _fracturedAsteroidPrefab: {fileID: -5350369431412734222, guid: 3b1d76162dc64e64a86a8809b0ec01d1, type: 3}
-  _explosionPrefab: {fileID: 5794246706194965679, guid: a41f658828419324fa5b6ce70fe1e612, type: 3}
+  _explosionPrefab: {fileID: 7831660290092382103, guid: 9606c078295a4e4cb033b3f81d4f2d2f, type: 3}
 --- !u!114 &9100000000000000081
 MonoBehaviour:
   m_ObjectHideFlags: 0

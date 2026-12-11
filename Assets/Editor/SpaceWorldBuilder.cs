@@ -369,7 +369,7 @@ public static class SpaceWorldBuilder
         GameObject modelAsset = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/Models/SpaceStation_OrbitalHub.fbx");
         GameObject shieldSrc = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Shield.prefab");
         GameObject playerProj = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Weapons/PlayerProjectile.prefab");
-        GameObject deto = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Explosion/Detonator-Insanity.prefab");
+        GameObject deto = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Explosion/SC_HullExplosion.prefab");
 
         int playerLayer = LayerMask.NameToLayer("Player");
         int shieldLayer = LayerMask.NameToLayer("PlayerShield");
@@ -507,7 +507,7 @@ public static class SpaceWorldBuilder
         string outPath = $"{WorldPrefabsDir}/EscortFreighter.prefab";
         GameObject modelAsset = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/Models/EscortFreighter.fbx");
         GameObject shieldSrc = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Shield.prefab");
-        GameObject deto = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Explosion/Detonator-Insanity.prefab");
+        GameObject deto = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Explosion/SC_HullExplosion.prefab");
         GameObject escTemplate = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/prefab/Escort Fighter.prefab");
         GameObject engineRigPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_project/VFX/SC_EngineThrusterRig.prefab");
         ShipEngine templateEngine = escTemplate != null ? escTemplate.GetComponentInChildren<ShipEngine>(true) : null;
