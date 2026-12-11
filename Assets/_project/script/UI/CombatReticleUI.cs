@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 /// <summary>
@@ -121,57 +122,31 @@ public class CombatReticleUI : MonoBehaviour
         if (_reticleRoot == null) return;
 
         Vector3 screenCenter = new Vector3(Screen.width * 0.5f, Screen.height * 0.5f, 0f);
-        bool isCockpit = CameraManager.Instance != null && CameraManager.Instance.IsCockpitCameraActive;
-
-        if (isCockpit)
-        {
-            // Cockpit camera is pitched down ~11 deg toward the dashboard/radar, so project the ship's
-            // fixed forward bore point out through the clear cockpit canopy above the dashboard.
-            if (_playerShip != null && _mainCamera != null)
-            {
-                Vector3 projected = _mainCamera.WorldToScreenPoint(_playerShip.PrimaryConvergencePoint);
-                if (projected.z > 0.1f)
-                {
-                    projected.z = 0f;
-                    _reticleRoot.position = projected;
-                }
-                else
-                {
-                    _reticleRoot.position = screenCenter;
-                }
-            }
-            else
-            {
-                _reticleRoot.position = screenCenter;
-            }
-
-            if (_borePipperRoot != null && _borePipperRoot.gameObject.activeSelf)
-            {
-                _borePipperRoot.gameObject.SetActive(false);
-            }
-            return;
-        }
-
-        // Follow / 3rd-Person Mode:
-        // On mobile (Pointer Aim + Instructor), move the aim reticle to the virtual pointer aim position;
-        // on desktop/gamepad, keep it fixed at screen center. The gold bore pipper shows actual ship bore.
         if (_mobileControls == null && !_mobileControlsSearched)
         {
             _mobileControlsSearched = true;
             _mobileControls = FindAnyObjectByType<MobileMovementControls>();
         }
 
-        bool usePointerAim = _mobileControls != null && _mobileControls.isActiveAndEnabled &&
-                             MobileControlSettings.IsMobileInputActive;
+        bool useMobilePointerAim = _mobileControls != null && _mobileControls.isActiveAndEnabled &&
+                                   MobileControlSettings.IsMobileInputActive;
+        bool useDesktopMouseAim = !MobileControlSettings.IsMobileInputActive && Mouse.current != null;
+        bool showBorePipper = useMobilePointerAim || useDesktopMouseAim;
 
-        if (usePointerAim)
+        if (useMobilePointerAim)
         {
             Vector2 aimScreen = _mobileControls.AimScreenPosition;
             _reticleRoot.position = new Vector3(aimScreen.x, aimScreen.y, 0f);
         }
+        else if (useDesktopMouseAim)
+        {
+            Vector2 mousePos = Mouse.current.position.ReadValue();
+            mousePos.x = Mathf.Clamp(mousePos.x, 0f, Screen.width);
+            mousePos.y = Mathf.Clamp(mousePos.y, 0f, Screen.height);
+            _reticleRoot.position = new Vector3(mousePos.x, mousePos.y, 0f);
+        }
         else if (_playerShip != null && _mainCamera != null)
         {
-            // Project true gun-bore convergence point so the reticle responds dynamically to turns & camera lag
             Vector3 projected = _mainCamera.WorldToScreenPoint(_playerShip.PrimaryConvergencePoint);
             if (projected.z > 0.1f)
             {
@@ -190,7 +165,7 @@ public class CombatReticleUI : MonoBehaviour
 
         if (_borePipperRoot == null) return;
 
-        if (!usePointerAim)
+        if (!showBorePipper)
         {
             if (_borePipperRoot.gameObject.activeSelf) _borePipperRoot.gameObject.SetActive(false);
             return;

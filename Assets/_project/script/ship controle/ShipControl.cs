@@ -342,15 +342,17 @@ public class ShipControl : MonoBehaviour, IShipTelemetry
             _cockpitControls.Init(MovementInput);
         }
         
-        // Update auto-fire setting for mobile
+        // Update auto-fire setting
         bool isMobilePlayer = MobileControlSettings.IsMobileInputActive;
         if (_blasters != null)
         {
             foreach (Blaster blaster in _blasters)
             {
-                if (blaster != null && isMobilePlayer)
+                if (blaster != null)
                 {
-                    blaster.AutoFireEnabled = MobileControlSettings.AutoFire;
+                    blaster.AutoFireEnabled = isMobilePlayer
+                        ? MobileControlSettings.AutoFire
+                        : GameSettings.DesktopAutoFire;
                 }
             }
         }
@@ -404,9 +406,11 @@ public class ShipControl : MonoBehaviour, IShipTelemetry
                 {
                     blaster.Init(WeaponInput, _shipData.BlasterCooldown, _shipData.BlasterLaunchForce, _shipData.BlasterProjectileDuration, _shipData.BlasterDamage, _rigidBody, ownerRoot: transform, visualProfile: _visualProfile);
                     blaster.SetFiringStagger(barrelIndex++, activeCount);
-                    if (isMobilePlayer)
+                    if (this is not EnemyShipController && CompareTag("Player"))
                     {
-                        blaster.AutoFireEnabled = MobileControlSettings.AutoFire;
+                        blaster.AutoFireEnabled = isMobilePlayer
+                            ? MobileControlSettings.AutoFire
+                            : GameSettings.DesktopAutoFire;
                     }
                 }
             }

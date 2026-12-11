@@ -148,6 +148,10 @@ public static class GameSettings
             if (!MobileControlSettings.IsMobileInputActive)
             {
                 Blaster.GlobalAutoFire = value;
+                if (PlayerShipRegistry.ActiveTelemetry is ShipControl sc)
+                {
+                    sc.AutoFireEnabled = value;
+                }
             }
             SettingsApplied?.Invoke();
         }
