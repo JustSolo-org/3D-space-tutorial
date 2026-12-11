@@ -20,7 +20,7 @@ public class Shield : MonoBehaviour, IDamageable
     [SerializeField] private Material _shieldMaterial;
 
     [Tooltip("Number of ripple slots (matches shader array size).")]
-    [SerializeField] private int _maxRipples = 8;
+    [SerializeField] [Range(1, 8)] private int _maxRipples = 8;
 
     [Header("Legacy Visual (Fallback)")]
     [SerializeField] private Color _flashColor = Color.white;
@@ -324,12 +324,15 @@ public class Shield : MonoBehaviour, IDamageable
 
         Color rippleCol = _visualProfile != null ? _visualProfile.shieldColor : new Color(0.2f, 0.95f, 1.3f, 1f);
 
+        int maxRipples = Mathf.Clamp(_maxRipples, 1, _hitPositions.Length);
+        _rippleIndex = Mathf.Clamp(_rippleIndex, 0, maxRipples - 1);
+
         _hitPositions[_rippleIndex] = new Vector4(localPos.x, localPos.y, localPos.z, 1f);
         _hitTimes[_rippleIndex] = Time.time;
         _hitColors[_rippleIndex] = new Vector4(rippleCol.r * 1.5f, rippleCol.g * 1.5f, rippleCol.b * 1.5f, 1f);
         _hitRadii[_rippleIndex] = radius;
 
-        _rippleIndex = (_rippleIndex + 1) % _maxRipples;
+        _rippleIndex = (_rippleIndex + 1) % maxRipples;
         _hitVisibleUntil = Time.time + 1.05f;
 
         float healthRatio = _maxHealth > 0 ? Mathf.Clamp01((float)CurrentHealth / _maxHealth) : 1f;
@@ -342,7 +345,7 @@ public class Shield : MonoBehaviour, IDamageable
             _propBlock.SetFloatArray(PropHitTimes, _hitTimes);
             _propBlock.SetVectorArray(PropHitColors, _hitColors);
             _propBlock.SetFloatArray(PropHitRadii, _hitRadii);
-            _propBlock.SetInt(PropHitCount, Mathf.Min(_maxRipples, GetActiveRippleCount()));
+            _propBlock.SetInt(PropHitCount, Mathf.Min(maxRipples, GetActiveRippleCount()));
             _propBlock.SetFloat(PropHealthRatio, healthRatio);
             _renderer.SetPropertyBlock(_propBlock);
         }
@@ -368,8 +371,9 @@ public class Shield : MonoBehaviour, IDamageable
     private int GetActiveRippleCount()
     {
         float cutoff = Time.time - 2f;
+        int maxRipples = Mathf.Clamp(_maxRipples, 1, _hitTimes.Length);
         int count = 0;
-        for (int i = 0; i < _maxRipples; i++)
+        for (int i = 0; i < maxRipples; i++)
         {
             if (_hitTimes[i] > cutoff) count++;
         }

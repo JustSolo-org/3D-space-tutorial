@@ -93,6 +93,14 @@ public class GameManager : MonoBehaviour
         SetPaused(!IsPaused);
     }
 
+    private void OnApplicationPause(bool pauseStatus)
+    {
+        if (pauseStatus && IsMobileActive && !IsInStartMenu && !IsMissionEnded && !IsPaused)
+        {
+            SetPaused(true);
+        }
+    }
+
     public void SetPaused(bool paused)
     {
         if (IsInStartMenu || IsMissionEnded || IsPaused == paused) return;

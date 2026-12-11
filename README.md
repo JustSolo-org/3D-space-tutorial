@@ -8,7 +8,7 @@
 
 - **Ship-Agnostic Flight & Telemetry Architecture:** Decoupled gameplay systems using `IShipTelemetry`, `PlayerShipRegistry`, `ShipMountRig` (auto-discovered hardpoints), `ShipDataSo` (physics/weapon ScriptableObjects), and `ShipVisualProfile` so player and AI ships share modular propulsion, shield, weapon, and HUD pipelines.
 - **Strategy-Pattern Cross-Platform Controls + PID Instructor:** Unified `IMovementControls` and `IWeaponControls` interfaces across **Desktop** (mouse/keyboard), **Gamepad**, **AI** (`CollisionAvoidance` + `PIDController`), and **Mobile** (`MobileMovementControls` with touch virtual stick, `AttitudeSensor`/gyroscope steering, exponential precision curves, and WEP boost).
-- **12-Mission, 4-Act Campaign System:** Additive scene streaming (`Mission_01`–`Mission_12`) orchestrated by `MissionManager` and `MissionCatalog` across 6 objective modes (*Eliminate Waves*, *Survive Timer*, *Clear Targets & Enemies*, *Boss Showdown*, *Defend Structure*, and *Escort Convoy*), with persistent star ratings (`CampaignProgress`).
+- **12-Mission, 4-Act Campaign System:** Data-driven encounter progression (`MissionManager` + `MissionCatalog`) streaming additive mission scenes (`Mission_01`–`Mission_10` light skybox/spawn scenes over the shared `Main` arena, plus bespoke station-defense `Mission_11` and convoy-escort `Mission_12` set-piece scenes) across 6 objective modes (*Eliminate Waves*, *Survive Timer*, *Clear Targets & Enemies*, *Boss Showdown*, *Defend Structure*, and *Escort Convoy*), with persistent star ratings (`CampaignProgress`).
 - **Predictive Ballistics & Homing Ordnance:** Dual-blaster thermal/capacitor simulation with staggered firing, lock-on radar seeker (`RadarScreen`), alternating `MissileLauncher` racks with cold-gas ejection + delayed motor ignition (`Missile`), and quadratic intercept prediction (`TargetIndicator.TryCalculateInterceptPosition`).
 - **Tactical Flight HUD & Runtime Android HUD Customizer:** Multi-layer uGUI/TMP flight instrumentation (`SC_FlightHUD`, `SC_PitchLadder`, `SC_FlightPathMarker`, `SC_GunLeadPipper`, `SC_HeadingCompass`, `SC_TelemetryTapes`, `SC_RWRThreatRing`, `CombatReticleUI`, `SafeAreaFitter`) paired with an interactive drag-and-resize **Android HUD Layout Customizer** (`MobileHudCustomizer`, `MobileHudLayoutStore`) persisted via `PlayerPrefs`.
 - **Custom URP Shaders, Pooled VFX & Layered Spatial Audio:** Custom shaders for energy shields (hit-ripple arrays via `MaterialPropertyBlock`), engine plumes, heat haze, boost slipstreams, plasma bolts, and planetary atmospheres/rings; object-pooled VFX (`VfxPoolManager`), detachable multi-layer sleek blue missile trails (`SC_MissilePlume`, `SC_DetachableTrail`), dynamic combat lighting (`DynamicCombatLighting`), Cinemachine camera impulses (`SC_CameraJuice`), and pooled 3D audio (`AudioPoolManager`, `SoundManager`, `MusicManager`).
@@ -24,7 +24,7 @@
 | Input | Unity Input System (`1.20.0`) — Keyboard/Mouse, Gamepad, Touch, Gyroscope/Attitude |
 | Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
 | UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
-| VFX / Shaders | URP ShaderLab / HLSL, Visual Effect Graph (`17.6.0`), TrailRenderer |
+| VFX / Shaders | URP ShaderLab / HLSL, Particle System, TrailRenderer |
 | Target Platforms | Android ([V2.5 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases)), Windows Desktop (Editor / Standalone) |
 | Version Control | Git & Git LFS |
 

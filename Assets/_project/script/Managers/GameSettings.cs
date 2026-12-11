@@ -58,7 +58,7 @@ public static class GameSettings
         get
         {
             int max = Mathf.Max(0, QualitySettings.names.Length - 1);
-            int fallback = max >= 1 ? 1 : max;
+            int fallback = Application.isMobilePlatform ? 0 : (max >= 1 ? 1 : max);
             return Mathf.Clamp(PlayerPrefs.GetInt(KeyQuality, fallback), 0, max);
         }
         set
