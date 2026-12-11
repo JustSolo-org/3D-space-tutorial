@@ -13,6 +13,12 @@ public class StartMenuUI : MonoBehaviour
 {
     public static StartMenuUI ActiveInstance { get; private set; }
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        ActiveInstance = null;
+    }
+
     private Canvas _canvas;
     private RectTransform _overlayRoot;
     private GameObject _mainPanel;

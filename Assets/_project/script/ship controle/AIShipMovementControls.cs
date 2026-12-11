@@ -1,5 +1,4 @@
 using System;
-using Sirenix.OdinInspector;
 using UnityEngine;
 
 /// <summary>
@@ -8,28 +7,29 @@ using UnityEngine;
 /// </summary>
 public class AIShipMovementControls : MovementControlsBase
 {
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [Header("AI Ship Controls")]
+    [SerializeField]
     Transform _target;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [SerializeField]
     bool _enableYaw = true;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [SerializeField]
     PIDController _yawPidController;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [SerializeField]
     bool _enablePitch = true;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [SerializeField]
     PIDController _pitchPidController;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [SerializeField]
     float _maxAngleErrorDegrees = 42f;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField]
+    [SerializeField]
     float _angularRateDamping = 0.28f;
 
-    [BoxGroup("AI Ship Controls")] [SerializeField] [InlineEditor(InlineEditorObjectFieldModes.Foldout)]
+    [SerializeField]
     CollisionAvoidance _collisionAvoidance;
 
     public override float YawAmount => _yawAmount;
@@ -55,7 +55,7 @@ public class AIShipMovementControls : MovementControlsBase
     private Rigidbody _cachedTargetRb;
     private Transform _cachedTargetTransform;
     private float _desiredThrust = 1f;
-    [ShowInInspector] private float _yawAmount, _pitchAmount, _rollAmount, _thrustAmount, _horizontalAvoidance, _verticalAvoidance;
+    private float _yawAmount, _pitchAmount, _rollAmount, _thrustAmount, _horizontalAvoidance, _verticalAvoidance;
 
     public void SetDesiredThrust(float thrust01)
     {

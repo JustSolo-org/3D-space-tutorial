@@ -4,7 +4,6 @@ using TMPro;
 
 /// <summary>
 /// Master Flight HUD Controller - binds to PlayerShipRegistry telemetry and drives all HUD components.
-/// Battlefield 6 / Ace Combat 8 grade HUD system.
 /// </summary>
 [DisallowMultipleComponent]
 [AddComponentMenu("3D Space Shooter/UI/Flight HUD")]
@@ -43,6 +42,12 @@ public class SC_FlightHUD : MonoBehaviour
     #region State
 
     public static bool HasActiveInstance { get; private set; }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        HasActiveInstance = false;
+    }
 
     private IShipTelemetry telemetrySource;
     private ShipTelemetryData currentTelemetry;

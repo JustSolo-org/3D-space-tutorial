@@ -2,7 +2,7 @@ using UnityEngine;
 using TMPro;
 
 /// <summary>
-/// Gun Lead Pipper (Ace Combat 8 EEGS Style) - projects ballistic intercept + missile seeker lock state.
+/// Gun Lead Pipper - projects ballistic intercept + missile seeker lock state onto the HUD.
 /// </summary>
 [DisallowMultipleComponent]
 [AddComponentMenu("3D Space Shooter/UI/HUD/Gun Lead Pipper")]

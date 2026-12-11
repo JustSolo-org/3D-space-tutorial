@@ -30,6 +30,13 @@ public static class MobileControlSettings
 
     public static bool SimulateMobileInEditor { get; set; }
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        SettingsChanged = null;
+        SimulateMobileInEditor = false;
+    }
+
     public static bool IsMobileInputActive =>
         Application.isMobilePlatform ||
 #if UNITY_ANDROID || UNITY_IOS

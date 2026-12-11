@@ -6,6 +6,12 @@ public class Asteroid : MonoBehaviour, IDamageable
     public event Action<Asteroid> Destroyed;
     public static event Action<Asteroid> AnyAsteroidDestroyed;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        AnyAsteroidDestroyed = null;
+    }
+
     [SerializeField] private FracturedAsteroid _fracturedAsteroidPrefab;
     [SerializeField] private GameObject _explosionPrefab;
     [SerializeField] private AudioClip _explosionSound;

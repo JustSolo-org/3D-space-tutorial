@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 
 /// <summary>
-/// ScriptableObject for HUD color themes (Battlefield 6 style presets).
+/// ScriptableObject for HUD color theme presets.
 /// </summary>
 [CreateAssetMenu(fileName = "HUDTheme", menuName = "3D Space Shooter/HUD Theme", order = 100)]
 public class SC_HUDTheme : ScriptableObject

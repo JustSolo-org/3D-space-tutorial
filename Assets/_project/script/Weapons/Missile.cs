@@ -8,6 +8,13 @@ public class Missile : MonoBehaviour
     public static event Action<bool> PlayerHitTarget;
     public static readonly List<Missile> ActiveMissiles = new List<Missile>();
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        PlayerHitTarget = null;
+        ActiveMissiles.Clear();
+    }
+
     [Header("Flight & Guidance")]
     [SerializeField] private float _speed = 150f;
     [SerializeField] private float _rotateSpeed = 150f;

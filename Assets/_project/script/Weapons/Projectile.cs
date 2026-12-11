@@ -8,6 +8,12 @@ public class Projectile : MonoBehaviour
 
     public static event Action<bool> PlayerHitTarget;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        PlayerHitTarget = null;
+    }
+
     [SerializeField] private GameObject _hitEffect;
     [SerializeField] private GameObject _shieldImpactVfxOverride;
     [SerializeField] private GameObject _hullImpactVfxOverride;

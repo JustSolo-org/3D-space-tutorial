@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using Sirenix.OdinInspector;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.Events;
@@ -9,6 +8,12 @@ public class CameraManager : MonoBehaviour
 {
     public static CameraManager Instance { get; private set; }
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+    }
+
     private enum VirtualCameras
     {
         NoSelection = -1,
@@ -17,14 +22,13 @@ public class CameraManager : MonoBehaviour
         EnemyFollowCamera = 2,
     }
 
-    [BoxGroup("Virtual cameras")] [SerializeField] [Required]
+    [Header("Virtual Cameras")]
+    [SerializeField]
     private List<GameObject> _virtualCameras;
 
-    [BoxGroup("War Thunder Zoom")]
+    [Header("Target Zoom")]
     [SerializeField] [Range(0.3f, 0.85f)] private float _zoomFovMultiplier = 0.55f;
-    [BoxGroup("War Thunder Zoom")]
     [SerializeField] private float _zoomLerpSpeed = 10f;
-    [BoxGroup("War Thunder Zoom")]
     [SerializeField] private int _playerCameraCount = 2;
 
     public Transform ActiveCamera { get; private set; }

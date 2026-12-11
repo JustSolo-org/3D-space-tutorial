@@ -31,7 +31,6 @@ public interface IShipTelemetry
 
 /// <summary>
 /// Zero-GC telemetry payload. All fields are readonly; pass by value.
-/// Designed for Battlefield 6 / Ace Combat 8 grade HUD consumption.
 /// </summary>
 public readonly struct ShipTelemetryData
 {

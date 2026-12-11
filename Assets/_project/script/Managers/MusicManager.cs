@@ -5,6 +5,12 @@ public class MusicManager : MonoBehaviour
 {
     public static MusicManager Instance;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+    }
+
     [SerializeField] private AudioMixerSnapshot _patrolSnapshot;
     [SerializeField] private AudioMixerSnapshot _combatSnapshot;
     [SerializeField] private AudioMixerSnapshot _gameOverSnapshot;

@@ -99,10 +99,13 @@ public static class PlayerShipRegistry
     /// <summary>
     /// Force-clear the registry (editor/playmode transition safety).
     /// </summary>
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     internal static void Clear()
     {
         s_activeTelemetry = null;
         s_activeRig = null;
         s_activeProfile = null;
+        OnShipSwapped = null;
+        OnPlayerRegistered = null;
     }
 }

@@ -13,6 +13,13 @@ public class MissionManager : MonoBehaviour
     public static MissionManager Instance { get; private set; }
 
     public static event Action<MissionDefinition> AnyMissionStarted;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+        AnyMissionStarted = null;
+    }
     public event Action<MissionDefinition> MissionStarted;
     public event Action<MissionResult> MissionFinished;
     public event Action MissionProgressUpdated;
