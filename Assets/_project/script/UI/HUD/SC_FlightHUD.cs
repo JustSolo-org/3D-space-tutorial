@@ -72,6 +72,9 @@ public class SC_FlightHUD : MonoBehaviour
         // Apply theme if assigned
         if (currentTheme != null)
             ApplyTheme(currentTheme);
+
+        if (pitchLadder != null)
+            pitchLadder.gameObject.SetActive(false);
     }
 
     private void OnDestroy()
@@ -154,8 +157,7 @@ public class SC_FlightHUD : MonoBehaviour
     {
         if (currentTelemetry.Equals(default(ShipTelemetryData))) return;
 
-        // Center Suite
-        pitchLadder?.UpdatePitchLadder(currentTelemetry);
+        // Center Suite (pitch ladder disabled for 6-DOF space combat)
         flightPathMarker?.UpdateFlightPathMarker(currentTelemetry);
         gunLeadPipper?.UpdateLeadPipper(currentTelemetry);
         boreCrosshair?.UpdateBoreCrosshair(currentTelemetry);
