@@ -67,7 +67,7 @@ public class MobileMovementControls : MovementControlsBase
     public override float YawAmount => _yawOutput;
     public override float PitchAmount => _pitchOutput;
     public override float RollAmount => _rollOutput;
-    public override float ThrustAmount => IsWepActive ? _wepMultiplier : _throttle;
+    public override float ThrustAmount => IsWepActive ? Mathf.Max(_throttle, 1f) * _wepMultiplier : _throttle;
 
     public void SetShipTransform(Transform shipTransform)
     {
@@ -283,8 +283,8 @@ public class MobileMovementControls : MovementControlsBase
         float normYawError = Mathf.Clamp(yawErrorDeg / Mathf.Max(5f, _maxAngleErrorDegrees), -1f, 1f);
         float normPitchError = Mathf.Clamp(pitchErrorDeg / Mathf.Max(5f, _maxAngleErrorDegrees), -1f, 1f);
 
-        _yawOutput = _yawPid.Update(Time.deltaTime, 0f, normYawError);
-        _pitchOutput = _pitchPid.Update(Time.deltaTime, 0f, normPitchError);
+        _yawOutput = _yawPid.UpdateError(Time.deltaTime, normYawError);
+        _pitchOutput = _pitchPid.UpdateError(Time.deltaTime, normPitchError);
 
         // Auto-bank wings into turns unless manual roll override is pressed.
         float targetRoll = Mathf.Abs(_manualRollInput) > 0.05f

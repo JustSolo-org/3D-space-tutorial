@@ -99,7 +99,14 @@ public class DesktopMovementControls : MovementControlsBase
     {
         if (GameManager.IsGameplayBlocked || MobileControlSettings.IsMobileInputActive) return;
         UpdateThrottle();
+        UpdateRoll();
         UpdateBoost();
+    }
+
+    private void UpdateRoll()
+    {
+        float roll = _rollAction != null ? _rollAction.ReadValue<float>() : 0f;
+        _rollAmount = Mathf.Lerp(_rollAmount, roll, Time.deltaTime * 3f);
     }
 
     private void UpdateThrottle()
@@ -177,15 +184,7 @@ public class DesktopMovementControls : MovementControlsBase
         return Mathf.Clamp(Mathf.Sign(rawAxis) * curved, -1f, 1f);
     }
 
-    public override float RollAmount
-    {
-        get
-        {
-            float roll = _rollAction != null ? _rollAction.ReadValue<float>() : 0f;
-            _rollAmount = Mathf.Lerp(_rollAmount, roll, Time.deltaTime * 3f);
-            return _rollAmount;
-        }
-    }
+    public override float RollAmount => _rollAmount;
 
     /// <summary>
     /// Normalized base throttle 0..1 (without boost multiplier).
@@ -204,9 +203,9 @@ public class DesktopMovementControls : MovementControlsBase
     public override float BoostEnergy => _boostEnergy;
 
     /// <summary>
-    /// Final thrust amount including boost multiplier (additive, not multiplicative).
+    /// Final thrust amount including boost multiplier.
     /// </summary>
-    public override float ThrustAmount => IsBoosting ? _throttle + _boostMultiplier : _throttle;
+    public override float ThrustAmount => IsBoosting ? Mathf.Max(_throttle, 1f) * _boostMultiplier : _throttle;
 
     // Public API for HUD/external control
     public void SetThrottle(float value) => _throttle = Mathf.Clamp01(value);

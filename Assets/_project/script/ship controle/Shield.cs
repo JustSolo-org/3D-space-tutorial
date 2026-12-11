@@ -13,6 +13,7 @@ public class Shield : MonoBehaviour, IDamageable
     [SerializeField] private int _maxHealth = 5000;
     [SerializeField] private float _regenDelay = 3f;
     [SerializeField] private float _regenRate = 50f; // HP per second
+    [SerializeField] [Range(0.05f, 1f)] private float _minRecoveryRatio = 0.2f;
 
     [Header("Visual (New - SC_EnergyShield Shader)")]
     [Tooltip("Material using SC_EnergyShield.shader. If null, falls back to legacy renderer.material.")]
@@ -59,6 +60,7 @@ public class Shield : MonoBehaviour, IDamageable
     private Collider _collider;
     private MaterialPropertyBlock _propBlock;
     private DamageHandler _damageHandler;
+    private DamageHandler _hullDamageHandler;
     private Coroutine _regenCoroutine;
     private Coroutine _rechargeVisualCoroutine;
     private bool _isBroken;
@@ -111,6 +113,14 @@ public class Shield : MonoBehaviour, IDamageable
         if (_damageHandler == null)
         {
             _damageHandler = GetComponent<DamageHandler>();
+        }
+        if (transform.parent != null)
+        {
+            DamageHandler parentHull = transform.parent.GetComponentInParent<DamageHandler>();
+            if (parentHull != _damageHandler)
+            {
+                _hullDamageHandler = parentHull;
+            }
         }
         if (_damageHandler != null)
         {
@@ -278,19 +288,28 @@ public class Shield : MonoBehaviour, IDamageable
             _regenCoroutine = null;
         }
 
+        int shieldBefore = _damageHandler != null ? _damageHandler.Health : CurrentHealth;
+        int overflow = Mathf.Max(0, damage - Mathf.Max(0, shieldBefore));
+
         if (_damageHandler != null)
         {
             _damageHandler.TakeDamage(damage, hitPosition);
             // TriggerRipple is called from OnHealthChanged to avoid double ripple
-            return;
+        }
+        else
+        {
+            CurrentHealth = Mathf.Max(0, CurrentHealth - damage);
+            TriggerRipple(hitPosition, damage);
+
+            if (CurrentHealth <= 0)
+            {
+                BreakShield();
+            }
         }
 
-        CurrentHealth = Mathf.Max(0, CurrentHealth - damage);
-        TriggerRipple(hitPosition, damage);
-
-        if (CurrentHealth <= 0)
+        if (overflow > 0 && _hullDamageHandler != null && _hullDamageHandler.Health > 0)
         {
-            BreakShield();
+            _hullDamageHandler.TakeDamage(overflow, hitPosition);
         }
     }
 
@@ -376,7 +395,8 @@ public class Shield : MonoBehaviour, IDamageable
             TriggerRipple(_lastHitPosition, _lastHitDamage);
         }
 
-        if (_isBroken && CurrentHealth > 0)
+        int minRecoveryHealth = Mathf.Clamp(Mathf.CeilToInt(_maxHealth * _minRecoveryRatio), 1, Mathf.Max(1, _maxHealth));
+        if (_isBroken && CurrentHealth >= minRecoveryHealth)
         {
             _isBroken = false;
             if (_collider != null) _collider.enabled = true;
@@ -511,7 +531,8 @@ public class Shield : MonoBehaviour, IDamageable
                     _damageHandler.SetHealthSilent(CurrentHealth, _maxHealth);
                 }
 
-                if (_isBroken && CurrentHealth > 0)
+                int minRecoveryHealth = Mathf.Clamp(Mathf.CeilToInt(_maxHealth * _minRecoveryRatio), 1, Mathf.Max(1, _maxHealth));
+                if (_isBroken && CurrentHealth >= minRecoveryHealth)
                 {
                     _isBroken = false;
                     if (_collider != null) _collider.enabled = true;

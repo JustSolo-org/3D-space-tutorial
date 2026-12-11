@@ -74,7 +74,7 @@ public static class CampaignProgress
     private const string KeyMissionStarsPrefix = "CMP_Stars_";
 
     /// <summary>
-    /// Set before reloading the scene to auto-launch a specific mission (1..10). 0 = open Start Menu.
+    /// Set before reloading the scene to auto-launch a specific mission (1..12). 0 = open Start Menu.
     /// </summary>
     public static int PendingMissionNumber { get; set; }
 
@@ -94,7 +94,7 @@ public static class CampaignProgress
 
     public static bool IsUnlocked(int missionNumber)
     {
-        return missionNumber <= 1 || missionNumber >= 11 || missionNumber <= HighestUnlockedMission;
+        return missionNumber <= 1 || missionNumber <= HighestUnlockedMission;
     }
 
     public static int GetStars(int missionNumber)

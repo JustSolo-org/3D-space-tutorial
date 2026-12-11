@@ -21,7 +21,7 @@ public class PIDController
         _integralSaturation = 1f;
 
     [BoxGroup("PID Parameters")] [SerializeField]
-    DerivativeMeasurement _derivativeMeasurement = DerivativeMeasurement.Velocity;
+    DerivativeMeasurement _derivativeMeasurement = DerivativeMeasurement.ErrorRateOfChange;
 
     [BoxGroup("PID Parameters")] [SerializeField]
     private bool _enablePid = true;
@@ -31,10 +31,28 @@ public class PIDController
 
     public void Reset()
     {
+        _lastValue = 0f;
+        _lastError = 0f;
+        _integrationStored = 0f;
+        _velocity = 0f;
         _derivativeInitialized = false;
     }
-    
+
+    /// <summary>
+    /// Updates the PID using a pre-computed error signal and ErrorRateOfChange derivative damping.
+    /// Use this when no separate process measurement exists (instead of passing currentValue = 0 with Velocity mode).
+    /// </summary>
+    public float UpdateError(float deltaTime, float error)
+    {
+        return UpdateInternal(deltaTime, 0f, error, forceErrorDerivative: true);
+    }
+
     public float Update(float deltaTime, float currentValue, float targetValue)
+    {
+        return UpdateInternal(deltaTime, currentValue, targetValue, forceErrorDerivative: false);
+    }
+
+    private float UpdateInternal(float deltaTime, float currentValue, float targetValue, bool forceErrorDerivative)
     {
         if (!_enablePid) return 0f;
         if (deltaTime <= 0) return 0f;
@@ -61,7 +79,7 @@ public class PIDController
 
         if (_derivativeInitialized) 
         {
-            if (_derivativeMeasurement == DerivativeMeasurement.Velocity) {
+            if (!forceErrorDerivative && _derivativeMeasurement == DerivativeMeasurement.Velocity) {
                 deriveMeasure = -valueRateOfChange;
             } else {
                 deriveMeasure = errorRateOfChange;

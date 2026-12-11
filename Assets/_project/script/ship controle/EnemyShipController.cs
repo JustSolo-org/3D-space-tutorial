@@ -122,7 +122,7 @@ public class EnemyShipController : ShipController
         }
     }
 
-    private bool ShouldRetreat => _damageHandler != null && _damageHandler.Health < (_damageHandler.MaxHealth * _retreatHealthThreshold);
+    private bool ShouldRetreat => !_hasRetreated && _damageHandler != null && _damageHandler.Health < (_damageHandler.MaxHealth * _retreatHealthThreshold);
     
     private bool ShouldExitRetreat => _damageHandler != null && (_damageHandler.Health >= (_damageHandler.MaxHealth * _retreatExitHealthThreshold) || Time.time - _retreatStartTime > _maxRetreatTime);
     
@@ -248,8 +248,11 @@ public class EnemyShipController : ShipController
         // Exit retreat if health recovered above threshold or max retreat time exceeded
         if (ShouldExitRetreat)
         {
-            _hasRetreated = true;
-            return EnemyShipState.Patrol; // Return to patrol to reassess
+            if (_damageHandler != null && _damageHandler.Health >= (_damageHandler.MaxHealth * _retreatExitHealthThreshold))
+            {
+                _hasRetreated = false;
+            }
+            return EnemyShipState.Patrol; // Return to patrol to reassess; commit to fight if still low HP
         }
         return EnemyShipState.Retreat;
     }
@@ -413,7 +416,7 @@ public class EnemyShipController : ShipController
 
         if (_aiShipWeaponControls != null)
         {
-            _aiShipWeaponControls.SetTarget(_target, attackRange, targetMask);
+            _aiShipWeaponControls.SetTarget(target, attackRange, targetMask);
         }
     }
 }

@@ -506,6 +506,11 @@ public class MissionManager : MonoBehaviour
     private void TryCheckStandardVictory()
     {
         if (CurrentMission == null || _finished) return;
+        if (CurrentMission.ObjectiveType == MissionObjectiveType.EscortConvoy ||
+            CurrentMission.ObjectiveType == MissionObjectiveType.SurviveTimer)
+        {
+            return;
+        }
 
         bool wavesDone = CurrentWaveIndex >= CurrentMission.Waves.Count;
         bool asteroidsDone = CurrentMission.ObjectiveType != MissionObjectiveType.ClearTargetsAndEnemies ||
