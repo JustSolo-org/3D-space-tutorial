@@ -80,6 +80,7 @@ build version/
 *_BackUpThisFolder_ButDontShipItWithYourGame/
 *_BurstDebugInformation_DoNotShip/
 VFX_Test_Screenshot.png
+Screenrecording_*.mp4
 
 # Local tooling and generated solution files
 AGENTS.md

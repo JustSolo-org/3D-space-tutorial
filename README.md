@@ -4,6 +4,36 @@
 
 ---
 
+## Gameplay Showcase
+
+> [**Watch the 60-Second Gameplay Highlight Reel (MP4)**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/download/v3.0.0/Starfall_Interceptor_Showcase_60s.mp4)
+
+### Combat Highlights (GIFs)
+
+| Dogfight & Hex Shield Ripple | Missile Lock & Kill |
+|---|---|
+| ![Dogfight and hex shield ripple](Docs/media/gif_01_shield_dogfight.gif) | ![Missile lock and explosion](Docs/media/gif_02_missile_kill.gif) |
+
+| Orbital Hub Flyby & Shield Shockwave | Double Kill in Crimson Nebula |
+|---|---|
+| ![Orbital Hub flyby and shield shockwave](Docs/media/gif_03_orbital_hub_shield.gif) | ![Double kill in crimson nebula](Docs/media/gif_04_double_kill_nebula.gif) |
+
+### Screenshots
+
+| Violet Starfield Combat | Solar Dust Nebula & Ringed Giant |
+|---|---|
+| ![Violet Starfield combat](Docs/media/03_shield_ripple_combat.png) | ![Solar Dust Nebula planets](Docs/media/04_solar_dust_planets.png) |
+
+| Orbital Bastion (Mission 11) | Low Earth Orbit Shield Shockwave |
+|---|---|
+| ![Orbital Hub defense](Docs/media/05_orbital_hub_defense.png) | ![Shield shockwave above Earth](Docs/media/06_shield_shockwave_earth.png) |
+
+| Crimson Nebula Shield Impact | Low Earth Orbit Missile Kill |
+|---|---|
+| ![Crimson nebula shield ripple](Docs/media/07_crimson_nebula_shield.png) | ![Low Earth Orbit missile kill](Docs/media/08_earth_missile_kill.png) |
+
+---
+
 ## Key Engineering Highlights
 
 - **Ship-Agnostic Flight & Telemetry Architecture:** Decoupled gameplay systems using `IShipTelemetry`, `PlayerShipRegistry`, `ShipMountRig` (auto-discovered hardpoints), `ShipDataSo` (physics/weapon ScriptableObjects), and `ShipVisualProfile` so player and AI ships share modular propulsion, shield, weapon, and HUD pipelines.
@@ -25,7 +55,7 @@
 | Camera | Cinemachine (`6.6.0`) + `SC_CameraJuice` |
 | UI | uGUI (`2.6.0`), TextMeshPro (`Orbitron-Regular SDF`), `SafeAreaFitter` |
 | VFX / Shaders | URP ShaderLab / HLSL, Particle System, TrailRenderer |
-| Target Platforms | Android ([V2.5 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases)), Windows Desktop (Editor / Standalone) |
+| Target Platforms | Android ([V3.0 APK on GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)), Windows Desktop (Editor / Standalone) |
 | Version Control | Git & Git LFS |
 
 ---
@@ -86,6 +116,65 @@ Assets/_project/
    - **Desktop:** Mouse pointer steering, `W/S` or `Up/Down` throttle, `Q/E` roll, `Left Shift` boost/WEP, `Left Click` blasters, `Right Click` missile, `C` cursor toggle, `Esc` / `F1` pause.
    - **Gamepad:** Right stick pitch/yaw, Left stick Y throttle, `LB/RB` roll, `L3` boost, triggers/face buttons fire.
    - **Android / Mobile:** Virtual aim stick or Gyroscope steering, vertical throttle slider, WEP boost, roll buttons, Auto-Fire toggle, Zoom, Camera toggle, and customizable button layout (**Settings / Pause → Customize HUD**).
+
+---
+
+## Version History & Releases
+
+Download pre-built Android APKs (`com.starfall.spaceshooter`, Android 8.0 / API 26+) from [GitHub Releases](https://github.com/JustSolo-org/Starfall_Interceptor/releases):
+- Latest: [**V3.0.0**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v3.0.0)
+- Previous: [**V2.5.0**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/v2.5.0)
+- Archive: [**V1.0–V2.5 Historical APK Archive**](https://github.com/JustSolo-org/Starfall_Interceptor/releases/tag/historical-apk-archive)
+
+### V3.0 (`v3.0.0` — 2026-12-11, 101.89 MB)
+- **Pooled URP Explosion VFX & Layered Spatial Audio:** Replaced the legacy Detonator dependency with `VfxPoolManager` pooled URP explosion VFX and `AudioPoolManager` layered combat audio.
+- **Flight, Shield & AI Combat Fixes:**
+  - Fixed `PIDController` derivative damping and first-frame derivative-kick suppression.
+  - Fixed `Shield` overflow damage pass-through to the hull `DamageHandler` and guarded multi-hit shader ripples.
+  - Updated `EnemyShipController` retreat/reposition logic and switched obstacle probing to `Physics.SphereCastNonAlloc`.
+  - Updated campaign mission parameters and input smoothing.
+- **Mobile & Performance Improvements:**
+  - Fixed Android default quality level (`GameSettings.ResetDefaults()` keeps mobile at quality level `0`) and added mobile auto-pause on app background (`OnApplicationPause`).
+  - Reduced per-frame GC allocations and lookups in `SC_TelemetryTapes`, `SC_GunLeadPipper`, and `MobileHUDUI`.
+- **Unity 6 & Engineering Hygiene:**
+  - Added `[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]` domain-reload resets across static registries and singletons.
+  - Added EditMode NUnit unit tests (`PIDControllerTests`, `TargetInterceptTests`, `CampaignProgressTests`) and documented the architecture in [Docs/ARCHITECTURE.md](Docs/ARCHITECTURE.md).
+  - Cleaned up Git LFS `.glb` pointers, orphaned `.meta` files, and prototype editor artifacts.
+
+### V2.5 (`v2.5.0` — 2026-12-10, 90.86 MB)
+- Added a long, sleek blue missile trail using `SC_MissilePlume`.
+- Added five CC0 space skyboxes and applied them across missions.
+- Fixed and recalibrated UI sensitivity sliders.
+- Added runtime Android HUD position and size customization with `MobileHudCustomizer`.
+- Fixed `PooledAudioSource` reparenting when its parent is being disabled.
+- Set Android `versionName` to `2.5.0` (`versionCode` `10`).
+
+### V2.4 (2026-12-05, 77.79 MB)
+- C# hotfix; scene and asset data unchanged.
+
+### V2.3 (2026-12-05, 77.79 MB)
+- Code and scene/UI asset updates.
+
+### V2.2 (2026-12-05, 77.79 MB)
+- Added the 12-mission campaign and multi-scene build settings.
+
+### V2.1 (2026-12-05, 74.56 MB)
+- Reduced APK size by ~88%, stripped release libraries, and removed unused/demo resources.
+
+### V2.0 (2026-12-05, 644.01 MB)
+- Major overhaul introducing URP shaders, VFX packs, spatial audio, tactical flight HUD, and world assets.
+
+### V1.3 (2026-11-28, 265.13 MB)
+- Gameplay and mobile polish.
+
+### V1.2 (2026-11-28, 264.38 MB)
+- Code and scene iteration.
+
+### V1.1 (2026-11-28, 264.38 MB)
+- Added app icon and Android resources; updated C# scripts and `data.unity3d`.
+
+### V1.0 (2026-11-28, 264.05 MB)
+- Initial `arm64-v8a` IL2CPP Android build with mobile gameplay, touch/gyro HUD, and single-bundle `data.unity3d` packaging.
 
 ---
 

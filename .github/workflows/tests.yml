@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: [main, android-build]
 
+permissions:
+  contents: read
+  checks: write
+  pull-requests: write
+
 jobs:
   test-editmode:
     name: Run EditMode Tests
