@@ -32,6 +32,20 @@ public class SC_TelemetryTapes : MonoBehaviour
     private TextMeshProUGUI shieldValue, shieldUnit;
     private TextMeshProUGUI[] _cachedTexts;
 
+    // Cached display keys to avoid per-frame TMP string allocations when values are unchanged
+    private int _lastSpeedKey = int.MinValue;
+    private bool _lastSpeedK;
+    private int _lastMachTenths = int.MinValue;
+    private int _lastThrottlePct = int.MinValue;
+    private int _lastBoostingState = -1;
+    private int _lastGTenths = int.MinValue;
+    private int _lastAltOrRange = int.MinValue;
+    private int _lastAltMode = -1;
+    private int _lastClosure = int.MinValue;
+    private int _lastHullPct = int.MinValue;
+    private int _lastShieldPct = int.MinValue;
+    private int _lastShieldDownState = -1;
+
     private void Awake()
     {
         FindTextComponents();
@@ -68,20 +82,49 @@ public class SC_TelemetryTapes : MonoBehaviour
         if (speedValue != null)
         {
             float speed = telemetry.speed;
-            speedValue.text = speed >= 1000 ? $"{speed / 1000f:F1}K" : $"{speed:F0}";
-            if (speedUnit != null) speedUnit.text = $"m/s  M{telemetry.mach:F1}";
+            bool isK = speed >= 1000f;
+            int speedKey = isK ? Mathf.RoundToInt((speed / 1000f) * 10f) : Mathf.RoundToInt(speed);
+            if (speedKey != _lastSpeedKey || isK != _lastSpeedK)
+            {
+                _lastSpeedKey = speedKey;
+                _lastSpeedK = isK;
+                speedValue.text = isK ? $"{speed / 1000f:F1}K" : $"{speed:F0}";
+            }
+
+            int machTenths = Mathf.RoundToInt(telemetry.mach * 10f);
+            if (speedUnit != null && machTenths != _lastMachTenths)
+            {
+                _lastMachTenths = machTenths;
+                speedUnit.text = $"m/s  M{telemetry.mach:F1}";
+            }
         }
 
         if (throttleValue != null)
         {
-            throttleValue.text = $"{(telemetry.throttle * 100f):F0}";
-            if (throttleUnit != null) throttleUnit.text = telemetry.isBoosting ? "AB BOOST" : "% THR";
+            int throttlePct = Mathf.RoundToInt(telemetry.throttle * 100f);
+            if (throttlePct != _lastThrottlePct)
+            {
+                _lastThrottlePct = throttlePct;
+                throttleValue.text = $"{throttlePct}";
+            }
+
+            int boostState = telemetry.isBoosting ? 1 : 0;
+            if (throttleUnit != null && boostState != _lastBoostingState)
+            {
+                _lastBoostingState = boostState;
+                throttleUnit.text = telemetry.isBoosting ? "AB BOOST" : "% THR";
+            }
         }
 
         if (gLoadValue != null)
         {
-            gLoadValue.text = $"{telemetry.gLoad:F1}";
-            if (gLoadUnit != null) gLoadUnit.text = "G";
+            int gTenths = Mathf.RoundToInt(telemetry.gLoad * 10f);
+            if (gTenths != _lastGTenths)
+            {
+                _lastGTenths = gTenths;
+                gLoadValue.text = $"{telemetry.gLoad:F1}";
+            }
+            if (gLoadUnit != null && _lastGTenths != int.MinValue && gLoadUnit.text != "G") gLoadUnit.text = "G";
         }
     }
 
@@ -95,29 +138,63 @@ public class SC_TelemetryTapes : MonoBehaviour
             if (telemetry.lockedTarget != null && shipCtrl != null)
             {
                 float range = Vector3.Distance(shipCtrl.transform.position, telemetry.lockedTarget.position);
-                altitudeValue.text = $"{range:F0}";
-                if (altitudeUnit != null) altitudeUnit.text = $"m  CLS {telemetry.closureRate:+0;-0;0}";
+                int rangeRounded = Mathf.RoundToInt(range);
+                if (rangeRounded != _lastAltOrRange || _lastAltMode != 1)
+                {
+                    _lastAltOrRange = rangeRounded;
+                    altitudeValue.text = $"{range:F0}";
+                }
+
+                int closureRounded = Mathf.RoundToInt(telemetry.closureRate);
+                if (altitudeUnit != null && (closureRounded != _lastClosure || _lastAltMode != 1))
+                {
+                    _lastClosure = closureRounded;
+                    altitudeUnit.text = $"m  CLS {telemetry.closureRate:+0;-0;0}";
+                }
+                _lastAltMode = 1;
             }
             else
             {
                 float alt = shipCtrl != null ? shipCtrl.transform.position.y : 0f;
-                altitudeValue.text = $"{alt:F0}";
-                if (altitudeUnit != null) altitudeUnit.text = "m ALT";
+                int altRounded = Mathf.RoundToInt(alt);
+                if (altRounded != _lastAltOrRange || _lastAltMode != 0)
+                {
+                    _lastAltOrRange = altRounded;
+                    altitudeValue.text = $"{alt:F0}";
+                }
+                if (altitudeUnit != null && _lastAltMode != 0)
+                {
+                    altitudeUnit.text = "m ALT";
+                }
+                _lastAltMode = 0;
             }
         }
 
         if (hullValue != null)
         {
             int hullPct = telemetry.maxHull > 0 ? Mathf.RoundToInt((float)telemetry.hull / telemetry.maxHull * 100f) : 0;
-            hullValue.text = $"{hullPct}";
-            if (hullUnit != null) hullUnit.text = "% HULL";
+            if (hullPct != _lastHullPct)
+            {
+                _lastHullPct = hullPct;
+                hullValue.text = $"{hullPct}";
+                if (hullUnit != null) hullUnit.text = "% HULL";
+            }
         }
 
         if (shieldValue != null)
         {
             int shieldPct = telemetry.maxShield > 0 ? Mathf.RoundToInt((float)telemetry.shield / telemetry.maxShield * 100f) : 0;
-            shieldValue.text = $"{shieldPct}";
-            if (shieldUnit != null) shieldUnit.text = shieldPct > 0 ? "% SHD" : "DOWN";
+            if (shieldPct != _lastShieldPct)
+            {
+                _lastShieldPct = shieldPct;
+                shieldValue.text = $"{shieldPct}";
+            }
+            int downState = shieldPct > 0 ? 1 : 0;
+            if (shieldUnit != null && downState != _lastShieldDownState)
+            {
+                _lastShieldDownState = downState;
+                shieldUnit.text = shieldPct > 0 ? "% SHD" : "DOWN";
+            }
         }
     }
 

@@ -11,7 +11,7 @@ using UnityEngine;
 /// - Megastructure_Gate (380m fly-through warp ring)
 /// - EscortFreighter (82m armored freighter + escort waypoint route through Warp Gate, Escort Mission 12)
 /// - Updates Camera & Cinemachine far clip planes to 25,000m
-/// Menu: Tools/Star Citizen Upgrade/Build 3D Space World
+/// Menu: Tools/Starfall Interceptor/Build 3D Space World
 /// </summary>
 public static class SpaceWorldBuilder
 {
@@ -20,7 +20,7 @@ public static class SpaceWorldBuilder
     private const string GeneratedMeshesDir = "Assets/_project/Generated/Meshes";
     private const string PlanetTexDir = "Assets/ThirdParty_Free/Textures/Planets";
 
-    [MenuItem("Tools/Star Citizen Upgrade/Build 3D Space World", false, 110)]
+    [MenuItem("Tools/Starfall Interceptor/Build 3D Space World", false, 110)]
     public static void BuildFromMenu()
     {
         BuildWorldHeadless();

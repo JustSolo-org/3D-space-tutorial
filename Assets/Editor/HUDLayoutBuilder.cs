@@ -8,8 +8,8 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// Procedurally constructs the BF6 + AC8 inspired Star Citizen Flight HUD hierarchy on Canvas.
-/// Menu: Tools/Star Citizen Upgrade/Build Flight HUD
+/// Procedurally constructs the Tactical Flight HUD hierarchy on Canvas.
+/// Menu: Tools/Starfall Interceptor/Build Flight HUD
 /// </summary>
 public class HUDLayoutBuilder : EditorWindow
 {
@@ -23,7 +23,7 @@ public class HUDLayoutBuilder : EditorWindow
     private string canvasName = "FlightHUD_Canvas";
     private Vector2 referenceResolution = new Vector2(1920, 1080);
 
-    // HUD Theme colors (Star Citizen + BF6 Cyan/Amber default)
+    // HUD Theme colors (Tactical Cyan/Amber default)
     private Color themePrimary = new Color(0.2f, 0.9f, 1f, 1f);
     private Color themeSecondary = new Color(0.1f, 0.72f, 0.98f, 1f);
     private Color themeWarning = new Color(1f, 0.68f, 0.15f, 1f);
@@ -35,7 +35,7 @@ public class HUDLayoutBuilder : EditorWindow
     private Sprite _rwrRingSprite;
     private Sprite _caretSprite;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Build Flight HUD", false, 105)]
+    [MenuItem("Tools/Starfall Interceptor/Build Flight HUD", false, 105)]
     public static void ShowWindow()
     {
         var window = GetWindow<HUDLayoutBuilder>("HUD Layout Builder");
@@ -146,7 +146,7 @@ public class HUDLayoutBuilder : EditorWindow
         EditorGUILayout.Space(10);
 
         EditorGUILayout.BeginVertical(EditorStyles.helpBox);
-        EditorGUILayout.LabelField("HUD Theme Colors (Battlefield 6 / Star Citizen Presets)", EditorStyles.boldLabel);
+        EditorGUILayout.LabelField("HUD Theme Colors (Tactical Presets)", EditorStyles.boldLabel);
 
         EditorGUILayout.BeginHorizontal();
         if (GUILayout.Button("Amber (BF6 Default)"))

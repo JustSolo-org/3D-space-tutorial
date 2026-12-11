@@ -6,7 +6,7 @@ using UnityEngine;
 
 /// <summary>
 /// One-click Ship Mount Rig Setup Wizard.
-/// Menu: Tools/Star Citizen Upgrade/Ship Rig Setup Wizard
+/// Menu: Tools/Starfall Interceptor/Ship Rig Setup Wizard
 /// Auto-discovers mounts, creates ShipMountRig, validates bounds, generates ShipVisualProfile template.
 /// </summary>
 public class ShipRigSetupWizard : EditorWindow
@@ -18,7 +18,7 @@ public class ShipRigSetupWizard : EditorWindow
     private bool autoCreateProfile = true;
     private bool selectAfterCreate = true;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Ship Rig Setup Wizard", false, 100)]
+    [MenuItem("Tools/Starfall Interceptor/Ship Rig Setup Wizard", false, 100)]
     public static void ShowWindow()
     {
         var window = GetWindow<ShipRigSetupWizard>("Ship Rig Setup Wizard");

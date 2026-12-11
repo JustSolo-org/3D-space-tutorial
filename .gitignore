@@ -73,6 +73,7 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 
 Assets/asset_store_package/
+Assets/asset_store_package.meta
 
 # Build output & IL2CPP/Burst debug folders
 build version/

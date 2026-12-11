@@ -28,6 +28,7 @@ public class SC_GunLeadPipper : MonoBehaviour
 
     private float diamondRotation = 0f;
     private Camera _cachedCam;
+    private Canvas _cachedParentCanvas;
     private Transform _cachedTargetTf;
     private Rigidbody _cachedTargetRb;
 
@@ -74,8 +75,8 @@ public class SC_GunLeadPipper : MonoBehaviour
                 Vector3 sp = _cachedCam.WorldToScreenPoint(interceptPos);
                 if (sp.z > 0.1f)
                 {
-                    Canvas parentCanvas = pipperTransform.GetComponentInParent<Canvas>();
-                    Camera uiCam = (parentCanvas != null && parentCanvas.renderMode != RenderMode.ScreenSpaceOverlay) ? _cachedCam : null;
+                    if (_cachedParentCanvas == null) _cachedParentCanvas = pipperTransform.GetComponentInParent<Canvas>();
+                    Camera uiCam = (_cachedParentCanvas != null && _cachedParentCanvas.renderMode != RenderMode.ScreenSpaceOverlay) ? _cachedCam : null;
                     RectTransformUtility.ScreenPointToLocalPointInRectangle(parentRect, sp, uiCam, out targetPos);
                     targetPos = Vector2.ClampMagnitude(targetPos, maxPipperOffset);
                 }

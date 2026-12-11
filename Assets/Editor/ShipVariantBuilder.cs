@@ -4,7 +4,7 @@ using UnityEngine;
 
 /// <summary>
 /// Builds verified flyable player ship variant prefabs from third-party/store models (ship-agnostic pipeline).
-/// Menu: Tools/Star Citizen Upgrade/Build Sparrow Flyable Variant
+/// Menu: Tools/Starfall Interceptor/Build Sparrow Flyable Variant
 /// </summary>
 public static class ShipVariantBuilder
 {
@@ -18,7 +18,7 @@ public static class ShipVariantBuilder
     private const string DesktopWeaponPath = "Assets/_project/prefab/ShipControls/DesktopWeaponControls.prefab";
     private const string RadarBlipPath = "Assets/_project/prefab/Ship Systems/RadarBlip.prefab";
 
-    [MenuItem("Tools/Star Citizen Upgrade/Build Sparrow Flyable Variant", false, 108)]
+    [MenuItem("Tools/Starfall Interceptor/Build Sparrow Flyable Variant", false, 108)]
     public static void BuildFromMenu()
     {
         BuildSparrowVariantHeadless();

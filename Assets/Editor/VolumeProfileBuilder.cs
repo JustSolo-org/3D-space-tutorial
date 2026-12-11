@@ -6,7 +6,7 @@ using UnityEngine.Rendering.Universal;
 
 /// <summary>
 /// Creates a combat-ready URP Volume Profile with ACES Filmic, HDR Bloom, Lens Flare, Vignette, CA, Motion Blur.
-/// Menu: Tools/Star Citizen Upgrade/Build Combat Volume Profile
+/// Menu: Tools/Starfall Interceptor/Build Combat Volume Profile
 /// </summary>
 public class VolumeProfileBuilder : EditorWindow
 {
@@ -23,7 +23,7 @@ public class VolumeProfileBuilder : EditorWindow
     private float motionBlurIntensity = 0.5f;
     private bool createNew = true;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Build Combat Volume Profile", false, 103)]
+    [MenuItem("Tools/Starfall Interceptor/Build Combat Volume Profile", false, 103)]
     public static void ShowWindow()
     {
         var window = GetWindow<VolumeProfileBuilder>("Volume Profile Builder");
@@ -46,7 +46,7 @@ public class VolumeProfileBuilder : EditorWindow
     {
         EditorGUILayout.Space(10);
         EditorGUILayout.LabelField("Combat Volume Profile Builder", EditorStyles.boldLabel);
-        EditorGUILayout.LabelField("Creates URP VolumeProfile with Star Citizen / Battlefield 6 grade post-processing", EditorStyles.miniLabel);
+        EditorGUILayout.LabelField("Creates URP VolumeProfile with combat post-processing", EditorStyles.miniLabel);
         EditorGUILayout.Space(10);
 
         // Mode selection

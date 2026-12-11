@@ -448,11 +448,6 @@ public class Shield : MonoBehaviour, IDamageable
         }
     }
 
-    private IEnumerator FlashAndFade()
-    {
-        yield return null;
-    }
-
     private IEnumerator RechargeVisual()
     {
         _isRechargingVisual = true;

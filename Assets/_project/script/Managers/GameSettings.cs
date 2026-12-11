@@ -145,7 +145,8 @@ public static class GameSettings
         MasterVolume = 0.85f;
         MusicVolume = 0.7f;
         SfxVolume = 0.9f;
-        QualityIndex = QualitySettings.names.Length > 1 ? 1 : 0;
+        int maxQuality = Mathf.Max(0, QualitySettings.names.Length - 1);
+        QualityIndex = Application.isMobilePlatform ? 0 : (maxQuality >= 1 ? 1 : maxQuality);
         TargetFps = 60;
         DefaultCameraIndex = 1;
         DesktopSensitivity = DefaultDesktopSens;

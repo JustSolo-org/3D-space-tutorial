@@ -6,7 +6,7 @@ using UnityEngine.Rendering.Universal;
 
 /// <summary>
 /// Configures SC_EnergyShield material and binds it to ShipVisualProfile.
-/// Menu: Tools/Star Citizen Upgrade/Bind Shield Shader
+/// Menu: Tools/Starfall Interceptor/Bind Shield Shader
 /// </summary>
 public class ShaderPropertyBinder : EditorWindow
 {
@@ -15,7 +15,7 @@ public class ShaderPropertyBinder : EditorWindow
     private Vector2 scrollPos;
     private bool createIfMissing = true;
 
-    [MenuItem("Tools/Star Citizen Upgrade/Bind Shield Shader", false, 102)]
+    [MenuItem("Tools/Starfall Interceptor/Bind Shield Shader", false, 102)]
     public static void ShowWindow()
     {
         var window = GetWindow<ShaderPropertyBinder>("Shield Shader Binder");
