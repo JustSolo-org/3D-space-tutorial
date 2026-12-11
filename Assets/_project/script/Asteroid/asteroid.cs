@@ -1,5 +1,4 @@
 using System;
-using Sirenix.OdinInspector;
 using UnityEngine;
 
 public class Asteroid : MonoBehaviour, IDamageable
@@ -8,7 +7,8 @@ public class Asteroid : MonoBehaviour, IDamageable
     public static event Action<Asteroid> AnyAsteroidDestroyed;
 
     [SerializeField] private FracturedAsteroid _fracturedAsteroidPrefab;
-    [InlineEditor(InlineEditorObjectFieldModes.Boxed)] [SerializeField] private Detonator _explosionPrefab;
+    [SerializeField] private GameObject _explosionPrefab;
+    [SerializeField] private AudioClip _explosionSound;
 
     private Transform _transform;
     private bool _fractured;
@@ -90,11 +90,34 @@ public class Asteroid : MonoBehaviour, IDamageable
 
         if (_explosionPrefab != null)
         {
-            Detonator explosion = Instantiate(_explosionPrefab, _transform.position, Quaternion.identity);
+            float scale = Mathf.Max(0.1f, _transform.localScale.x);
+            float lifetime = _explosionPrefab.TryGetComponent<SC_ExplosionFeedback>(out var prefabFeedback)
+                ? prefabFeedback.DefaultLifetime
+                : 4.5f;
+
+            GameObject explosion = VfxPoolManager.Instance.SpawnTimed(
+                $"AstExp_{_explosionPrefab.name}",
+                _explosionPrefab,
+                _transform.position,
+                Quaternion.identity,
+                lifetime);
+
             if (explosion != null)
             {
-                explosion.size *= _transform.localScale.x;
+                if (explosion.TryGetComponent<SC_ExplosionFeedback>(out var feedback))
+                {
+                    feedback.Configure(scale, managedByPool: true);
+                }
+                else
+                {
+                    explosion.transform.localScale = Vector3.one * scale;
+                }
             }
+        }
+
+        if (_explosionSound != null)
+        {
+            AudioPoolManager.Instance.PlayOneShot(_transform.position, _explosionSound, 1f, 1f, 0.08f, 0.08f);
         }
 
         Destroyed?.Invoke(this);

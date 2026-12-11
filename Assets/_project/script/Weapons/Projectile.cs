@@ -8,7 +8,7 @@ public class Projectile : MonoBehaviour
 
     public static event Action<bool> PlayerHitTarget;
 
-    [SerializeField] private Detonator _hitEffect;
+    [SerializeField] private GameObject _hitEffect;
     [SerializeField] private GameObject _shieldImpactVfxOverride;
     [SerializeField] private GameObject _hullImpactVfxOverride;
     [SerializeField] private AudioClip _impactSound;
@@ -364,7 +364,7 @@ public class Projectile : MonoBehaviour
             }
             else if (_hitEffect != null)
             {
-                Instantiate(_hitEffect, hitPosition, Quaternion.identity);
+                VfxPoolManager.Instance.SpawnTimed($"ImpHit_{_hitEffect.name}", _hitEffect, hitPosition, Quaternion.identity, 2f);
             }
 
             if (_impactSound != null)
